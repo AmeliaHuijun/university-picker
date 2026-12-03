@@ -2210,7 +2210,7 @@ window.SCHOOLS = [
   "environment": "Gothic campus in a mid-size Research Triangle city; big sports spirit",
   "undergrad_size": 6500,
   "acceptance_rate": 0.052,
-  "qs_world_rank": null,
+  "qs_world_rank": 62,
   "intl_student_pct": 0.11,
   "cost": {
    "currency": "USD",
