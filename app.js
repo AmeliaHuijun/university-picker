@@ -301,6 +301,10 @@
   }
 
   /* ---------- Browse ---------- */
+  function qsRank(s) { return isNum(s.qs_world_rank) ? "#" + s.qs_world_rank : DASH; }
+  function qsHtml(s, cls) {
+    return '<span class="' + (cls || "qs-rank") + '"><span class="qs-l">' + esc(t("qs")) + "</span> " + qsRank(s) + "</span>";
+  }
   function cardHtml(s) {
     var n = names(s), rd = s.deadlines ? s.deadlines.rd : null, days = daysUntil(rd);
     var dueCls = days == null ? "" : days < 0 ? " is-past" : days <= 14 ? " is-soon" : "";
@@ -346,7 +350,7 @@
   }
   function rowMeta(s) {
     var nd = nextDeadline(s);
-    return '<div class="row-meta"><span class="tags">' + badges(s) + '</span><span class="row-cost">' + costHtml(rmbOf(s)) + "</span>" +
+    return '<div class="row-meta"><span class="tags">' + badges(s) + '</span><span class="row-cost">' + costHtml(rmbOf(s)) + "</span>" + qsHtml(s, "qs-rank row-qs") +
       '<span class="row-dl">' + (nd ? esc(t("round_" + nd.round)) + " " + fmtDate(nd.date) + ' <span class="due">' + esc(daysLabel(nd.days)) + "</span>" : esc(t("dl_all_passed"))) + "</span></div>";
   }
   function printHead(name) {
@@ -405,7 +409,7 @@
       var dateBlock = d ? '<div class="cal"><span class="cal-m">' + esc(state.lang === "zh" ? (d.getMonth() + 1) + "月" : d.toLocaleDateString("en-US", { month: "short" })) + '</span><span class="cal-d">' + d.getDate() + "</span></div>"
                         : '<div class="cal cal-none"><span class="cal-d">' + DASH + "</span></div>";
       return '<li class="tl-row' + cls + '">' + dateBlock + '<div class="tl-body"><h3><button type="button" class="link-btn" data-action="open" data-id="' + esc(s.id) + '">' + esc(n.primary) + "</button></h3>" +
-        '<p class="tl-next">' + (nx ? esc(t("round_" + nx.round)) + ' <strong class="due">' + esc(daysLabel(nx.days)) + "</strong>" : esc(t("dl_all_passed"))) + "</p>" +
+        '<p class="tl-next">' + (nx ? esc(t("round_" + nx.round)) + ' <strong class="due">' + esc(daysLabel(nx.days)) + "</strong>" : esc(t("dl_all_passed"))) + " · " + qsHtml(s) + "</p>" +
         '<ul class="rounds" role="list">' + r.rounds.map(function (x) {
           return '<li class="' + (x.days < 0 ? "past" : "") + '">' + esc(t("round_" + x.round)) + " " + fmtDate(x.date, true) + (x.days < 0 ? '<span class="sr-only"> (' + esc(t("passed")) + ")</span>" : "") + "</li>";
         }).join("") + "</ul></div></li>";
@@ -977,7 +981,7 @@
   }
   function chipHtml(s) {
     var n = names(s), f = fitFor(s);
-    return '<button type="button" class="mchip" data-action="open" data-id="' + esc(s.id) + '"><i class="lg-dot mdot-' + f.group.toLowerCase() + '"></i>' + esc(n.primary) + "</button>";
+    return '<button type="button" class="mchip" data-action="open" data-id="' + esc(s.id) + '"><i class="lg-dot mdot-' + f.group.toLowerCase() + '"></i>' + esc(n.primary) + ' <span class="mchip-qs">' + esc(t("qs_short")) + " " + qsRank(s) + "</span></button>";
   }
   function drawMap() {
     var box = $("#map-box"), svg = $("#map-svg");
@@ -1023,7 +1027,7 @@
       var id = esc(p.s.id), g = fitFor(p.s).group.toLowerCase(), moved = Math.hypot(p.x - p.ox, p.y - p.oy) > 2.5;
       if (moved) lines += '<line class="m-leader" x1="' + p.ox.toFixed(1) + '" y1="' + p.oy.toFixed(1) + '" x2="' + p.x.toFixed(1) + '" y2="' + p.y.toFixed(1) + '"/>';
       hits += '<circle class="m-hit" data-id="' + id + '" cx="' + p.x.toFixed(1) + '" cy="' + p.y.toFixed(1) + '" r="' + (narrow ? 9 : 16) + '"/>';
-      dots += '<g class="m-dot' + (mapSel === p.s.id ? " sel" : "") + '" data-id="' + id + '" tabindex="0" role="button" aria-label="' + esc(names(p.s).primary) + '">' +
+      dots += '<g class="m-dot' + (mapSel === p.s.id ? " sel" : "") + '" data-id="' + id + '" tabindex="0" role="button" aria-label="' + esc(names(p.s).primary + " · " + t("qs") + " " + qsRank(p.s)) + '">' +
         (p.st ? '<circle class="m-ring" cx="' + p.x.toFixed(1) + '" cy="' + p.y.toFixed(1) + '" r="' + (p.r + 2.6).toFixed(1) + '"/>' : "") +
         '<circle class="m-pt mdot-' + g + '" cx="' + p.x.toFixed(1) + '" cy="' + p.y.toFixed(1) + '" r="' + p.r.toFixed(1) + '"/></g>';
     });
@@ -1043,7 +1047,7 @@
     var s = BY_ID[id], tip = $("#map-tip"), box = $("#map-inner"), dot = document.querySelector('#map-svg .m-dot[data-id="' + id + '"] .m-pt');
     if (!s || !dot) return;
     var b = box.getBoundingClientRect(), d = dot.getBoundingClientRect(), f = fitFor(s);
-    tip.innerHTML = "<strong>" + esc(names(s).primary) + "</strong><span>" + esc(t("fit_" + f.tag)) + (s.city ? " · " + esc(s.city) : "") + (touch ? " · " + esc(t("map_tap_again")) : "") + "</span>";
+    tip.innerHTML = "<strong>" + esc(names(s).primary) + "</strong><span>" + esc(t("fit_" + f.tag)) + " · " + esc(t("qs")) + " " + qsRank(s) + (s.city ? " · " + esc(s.city) : "") + (touch ? " · " + esc(t("map_tap_again")) : "") + "</span>";
     tip.hidden = false;
     var tw = tip.offsetWidth, th = tip.offsetHeight;
     var x = d.left - b.left + d.width / 2 - tw / 2; x = Math.max(4, Math.min(b.width - tw - 4, x));
