@@ -65,9 +65,17 @@
     view: "browse",
     drawerId: null,
     shared: null,
-    filters: { q: "", countries: [], fit: "", maxCost: null, test: "", cs: false, aid: false, open: false },
+    filters: defaultFilters(""),
     sort: "rank"
   };
+  function defaultFilters(q) {
+    return {
+      q: q || "", countries: [], fit: "", maxCost: null, test: "", cs: false, aid: false, open: false,
+      // detail-based filters (need window.DETAILS)
+      hasDetails: false, warm: false, noCar: false, housing: 0, flight: false, hub: false,
+      majors: [], stemOpt: false, undeclared: false, coop: false, small: false, merit: false
+    };
+  }
   function persist() {
     try {
       window.localStorage.setItem(STORE_KEY, JSON.stringify({
@@ -170,6 +178,61 @@
   function isStarred(id) { return state.stars.indexOf(id) !== -1; }
   function inCompare(id) { return state.compare.indexOf(id) !== -1; }
 
+  /* ---------- Detailed research (data/details.js → window.DETAILS) ---------- */
+  var DETAILS = window.DETAILS && typeof window.DETAILS === "object" ? window.DETAILS : {};
+  var MAJOR_KEYS = ["cs", "stats_ds", "cogsci", "psych", "comm", "econ"];
+  var AREAS = ["location", "campus", "living", "cost", "academics", "outcomes", "money"];
+  var METRO_KEYS = { "sf bay area": "hub_sf", "san francisco": "hub_sf", "bay area": "hub_sf", "seattle": "hub_sea", "los angeles": "hub_la",
+    "new york": "hub_ny", "boston": "hub_bos", "chicago": "hub_chi", "austin": "hub_aus", "washington dc": "hub_dc", "washington, dc": "hub_dc",
+    "washington": "hub_dc", "atlanta": "hub_atl" };
+  function det(s) {
+    var id = s && typeof s === "object" ? s.id : s;
+    var d = id ? DETAILS[id] : null;
+    return d && typeof d === "object" ? d : null;
+  }
+  // Safe nested read: dv(s, "campus.student_faculty_ratio") → value or null
+  function dv(s, path) {
+    var o = det(s);
+    var parts = path.split(".");
+    for (var i = 0; i < parts.length; i++) { if (o == null || typeof o !== "object") return null; o = o[parts[i]]; }
+    return o === undefined ? null : o;
+  }
+  function dnum(s, path) { var v = dv(s, path); return isNum(v) ? v : null; }
+  // Localised text of a `_zh`/`_en` pair, falling back to the other language.
+  function ltx(obj, base) {
+    if (!obj || typeof obj !== "object") return null;
+    var a = obj[base + "_" + state.lang], b = obj[base + "_" + (state.lang === "zh" ? "en" : "zh")];
+    return a != null && a !== "" ? a : b != null && b !== "" ? b : null;
+  }
+  // Pros/cons items use plain `zh`/`en` keys.
+  function ltxItem(o) {
+    if (!o || typeof o !== "object") return null;
+    var a = o[state.lang], b = o[state.lang === "zh" ? "en" : "zh"];
+    return a != null && a !== "" ? a : b != null && b !== "" ? b : null;
+  }
+  function metroName(m) {
+    if (!m) return null;
+    var k = METRO_KEYS[String(m).toLowerCase().trim()];
+    return k ? t(k) : String(m);
+  }
+  function fmtMin(m) {
+    if (!isNum(m)) return DASH;
+    if (m < 60) return t("x_min", { n: Math.round(m) });
+    var h = Math.round(m / 30) / 2;
+    return t("x_hours", { n: String(h) });
+  }
+  function fToC(f) { return Math.round((f - 32) * 5 / 9); }
+  function tempHtml(f) { return isNum(f) ? esc(Math.round(f) + "°F") + ' <span class="muted">(' + esc(fToC(f) + "°C") + ")</span>" : DASH; }
+  function usd(v) { return isNum(v) ? "$" + Math.round(v).toLocaleString("en-US") : DASH; }
+  function yesNo(v) { return v === true ? t("yes") : v === false ? t("no") : DASH; }
+  function intlPct(s) { var v = dnum(s, "campus.intl_pct"); return v != null ? v : isNum(s.intl_student_pct) ? s.intl_student_pct : null; }
+  function topPro(s) {
+    var p = dv(s, "pros");
+    if (!Array.isArray(p)) return null;
+    for (var i = 0; i < p.length; i++) { var x = ltxItem(p[i]); if (x) return x; }
+    return null;
+  }
+
   function fitChip(s) {
     var f = fitFor(s);
     return '<span class="fit fit-' + f.group.toLowerCase() + '">' + esc(t("fit_" + f.tag)) + "</span>";
@@ -216,7 +279,7 @@
     lb.setAttribute("aria-label", t("lang_toggle_label"));
     lb.setAttribute("lang", state.lang === "zh" ? "en" : "zh-CN");
     var sort = $("#sort");
-    sort.innerHTML = ["rank", "usnews", "cost", "accept", "deadline"].map(function (k) {
+    sort.innerHTML = SORTS.map(function (k) {
       return '<option value="' + k + '"' + (state.sort === k ? " selected" : "") + ">" + esc(t("sort_" + k)) + "</option>";
     }).join("");
   }
@@ -253,9 +316,54 @@
     h += '<div class="toggles">' + [["cs", "f_cs"], ["aid", "f_aid"], ["open", "f_open"]].map(function (p) {
       return '<label class="toggle"><input type="checkbox" data-filter="' + p[0] + '"' + (f[p[0]] ? " checked" : "") + "><span>" + esc(t(p[1])) + "</span></label>";
     }).join("") + "</div>";
+    h += detailFiltersHtml(f);
     h += '<div class="filters-foot"><button type="button" class="btn btn-quiet" data-action="filters-reset">' + esc(t("filters_reset")) + '</button>' +
       '<button type="button" class="btn btn-primary sheet-done" data-action="filters-close" id="filters-done"></button></div>';
     $("#filters").innerHTML = h;
+  }
+  var DETAIL_COUNT = SCHOOLS.filter(function (s) { return !!det(s); }).length;
+  var FGROUPS = [
+    { k: "place", keys: ["warm", "flight", "hub"] },
+    { k: "life", keys: ["noCar", "small", "housing"] },
+    { k: "major", keys: ["majors", "undeclared"] },
+    { k: "money", keys: ["coop", "merit"] }
+  ];
+  var fgOpen = {}; // which filter groups the user expanded (kept across re-renders)
+  function fToggle(k, label) {
+    return '<label class="toggle"><input type="checkbox" data-filter="' + k + '"' + (state.filters[k] ? " checked" : "") + "><span>" + esc(label) + "</span></label>";
+  }
+  function detailFiltersHtml(f) {
+    var body = {
+      place: '<div class="toggles">' + fToggle("warm", t("f_warm")) + fToggle("flight", t("f_flight")) + fToggle("hub", t("f_hub")) + "</div>",
+      life: '<div class="toggles">' + fToggle("noCar", t("f_nocar")) + fToggle("small", t("f_small")) + "</div>" +
+        '<div class="field"><label for="f-housing">' + esc(t("f_housing")) + '</label><select id="f-housing" data-filter="housing">' +
+        [0, 1, 2, 4].map(function (n) { return '<option value="' + n + '"' + (f.housing === n ? " selected" : "") + ">" + esc(n ? t("f_housing_n", { n: n }) : t("f_any")) + "</option>"; }).join("") + "</select></div>",
+      major: '<fieldset><legend>' + esc(t("f_majors")) + '</legend><div class="chips">' + MAJOR_KEYS.map(function (k) {
+          return '<label class="chip"><input type="checkbox" data-filter="major" value="' + k + '"' + (f.majors.indexOf(k) !== -1 ? " checked" : "") + "><span>" + esc(t("major_" + k)) + "</span></label>";
+        }).join("") + "</div></fieldset>" +
+        '<div class="toggles">' + fToggle("stemOpt", t("f_stem")) + fToggle("undeclared", t("f_undeclared")) + "</div>",
+      money: '<div class="toggles">' + fToggle("coop", t("f_coop")) + fToggle("merit", t("f_merit")) + "</div>"
+    };
+    var h = '<div class="f-details"><h3 class="f-details-h">' + esc(t("fg_title")) + "</h3>" +
+      '<p class="f-hint">' + esc(t("f_detail_hint", { n: DETAIL_COUNT })) + "</p>" +
+      '<div class="toggles">' + fToggle("hasDetails", t("f_has_details", { n: DETAIL_COUNT })) + "</div>";
+    h += FGROUPS.map(function (g) {
+      var open = fgOpen[g.k] || groupActiveCount(f, g) > 0;
+      return '<details class="f-group" data-fgroup="' + g.k + '"' + (open ? " open" : "") + '><summary>' + esc(t("fg_" + g.k)) +
+        ' <span class="pill-count fg-count"></span></summary>' + body[g.k] + "</details>";
+    }).join("");
+    return h + "</div>";
+  }
+  function groupActiveCount(f, g) {
+    var n = 0;
+    g.keys.forEach(function (k) { if (k === "majors") { n += (f.majors.length ? 1 : 0) + (f.stemOpt ? 1 : 0); } else if (detailFilterActive(f, k)) n++; });
+    return n;
+  }
+  function updateGroupCounts() {
+    FGROUPS.forEach(function (g) {
+      var el = document.querySelector('[data-fgroup="' + g.k + '"] .fg-count');
+      if (el) { var n = groupActiveCount(state.filters, g); el.textContent = n ? String(n) : ""; }
+    });
   }
   function activeFilterCount() {
     var f = state.filters, n = 0;
@@ -266,8 +374,64 @@
     if (f.cs) n++;
     if (f.aid) n++;
     if (f.open) n++;
+    ["hasDetails", "warm", "noCar", "housing", "flight", "hub", "undeclared", "coop", "small", "merit"].forEach(function (k) { if (detailFilterActive(f, k)) n++; });
+    if (f.majors.length) n++;
+    if (f.stemOpt) n++;
     return n;
   }
+  // Sort keys: smaller value first; null → last. Negate for high→low.
+  function neg(v) { return v == null ? null : -v; }
+  var SORT_KEYS = {
+    rank: function (s) { return isNum(s.qs_world_rank) ? s.qs_world_rank : null; },
+    usnews: function (s) { return isNum(s.us_news_rank) ? s.us_news_rank : null; },
+    cost: function (s) { return rmbOf(s); },
+    accept: function (s) { return isNum(s.acceptance_rate) ? -s.acceptance_rate : null; },
+    deadline: function (s) { var d = nextDeadline(s); return d ? d.days : null; },
+    sfr: function (s) { return dnum(s, "campus.student_faculty_ratio"); },
+    small: function (s) { return neg(dnum(s, "campus.pct_classes_under_20")); },
+    warm: function (s) { return neg(dnum(s, "location.jan_avg_low_f")); },
+    hub: function (s) { return dnum(s, "location.internship_hub.drive_minutes"); },
+    size_asc: function (s) { return isNum(s.undergrad_size) ? s.undergrad_size : null; },
+    size_desc: function (s) { return isNum(s.undergrad_size) ? -s.undergrad_size : null; },
+    intl: function (s) { return neg(intlPct(s)); }
+  };
+  var SORTS = ["rank", "usnews", "cost", "accept", "deadline", "sfr", "small", "warm", "hub", "size_asc", "size_desc", "intl"];
+
+  // Detail-based filters. A school without details (or with the field null) never passes an active one.
+  var DETAIL_FILTERS = {
+    hasDetails: function (s) { return !!det(s); },
+    warm: function (s) { var v = dnum(s, "location.jan_avg_low_f"); return v != null && v >= 25; },
+    noCar: function (s) { return dv(s, "living.car_needed") === "no"; },
+    housing: function (s, n) { var v = dnum(s, "campus.housing_guarantee_years"); return v != null && v >= n; },
+    flight: function (s) { var v = dnum(s, "location.china_flights.drive_minutes_to_it"); return !!dv(s, "location.china_flights.nonstop_airport") && v != null && v <= 180; },
+    hub: function (s) { var v = dnum(s, "location.internship_hub.drive_minutes"); return v != null && v <= 60; },
+    majors: function (s, keys, f) {
+      var m = dv(s, "academics.majors");
+      if (!m || typeof m !== "object") return false;
+      var list = keys.length ? keys : (f.stemOpt ? MAJOR_KEYS : []);
+      var need = function (k) { var x = m[k]; return !!x && x.offered === true && (!f.stemOpt || x.stem_opt === true); };
+      // With chips chosen: every chosen major must be offered. STEM toggle alone: at least one of the 6 is STEM-OPT.
+      return keys.length ? list.every(need) : list.some(need);
+    },
+    undeclared: function (s) { return dv(s, "academics.undeclared_ok") === true; },
+    coop: function (s) { return dv(s, "outcomes.has_coop") === true; },
+    small: function (s) { var v = dnum(s, "campus.pct_classes_under_20"); return v != null && v >= 0.5; },
+    merit: function (s) { var v = dv(s, "money.merit_for_intl"); return v === "yes" || v === "limited"; }
+  };
+  function detailFilterActive(f, k) {
+    if (k === "majors") return f.majors.length > 0 || f.stemOpt;
+    if (k === "housing") return f.housing > 0;
+    return !!f[k];
+  }
+  function passesDetailFilters(s, f) {
+    for (var k in DETAIL_FILTERS) {
+      if (!detailFilterActive(f, k)) continue;
+      var arg = k === "housing" ? f.housing : k === "majors" ? f.majors : null;
+      if (!DETAIL_FILTERS[k](s, arg, f)) return false;
+    }
+    return true;
+  }
+
   function filtered() {
     var f = state.filters, q = f.q.trim().toLowerCase();
     var list = SCHOOLS.filter(function (s) {
@@ -282,15 +446,10 @@
       if (f.cs && !hasCS(s)) return false;
       if (f.aid && !aidAvailable(s)) return false;
       if (f.open && !nextDeadline(s)) return false;
+      if (!passesDetailFilters(s, f)) return false;
       return true;
     });
-    var key = {
-      rank: function (s) { return isNum(s.qs_world_rank) ? s.qs_world_rank : null; },
-      usnews: function (s) { return isNum(s.us_news_rank) ? s.us_news_rank : null; },
-      cost: function (s) { return rmbOf(s); },
-      accept: function (s) { return isNum(s.acceptance_rate) ? -s.acceptance_rate : null; },
-      deadline: function (s) { var d = nextDeadline(s); return d ? d.days : null; }
-    }[state.sort] || function () { return 0; };
+    var key = SORT_KEYS[state.sort] || function () { return 0; };
     return list.slice().sort(function (a, b) {
       var x = key(a), y = key(b);
       if (x == null && y == null) return 0;
@@ -312,7 +471,8 @@
       '<div class="card-top"><span class="place">' + esc(place(s)) + "</span>" + starBtn(s) + "</div>" +
       '<h3 class="card-name"><button type="button" class="card-open" data-action="open" data-id="' + esc(s.id) + '">' + esc(n.primary) + "</button></h3>" +
       (n.secondary ? '<p class="card-alt">' + esc(n.secondary) + "</p>" : "") +
-      '<div class="tags">' + badges(s) + "</div>" +
+      '<div class="tags">' + badges(s) + (det(s) ? '<span class="badge badge-detail">' + esc(t("badge_details")) + "</span>" : "") + "</div>" +
+      (function () { var p = topPro(s); return p ? '<p class="card-pro"><span class="sr-only">' + esc(t("dx_pros")) + ": </span>" + esc(p) + "</p>" : ""; })() +
       '<p class="price">' + costHtml(rmbOf(s)) + "</p>" +
       '<dl class="stats">' +
         '<div><dt>' + esc(t("qs")) + "</dt><dd>" + (isNum(s.qs_world_rank) ? "#" + s.qs_world_rank : DASH) + "</dd></div>" +
@@ -332,6 +492,7 @@
     if (done) done.textContent = t("filters_done", { n: list.length });
     var out = $("#f-cost-out");
     if (out) out.textContent = costLimitLabel();
+    updateGroupCounts();
   }
 
   /* ---------- My list ---------- */
@@ -446,6 +607,25 @@
       { label: t("d_cs"), html: function (s) { return show(s.cs_note); } },
       { label: t("d_watch"), html: function (s) { return show(s.watch_out); } }
     ];
+    // Rows from detailed research (data/details.js); "—" where a school has no data.
+    function dcell(fn) { return function (s) { if (!det(s)) return DASH; var v = fn(s); return v == null || v === "" ? DASH : v; }; }
+    var drows = [
+      { label: t("dx_sfr"), num: function (s) { return dnum(s, "campus.student_faculty_ratio"); }, best: "min", html: dcell(function (s) { var v = dnum(s, "campus.student_faculty_ratio"); return v != null ? esc(v + " : 1") : null; }) },
+      { label: t("dx_small"), num: function (s) { return dnum(s, "campus.pct_classes_under_20"); }, best: "max", html: dcell(function (s) { var v = dnum(s, "campus.pct_classes_under_20"); return v != null ? pct(v) : null; }) },
+      { label: t("dx_jan_low"), num: function (s) { return dnum(s, "location.jan_avg_low_f"); }, best: "max", html: dcell(function (s) { var v = dnum(s, "location.jan_avg_low_f"); return v != null ? tempHtml(v) : null; }) },
+      { label: t("dx_car"), html: dcell(function (s) { return enumTxt("car_", dv(s, "living.car_needed")); }) },
+      { label: t("dx_housing"), num: function (s) { return dnum(s, "campus.housing_guarantee_years"); }, best: "max", html: dcell(function (s) { var v = dnum(s, "campus.housing_guarantee_years"); return v != null ? esc(v ? t("dx_years", { n: v }) : t("dx_housing_none")) : null; }) },
+      { label: t("dx_flights"), num: function (s) { return dv(s, "location.china_flights.nonstop_airport") ? dnum(s, "location.china_flights.drive_minutes_to_it") : null; }, best: "min",
+        html: dcell(function (s) { var a = dv(s, "location.china_flights.nonstop_airport"), m = dnum(s, "location.china_flights.drive_minutes_to_it"); return a ? esc(a) + (m != null ? '<span class="due">' + esc(t("dx_drive", { t: fmtMin(m) })) + "</span>" : "") : null; }) },
+      { label: t("dx_hub"), num: function (s) { return dnum(s, "location.internship_hub.drive_minutes"); }, best: "min",
+        html: dcell(function (s) { var mt = dv(s, "location.internship_hub.metro"), m = dnum(s, "location.internship_hub.drive_minutes"); return mt ? esc(metroName(mt)) + (m != null ? '<span class="due">' + esc(m === 0 ? t("dx_in_hub") : t("dx_drive", { t: fmtMin(m) })) + "</span>" : "") : null; }) },
+      { label: t("dx_undeclared"), html: dcell(function (s) { return bool(dv(s, "academics.undeclared_ok")); }) },
+      { label: t("dx_coop"), html: dcell(function (s) { return bool(dv(s, "outcomes.has_coop")); }) },
+      { label: t("dx_merit"), html: dcell(function (s) { return enumTxt("merit_", dv(s, "money.merit_for_intl")); }) },
+      { label: t("dx_coa"), num: function (s) { return dnum(s, "cost.coa_total_usd"); }, best: "min", html: dcell(function (s) { var v = dnum(s, "cost.coa_total_usd"), y = dv(s, "cost.coa_year"); return v != null ? esc(usd(v)) + (y ? '<span class="due">' + esc(y) + "</span>" : "") : null; }) }
+    ];
+    if (ss.some(function (s) { return !!det(s); })) rows = rows.concat([{ sep: t("dx_title") }], drows);
+    else rows.push({ sep: t("dx_title"), note: t("dx_none") });
     h += '<div class="cmp-wrap" tabindex="0" role="region" aria-label="' + esc(t("cmp_title")) + '"><table class="cmp"><thead><tr><th scope="col" class="cmp-field">' + esc(t("cmp_field")) + "</th>" +
       ss.map(function (s) {
         var n = names(s);
@@ -453,6 +633,10 @@
           '<button type="button" class="icon-btn icon-sm" data-action="compare" data-id="' + esc(s.id) + '" aria-label="' + esc(t("cmp_remove_n", { name: n.primary })) + '"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button></div></th>';
       }).join("") + "</tr></thead><tbody>";
     rows.forEach(function (r) {
+      if (r.sep) {
+        h += '<tr class="cmp-sep"><th scope="colgroup" colspan="' + (ss.length + 1) + '"><span>' + esc(r.sep) + "</span>" + (r.note ? ' <span class="muted">' + esc(r.note) + "</span>" : "") + "</th></tr>";
+        return;
+      }
       var bestVal = null;
       if (r.num) {
         var vals = ss.map(r.num).filter(isNum);
@@ -587,6 +771,160 @@
   function kv(pairs) {
     return '<dl class="kv">' + pairs.map(function (p) { return "<div><dt>" + esc(p[0]) + "</dt><dd>" + p[1] + "</dd></div>"; }).join("") + "</dl>";
   }
+  /* Detailed research areas in the drawer */
+  function isUrl(u) { return typeof u === "string" && /^https?:\/\//i.test(u); }
+  function srcLinks(list) {
+    var seen = {}, urls = [];
+    list.forEach(function (x) {
+      (Array.isArray(x) ? x : [x]).forEach(function (u) { if (isUrl(u) && !seen[u]) { seen[u] = 1; urls.push(u); } });
+    });
+    if (!urls.length) return "";
+    return '<p class="dx-src">' + esc(t("dx_sources")) + " " + urls.map(function (u, i) {
+      return '<a href="' + esc(u) + '" target="_blank" rel="noopener" title="' + esc(u.replace(/^https?:\/\//, "")) + '">' + (i + 1) + "</a>";
+    }).join(", ") + "</p>";
+  }
+  // Rows whose value is null/empty are dropped. Values are pre-escaped HTML.
+  function kvRows(pairs) {
+    var rows = pairs.filter(function (p) { return p[1] != null && p[1] !== "" && p[1] !== DASH; });
+    return rows.length ? kv(rows) : "";
+  }
+  function txt(v) { return v == null || v === "" ? null : esc(v); }
+  function enumTxt(prefix, v) { return v == null || v === "" ? null : esc(t(prefix + v)); }
+  function bool(v) { return v === true || v === false ? esc(yesNo(v)) : null; }
+  function area(key, body, sources, open) {
+    if (!body) return "";
+    return '<details class="dx" data-area="' + key + '"' + (open ? " open" : "") + '><summary><span class="dx-ico dx-' + key + '" aria-hidden="true"></span>' +
+      esc(t("area_" + key)) + "</summary><div class=\"dx-body\">" + body + srcLinks(sources) + "</div></details>";
+  }
+  function majorTable(m) {
+    if (!m || typeof m !== "object") return "";
+    var rows = MAJOR_KEYS.filter(function (k) { return m[k] && typeof m[k] === "object"; });
+    if (!rows.length) return "";
+    var notes = [];
+    var h = '<div class="mj-wrap"><table class="mj"><thead><tr><th scope="col">' + esc(t("mj_major")) + '</th><th scope="col">' + esc(t("mj_name")) +
+      '</th><th scope="col">' + esc(t("mj_opt")) + '</th><th scope="col">' + esc(t("mj_entry")) + "</th></tr></thead><tbody>";
+    rows.forEach(function (k) {
+      var x = m[k], off = x.offered === true, no = x.offered === false;
+      var note = ltxItem(x);
+      if (note) notes.push([t("major_" + k), esc(note)]);
+      h += "<tr" + (no ? ' class="mj-off"' : "") + '><th scope="row">' + esc(t("major_" + k)) + "</th>" +
+        "<td>" + (no ? esc(t("mj_not_offered")) : show(x.name)) + "</td>" +
+        "<td>" + (off && x.stem_opt === true ? '<span class="mj-stem">' + esc(t("mj_opt3")) + "</span>" : off && x.stem_opt === false ? esc(t("mj_opt1")) : DASH) + "</td>" +
+        "<td>" + (off && x.entry ? esc(t("entry_" + x.entry)) : DASH) + "</td></tr>";
+    });
+    h += "</tbody></table></div>";
+    if (notes.length) h += '<details class="dx-more"><summary>' + esc(t("mj_notes")) + "</summary>" + kv(notes) + "</details>";
+    return h;
+  }
+  function detailsHtml(s) {
+    var d = det(s);
+    if (!d) return '<p class="dx-none">' + esc(t("dx_none")) + "</p>";
+    var opened = false; // the first area with content starts expanded
+    function addArea(key, body, src) { if (!body) return ""; var o = !opened; opened = true; return area(key, body, src, o); }
+    var L = d.location || {}, C = d.campus || {}, V = d.living || {}, K = d.cost || {}, A = d.academics || {}, O = d.outcomes || {}, M = d.money || {};
+    var h = '<section class="dx-wrap" aria-labelledby="dx-h"><h3 id="dx-h" class="dx-title">' + esc(t("dx_title")) +
+      (d.updated ? ' <span class="dx-updated">' + esc(t("dx_updated", { date: fmtDate(d.updated, true) })) + "</span>" : "") + "</h3>";
+
+    // Pros & cons
+    function pcList(items, cls) {
+      if (!Array.isArray(items)) return "";
+      var li = items.map(function (x) {
+        var tx = ltxItem(x);
+        if (!tx) return "";
+        return "<li>" + (x.area && AREAS.indexOf(x.area) !== -1 ? '<span class="area-tag">' + esc(t("area_" + x.area)) + "</span> " : "") + esc(tx) + "</li>";
+      }).join("");
+      return li ? '<ul class="pc ' + cls + '">' + li + "</ul>" : "";
+    }
+    var pros = pcList(d.pros, "pc-pro"), cons = pcList(d.cons, "pc-con");
+    if (pros || cons) {
+      h += '<details class="dx dx-pc" open><summary>' + esc(t("dx_pros")) + " / " + esc(t("dx_cons")) + '</summary><div class="dx-body">' +
+        (pros ? "<h4>" + esc(t("dx_pros")) + "</h4>" + pros : "") + (cons ? "<h4>" + esc(t("dx_cons")) + "</h4>" + cons : "") + "</div></details>";
+    }
+
+    // Location
+    var air = L.airport || {}, cf = L.china_flights || {}, hub = L.internship_hub || {};
+    var climate = isNum(L.jan_avg_low_f) || isNum(L.jul_avg_high_f)
+      ? esc(t("dx_jan_low")) + " " + tempHtml(L.jan_avg_low_f) + " · " + esc(t("dx_jul_high")) + " " + tempHtml(L.jul_avg_high_f) : null;
+    var airport = air.code || air.name ? esc([air.code, air.name].filter(Boolean).join(" · ")) + (isNum(air.drive_minutes) ? ' <span class="muted">' + esc(t("dx_drive", { t: fmtMin(air.drive_minutes) })) + "</span>" : "") : null;
+    var flights = cf.nonstop_airport ? esc(cf.nonstop_airport) + (isNum(cf.drive_minutes_to_it) ? ' <span class="muted">' + esc(t("dx_drive", { t: fmtMin(cf.drive_minutes_to_it) })) + "</span>" : "") +
+      (Array.isArray(cf.routes) && cf.routes.length ? '<span class="dx-sub">' + cf.routes.map(esc).join(" · ") + "</span>" : "") : null;
+    var hubTx = hub.metro ? esc(metroName(hub.metro)) + (isNum(hub.drive_minutes) ? ' <span class="muted">' + esc(hub.drive_minutes === 0 ? t("dx_in_hub") : t("dx_drive", { t: fmtMin(hub.drive_minutes) })) + "</span>" : "") +
+      (ltx(L, "hub_note") ? '<span class="dx-sub">' + esc(ltx(L, "hub_note")) + "</span>" : "") : null;
+    var locBody = kvRows([
+      [t("dx_safety"), txt(ltx(L, "safety"))],
+      [t("d_climate"), climate],
+      [t("dx_airport"), airport],
+      [t("dx_flights"), flights],
+      [t("dx_hub"), hubTx]
+    ]);
+    h += addArea("location", locBody, [L.safety_sources, L.climate_sources, cf.sources]);
+
+    // Campus
+    var campusBody = kvRows([
+      [t("dx_sfr"), isNum(C.student_faculty_ratio) ? esc(C.student_faculty_ratio + " : 1") : null],
+      [t("dx_small"), isNum(C.pct_classes_under_20) ? esc(pct(C.pct_classes_under_20)) + (C.cds_year ? ' <span class="muted">CDS ' + esc(C.cds_year) + "</span>" : "") : null],
+      [t("dx_housing"), isNum(C.housing_guarantee_years) ? esc(C.housing_guarantee_years ? t("dx_years", { n: C.housing_guarantee_years }) : t("dx_housing_none")) : null],
+      [t("dx_live_on"), bool(C.first_year_live_on_required)],
+      [t("dx_housing_note"), txt(ltx(C, "housing"))],
+      [t("d_intl"), isNum(C.intl_pct) ? esc(pct(C.intl_pct)) : null],
+      [t("dx_china"), isNum(C.china_undergrads) ? esc(intFmt(C.china_undergrads)) : null],
+      [t("dx_mental"), txt(ltx(C, "mental_health"))],
+      [t("dx_intl_support"), txt(ltx(C, "intl_support"))],
+      [t("dx_vibe"), txt(ltx(C, "vibe"))]
+    ]);
+    h += addArea("campus", campusBody, [C.cds_source, C.housing_sources, C.intl_sources, C.mental_health_sources]);
+
+    // Living
+    var livingBody = kvRows([
+      [t("dx_car"), enumTxt("car_", V.car_needed)],
+      [t("dx_transit"), txt(ltx(V, "transit"))],
+      [t("dx_safe_ride"), bool(V.night_safe_ride)],
+      [t("dx_grocery"), txt(ltx(V, "asian_grocery"))],
+      [t("dx_insurance"), isNum(V.health_insurance_usd) ? esc(usd(V.health_insurance_usd) + t("per_year")) : null],
+      [t("dx_health"), txt(ltx(V, "health"))]
+    ]);
+    h += addArea("living", livingBody, [V.living_sources]);
+
+    // Cost
+    var costBody = kvRows([
+      [t("dx_coa"), isNum(K.coa_total_usd) ? esc(usd(K.coa_total_usd)) + (K.coa_year ? ' <span class="muted">' + esc(K.coa_year) + "</span>" : "") + ' <span class="muted">≈ ' + esc(costText(K.coa_total_usd * USD_TO_RMB)) + "</span>" : null],
+      [t("dx_summer"), txt(ltx(K, "summer_housing"))],
+      [t("dx_col"), txt(ltx(K, "cost"))]
+    ]);
+    h += addArea("cost", costBody, [K.cost_sources]);
+
+    // Academics
+    var acBody = majorTable(A.majors) + kvRows([
+      [t("dx_undeclared"), bool(A.undeclared_ok)],
+      [t("dx_declare_by"), txt(ltx(A, "declare_by"))],
+      [t("dx_switch"), txt(ltx(A, "switch"))],
+      [t("dx_intro"), txt(ltx(A, "large_intro_classes"))]
+    ]);
+    h += addArea("academics", acBody, [A.academics_sources]);
+
+    // Outcomes
+    var outBody = kvRows([
+      [t("dx_coop"), bool(O.has_coop)],
+      [t("dx_internship"), txt(ltx(O, "internship"))],
+      [t("dx_employers"), Array.isArray(O.top_employers) && O.top_employers.length ? O.top_employers.filter(Boolean).map(esc).join(", ") : null],
+      [t("dx_salary"), isNum(O.median_salary_usd) ? esc(usd(O.median_salary_usd)) : null],
+      [t("dx_accel"), bool(O.accelerated_masters)],
+      [t("dx_grad"), txt(ltx(O, "grad_school"))]
+    ]);
+    h += addArea("outcomes", outBody, [O.outcomes_sources]);
+
+    // Money
+    var moneyBody = kvRows([
+      [t("dx_merit"), enumTxt("merit_", M.merit_for_intl)],
+      [t("dx_merit_note"), txt(ltx(M, "merit"))],
+      [t("dx_need"), enumTxt("need_", M.need_aid_for_intl)],
+      [t("dx_ed"), txt(ltx(M, "ed"))]
+    ]);
+    h += addArea("money", moneyBody, [M.money_sources]);
+
+    return h + '<p class="dx-disclaim">' + esc(t("dx_disclaim")) + "</p></section>";
+  }
+
   function renderDrawer() {
     var s = BY_ID[state.drawerId], el = $("#drawer");
     if (!s) return;
@@ -598,6 +936,7 @@
     h += '<div class="d-summary"><p class="price">' + costHtml(rmbOf(s)) + '</p><div class="tags">' + badges(s) + "</div>" +
       '<p class="d-fit-why">' + esc(isNum(s.acceptance_rate) ? t("d_fit_reason", { rate: pct(s.acceptance_rate) }) : t("d_fit_reason_null")) + ". " + esc(t("fit_guide_title")) + "</p>" +
       '<div class="d-actions">' + compareBtn(s) + (s.website ? '<a class="btn btn-small btn-quiet" href="' + esc(s.website) + '" target="_blank" rel="noopener">' + esc(t("d_website")) + "</a>" : "") + "</div></div>";
+    h += detailsHtml(s);
     if (Array.isArray(s.highlights) && s.highlights.length)
       h += section(t("d_highlights"), '<ul class="hl">' + s.highlights.map(function (x) { return "<li>" + show(x) + "</li>"; }).join("") + "</ul>");
     if (s.watch_out) h += '<div class="watch"><strong>' + esc(t("d_watch")) + "</strong><p>" + esc(s.watch_out) + "</p></div>";
@@ -634,7 +973,19 @@
     h += section(t("d_links"), (links.length ? '<ul class="links">' + links.join("") + "</ul>" : "<p>" + DASH + "</p>") + '<p class="verified">' + esc(t("d_verified", { date: s.verified ? fmtDate(s.verified, true) : DASH })) + "</p>");
     h += '<section class="d-sec"><h3><label for="d-note">' + esc(t("d_note")) + '</label></h3><textarea class="note" id="d-note" data-note="' + esc(s.id) + '" rows="4" placeholder="' + esc(t("d_note_ph")) + '">' + esc(state.notes[s.id] || "") + "</textarea></section>";
     h += "</div>";
+    // Re-rendering the same school (star / compare / language): keep expanded areas and scroll position.
+    var keep = null;
+    if (el.getAttribute("data-id") === s.id) {
+      var body0 = $(".d-body", el);
+      keep = { top: body0 ? body0.scrollTop : 0, open: {} };
+      el.querySelectorAll("details.dx, details.dx-more").forEach(function (x, i) { keep.open[i] = x.open; });
+    }
+    el.setAttribute("data-id", s.id);
     el.innerHTML = h;
+    if (keep) {
+      el.querySelectorAll("details.dx, details.dx-more").forEach(function (x, i) { if (keep.open[i] != null) x.open = keep.open[i]; });
+      var body1 = $(".d-body", el); if (body1) body1.scrollTop = keep.top;
+    }
   }
   function openDrawer(id) {
     if (!BY_ID[id]) return;
@@ -652,6 +1003,7 @@
     if (!state.drawerId) return;
     state.drawerId = null;
     var el = $("#drawer");
+    el.removeAttribute("data-id");
     el.classList.remove("on"); $("#drawer-backdrop").classList.remove("on");
     document.body.classList.remove("drawer-open");
     setTimeout(function () { if (!state.drawerId) { el.hidden = true; $("#drawer-backdrop").hidden = true; } }, 220);
@@ -767,7 +1119,7 @@
       case "filters-open": setFiltersOpen(true); break;
       case "filters-close": setFiltersOpen(false); break;
       case "filters-reset":
-        state.filters = { q: state.filters.q, countries: [], fit: "", maxCost: null, test: "", cs: false, aid: false, open: false };
+        state.filters = defaultFilters(state.filters.q);
         renderFilters(); renderBrowse();
         break;
       case "cmp-clear": state.compare = []; persist(); renderView(); break;
@@ -806,6 +1158,9 @@
       } else if (fk === "fit") f.fit = el.value;
       else if (fk === "cost") f.maxCost = +el.value >= COST_RANGE.max ? null : +el.value;
       else if (fk === "test") f.test = el.value;
+      else if (fk === "major") {
+        f.majors = Array.prototype.map.call(document.querySelectorAll('[data-filter="major"]:checked'), function (x) { return x.value; });
+      } else if (fk === "housing") f.housing = +el.value || 0;
       else f[fk] = el.checked;
       renderBrowse();
       return;
@@ -826,6 +1181,11 @@
       e.target.dispatchEvent(new Event("input", { bubbles: true }));
     }
   });
+  // Remember which filter groups are expanded so re-renders (language switch, reset) keep them.
+  document.addEventListener("toggle", function (e) {
+    var g = e.target && e.target.getAttribute && e.target.getAttribute("data-fgroup");
+    if (g) fgOpen[g] = e.target.open;
+  }, true);
   document.addEventListener("keydown", function (e) {
     if (e.key === "Escape") {
       if (state.drawerId) { closeDrawer(); e.preventDefault(); }
