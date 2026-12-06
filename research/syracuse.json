@@ -1,0 +1,255 @@
+{
+  "id": "syracuse",
+  "updated": "2026-12-05",
+  "pros": [
+    {
+      "area": "academics",
+      "zh": "信息学院有应用数据科学BS，工程与计算机学院有计算机BS，文理学院有心理学BA/BS，纽豪斯有传播类专业。",
+      "en": "The iSchool offers an Applied Data Science BS, Engineering and CS has a CS BS, Arts and Sciences has Psychology BA/BS, and Newhouse has communication majors."
+    },
+    {
+      "area": "campus",
+      "zh": "师生比14:1，约60%的本科班级人数为2至19人，100人以上的大班仅115个（共3,166个）。",
+      "en": "Student-faculty ratio is 14:1 and about 60% of undergrad sections have 2-19 students; only 115 of 3,166 have 100+."
+    },
+    {
+      "area": "money",
+      "zh": "所有申请者自动参评优异奖学金，无需另行申请，录取时通知；CDS显示682名国际本科生获校内资助，平均14,262美元。",
+      "en": "All applicants are auto-considered for merit scholarships, notified at admission; the CDS shows 682 international undergrads got aid averaging $14,262."
+    },
+    {
+      "area": "living",
+      "zh": "持SU学生证可免费乘Centro公交（免费区内）；夜间有安全护送班车（晚8点至早6点）；新生有两年住房保证。",
+      "en": "Centro buses are free in the fare-free zone with an SU ID; a Safety Escort Shuttle runs 8pm-6am in term; housing is guaranteed for two years."
+    },
+    {
+      "area": "campus",
+      "zh": "Barnes中心可在线预约当天或初次咨询，免费24小时危机热线315-443-8000。",
+      "en": "Barnes Center lets you book same-day or initial consultations online, with a free 24-hour crisis line at 315-443-8000."
+    }
+  ],
+  "cons": [
+    {
+      "area": "cost",
+      "zh": "2026-27国际本科生校内总费用约100,526美元（含2,868美元医保，可豁免）；暑期留校另加约7,291美元。",
+      "en": "2026-27 international on-campus cost is about $100,526 including $2,868 insurance (waivable); staying for summer adds about $7,291."
+    },
+    {
+      "area": "money",
+      "zh": "国际生通常没有需求型助学金、住宿餐饮补助、贷款或勤工俭学，只有优异奖学金，具体金额页面未公布。",
+      "en": "International students are generally not eligible for need-based aid, housing/meal grants, loans or work aid; merit only, and amounts are not published."
+    },
+    {
+      "area": "academics",
+      "zh": "统计学BA/BS已停招（2026年及以前入学者可读），没有认知科学专业，只有辅修。",
+      "en": "The Statistics BA/BS is being phased out (Fall 2026 matriculants or earlier only), and cognitive science is a minor, not a major."
+    },
+    {
+      "area": "location",
+      "zh": "锡拉丘兹是上州中型城市，冬季多雪，1月平均最低温约17°F（约-8°C）；离纽约约4小时，最近的中国直飞要到JFK。",
+      "en": "Upstate New York, snowy winters (January average low about 17°F); about 4 hours to New York and the nearest China nonstops are at JFK."
+    },
+    {
+      "area": "campus",
+      "zh": "本科生约1.6万，体量较大；学校整体国际生人数近年下降，国际生社群变化较大。",
+      "en": "About 16,000 undergrads, fairly large; international enrollment has reportedly fallen sharply lately (secondhand reports), so the community is shifting."
+    }
+  ],
+  "location": {
+    "safety_zh": "学校公安局（DPS）发布2026年度安全报告；夜间安全护送班车通过Orange Safe应用呼叫，等待约20至25分钟。周边犯罪数据本次未逐项核对。",
+    "safety_en": "DPS published its 2026 Annual Security Report; a night Safety Escort Shuttle runs via the Orange Safe app (~20-25 min wait). Area crime data not checked.",
+    "safety_sources": [
+      "https://dps.syr.edu/public-information/annual-security-report/",
+      "https://parking.syr.edu/transportation/shuttle-information/safety-escort-shuttle/"
+    ],
+    "jan_avg_low_f": 17,
+    "jul_avg_high_f": 82,
+    "climate_sources": [
+      "https://data.rcc-acis.org/StnData?params=%7B%22sid%22%3A%22USW00014771%22%2C%22sdate%22%3A%222010-01%22%2C%22edate%22%3A%222010-12%22%2C%22elems%22%3A%5B%7B%22name%22%3A%22maxt%22%2C%22interval%22%3A%22mly%22%2C%22duration%22%3A%22mly%22%2C%22reduce%22%3A%22mean%22%2C%22normal%22%3A%221%22%7D%2C%7B%22name%22%3A%22mint%22%2C%22interval%22%3A%22mly%22%2C%22duration%22%3A%22mly%22%2C%22reduce%22%3A%22mean%22%2C%22normal%22%3A%221%22%7D%5D%7D"
+    ],
+    "airport": {
+      "code": "SYR",
+      "name": "Syracuse Hancock International Airport",
+      "drive_minutes": 20
+    },
+    "china_flights": {
+      "nonstop_airport": "JFK",
+      "drive_minutes_to_it": 280,
+      "routes": [
+        "JFK–PEK (Air China)",
+        "JFK–PVG (China Eastern)",
+        "JFK–HKG (Cathay Pacific)"
+      ],
+      "sources": [
+        "https://www.flightsfrom.com/JFK-PEK",
+        "https://www.flightsfrom.com/JFK-PVG"
+      ]
+    },
+    "internship_hub": {
+      "metro": "New York",
+      "drive_minutes": 270
+    },
+    "hub_note_zh": "离纽约约4.5小时车程（估算），实习多靠线上或暑期去大城市；航线信息来自汇总网站，订票前请核对航空公司时刻表。",
+    "hub_note_en": "About 4.5 hours to New York (estimate), so big-city internships mean summer relocation or remote work. Route data is from aggregators; check airline timetables."
+  },
+  "campus": {
+    "student_faculty_ratio": 14,
+    "pct_classes_under_20": 0.596,
+    "cds_year": "2025-26",
+    "cds_source": "https://effectiveness.syr.edu/wp-content/uploads/2026/09/CDS_2025-26_Complete.pdf",
+    "housing_guarantee_years": 2,
+    "first_year_live_on_required": true,
+    "housing_zh": "新生须住校两年（本地走读者除外），学校保证一、二年级住房；兄弟会/姐妹会成员大二可住会所。",
+    "housing_en": "First-years must live in university housing for two years (local commuters excepted); years one and two guaranteed. Greek members may move to chapter houses.",
+    "housing_sources": [
+      "https://www.syracuse.edu/campus-life/housing/first-year/",
+      "https://www.syracuse.edu/campus-life/living-on-campus/housing/"
+    ],
+    "intl_pct": 0.071,
+    "china_undergrads": null,
+    "intl_sources": [
+      "https://effectiveness.syr.edu/wp-content/uploads/2026/09/CDS_2025-26_Complete.pdf",
+      "https://nccnewsonline.com/the-high-cost-of-the-american-dream-why-international-enrollment-is-plunging/"
+    ],
+    "mental_health_zh": "Barnes中心可在患者门户预约当天或初次咨询，无空位时可电话联系；24小时免费保密危机支持315-443-8000。个人咨询次数限制本次未核实。",
+    "mental_health_en": "Barnes Center offers same-day or initial consultations via the patient portal (call if none open); free 24-hour crisis line 315-443-8000.",
+    "mental_health_sources": [
+      "https://www.syracuse.edu/campus-life/student-services/counseling-support/",
+      "https://experience.syracuse.edu/bewell/featured-nav/header"
+    ],
+    "intl_support_zh": "国际学生由国际服务中心支持；本次未找到官方的在校中国学生人数和英语写作支持细节。CDS列国际本科生1,113人（学位生）。",
+    "intl_support_en": "A Center for International Services supports students; China counts and English/writing support not found. CDS: 1,113 degree-seeking intl undergrads.",
+    "vibe_zh": "大型私立综合大学，体育和校园文化强，学院制（传播、工程、信息、商学院等）；选定学院后同学圈较固定，需要主动联系老师。",
+    "vibe_en": "Big private university with strong sports culture and a college-based structure; your peers follow your college, and quiet students must approach faculty."
+  },
+  "living": {
+    "car_needed": "helpful",
+    "transit_zh": "持SU学生证在免费区内乘Centro公交免费；校内有班车和GoCentroBus应用；夜间安全护送班车8pm-6am。去郊区超市建议有车或拼车。",
+    "transit_en": "Centro buses are free in the fare-free zone with an SU ID; campus shuttles via GoCentroBus; night escort shuttle 8pm-6am. Suburban shopping needs a car or ride.",
+    "night_safe_ride": true,
+    "asian_grocery_zh": "东区Erie Blvd上有Asia Food Market、Han's Oriental Supermarket、Eastern Supermarket等；需开车或打车前往，营业情况请先确认。",
+    "asian_grocery_en": "Erie Blvd East has Asia Food Market, Han's Oriental Supermarket and Eastern Supermarket; you need a car or ride, and hours should be confirmed.",
+    "health_insurance_usd": 2868,
+    "health_zh": "学校医保2026-27为2,868美元，如有足够的私人保险可豁免。",
+    "health_en": "The 2026-27 university health insurance is $2,868 and can be waived with adequate private coverage.",
+    "living_sources": [
+      "https://www.syracuse.edu/admissions-aid/cost/international-costs/",
+      "https://parking.syr.edu/transportation/shuttle-information/campus-shuttle-schedules/",
+      "https://parking.syr.edu/transportation/shuttle-information/safety-escort-shuttle/",
+      "https://startpage.mapquest.com/us/new-york/asia-food-market-363881085",
+      "https://startpage.mapquest.com/us/new-york/hans-oriental-supermarket-555373175"
+    ]
+  },
+  "cost": {
+    "coa_total_usd": 100526,
+    "coa_year": "2026-27",
+    "summer_housing_zh": "官方估算国际本科生暑期学期住宿、餐饮和个人开支另加约7,291美元；本次未核实是否可住校内。",
+    "summer_housing_en": "Syracuse estimates about $7,291 extra for the summer session (housing, meals, personal) for international undergrads; on-campus availability was not verified.",
+    "cost_zh": "官方国际生预算：学费69,180、食宿20,580、杂费1,869、书本1,847、交通旅行1,888、个人1,294、医保2,868、项目和技术费1,000美元。",
+    "cost_en": "Official intl budget: tuition $69,180, housing/food $20,580, fees $1,869, books $1,847, travel $1,888, personal $1,294, insurance $2,868, program/tech $1,000.",
+    "cost_sources": [
+      "https://www.syracuse.edu/admissions-aid/cost/international-costs/"
+    ]
+  },
+  "academics": {
+    "majors": {
+      "cs": {
+        "offered": true,
+        "name": "Computer Science (BS, College of Engineering and Computer Science)",
+        "stem_opt": true,
+        "entry": null,
+        "zh": "工程与计算机学院开设计算机BS；是否直接录取和转入条件本次未核实。计算机CIP（11.0701）属STEM。",
+        "en": "BS in Engineering and Computer Science; direct admission and transfer-in conditions were not verified. CS (CIP 11.0701) is STEM-designated."
+      },
+      "stats_ds": {
+        "offered": true,
+        "name": "Applied Data Science (BS, School of Information Studies)",
+        "stem_opt": null,
+        "entry": null,
+        "zh": "信息学院120学分，含数据库、机器学习、可视化，可选AI、网络安全等方向。统计学BA/BS已停招。STEM状态以I-20上的CIP为准，本次未核实。",
+        "en": "iSchool 120-credit degree with databases, ML, visualization; concentrations include AI and cybersecurity. Statistics BA/BS phased out. STEM status not verified."
+      },
+      "cogsci": {
+        "offered": false,
+        "name": null,
+        "stem_opt": null,
+        "entry": null,
+        "zh": "只查到认知科学辅修，没有该专业；可选择心理学或应用数据科学并结合辅修。",
+        "en": "Only a cognitive science minor was found, no major; psychology or applied data science plus the minor are the nearest routes."
+      },
+      "psych": {
+        "offered": true,
+        "name": "Psychology (BA and BS, College of Arts and Sciences)",
+        "stem_opt": null,
+        "entry": null,
+        "zh": "BA和BS都有；STEM状态取决于I-20上的CIP，本次未核实；入学规则未核实。",
+        "en": "Both BA and BS exist; STEM status depends on the CIP on your I-20 (not verified), and entry rules were not verified."
+      },
+      "comm": {
+        "offered": true,
+        "name": "Newhouse majors: Advertising, Journalism, Public Relations, Television-Radio-Film",
+        "stem_opt": false,
+        "entry": null,
+        "zh": "传播类专业在纽豪斯学院；本次未核实入学方式（是否须申请时直接选择）。传播类CIP一般不属STEM，OPT为1年。",
+        "en": "Communication majors sit in Newhouse; whether you must apply directly into it was not verified. Communication CIPs are normally not STEM (1-year OPT)."
+      },
+      "econ": {
+        "offered": null,
+        "name": null,
+        "stem_opt": null,
+        "entry": null,
+        "zh": "本次未能核实经济学专业的名称、学院和入学规则。",
+        "en": "The economics major's name, college and entry rules were not verified in this research."
+      }
+    },
+    "undeclared_ok": null,
+    "declare_by_zh": "本次未核实",
+    "declare_by_en": "Not verified",
+    "switch_zh": "本次未核实校内转学院的规则；学院制意味着转入工程、纽豪斯等通常需要单独申请。",
+    "switch_en": "Internal transfer rules were not verified; in a college-based system, moving into Engineering or Newhouse usually needs a separate application.",
+    "large_intro_classes_zh": "2025年秋有3,166个本科班级，100人以上115个、50至99人172个；约60%为2至19人。",
+    "large_intro_classes_en": "Fall 2025: 3,166 undergrad sections; 115 have 100+ students and 172 have 50-99; about 60% have 2-19.",
+    "academics_sources": [
+      "https://effectiveness.syr.edu/wp-content/uploads/2026/09/CDS_2025-26_Complete.pdf",
+      "https://coursecatalog.syracuse.edu/academic-offerings/",
+      "https://www.syracuse.edu/academics/programs/applied-data-science/",
+      "https://ischool.syracuse.edu/academics/applied-data-science-bachelors-degree/",
+      "https://www.ice.gov/doclib/sevis/pdf/stemList2024.pdf"
+    ]
+  },
+  "outcomes": {
+    "has_coop": false,
+    "internship_zh": "2025届本科：89%在六个月内就业、深造等（知晓率84%）；64%就业、20%继续深造。工程与计算机学院平均起薪79,204美元。",
+    "internship_en": "Class of 2025: 89% placed within six months (84% known); 64% employed, 20% in further study. Engineering and CS averages $79,204 starting salary.",
+    "top_employers": [
+      "Amazon",
+      "Deloitte",
+      "IBM",
+      "PricewaterhouseCoopers",
+      "The Walt Disney Company"
+    ],
+    "median_salary_usd": null,
+    "accelerated_masters": null,
+    "grad_school_zh": "全校平均起薪63,589美元（是平均数，非中位数）；雇主名单来自学校宣传页，非调查统计。本硕连读项目本次未核实。",
+    "grad_school_en": "University-wide average starting salary $63,589 (average, not median); employers come from a promo page, not survey data. BS/MS options not verified.",
+    "outcomes_sources": [
+      "https://careerservices.syr.edu/student-outcomes-reports/",
+      "https://www.syracuse.edu/admissions-aid/why-syracuse-university/degree-outcomes/"
+    ]
+  },
+  "money": {
+    "merit_for_intl": "yes",
+    "merit_zh": "录取委员会按学业与个人材料发放优异奖学金，所有申请者自动参评，无需另行申请；具体金额范围本次未找到。国际生通常无需求型助学金。",
+    "merit_en": "Admissions awards merit scholarships automatically, no separate application; amount ranges not found. International students generally get no need-based aid.",
+    "need_aid_for_intl": "none",
+    "ed_zh": "新增EA（非约束）和ED1均为11月1日截止；ED2与常规轮为1月5日。ED具有约束力，无法比较其他学校的奖学金。",
+    "ed_en": "Early Action (new, non-binding) and ED1 both close Nov 1; ED2 and Regular Decision close Jan 5. ED is binding, so you cannot compare other scholarship offers.",
+    "money_sources": [
+      "https://www.syracuse.edu/admissions-aid/application-process/apply/dates-deadlines/",
+      "https://www.syracuse.edu/admissions-aid/application-process/international/undergraduate/enrollment-options/",
+      "https://artsandsciences.syracuse.edu/student-success/international-student-success/awards-scholarships-and-funding-for-international-students/",
+      "https://www.syracuse.edu/admissions-aid/cost/international-costs/",
+      "https://effectiveness.syr.edu/wp-content/uploads/2026/09/CDS_2025-26_Complete.pdf"
+    ]
+  }
+}

@@ -1,0 +1,247 @@
+{
+  "id": "uconn",
+  "updated": "2026-12-05",
+  "pros": [
+    {
+      "area": "cost",
+      "zh": "国际生2026-27官方预算约70,649美元，在大型研究型大学中偏低；该年度学费冻结，CDS显示国际本科生平均获校内资助18,754美元。",
+      "en": "2026-27 official international budget is about $70,649, low for a big research university; nonresident undergrads averaged $18,754 in institutional aid."
+    },
+    {
+      "area": "academics",
+      "zh": "文理学院有认知科学BA/BS、统计数据科学BS、应用数据分析BA、心理科学BA/BS、传播BA、经济BA/BS，与你的兴趣方向对口。",
+      "en": "CLAS offers Cognitive Science, Statistical Data Science, Applied Data Analysis, Psychological Sciences, Communication and Economics, matching your interests."
+    },
+    {
+      "area": "academics",
+      "zh": "认知科学专业设有研究指导课COGS 3589，鼓励新生以1学分起步参与教授课题，另有独立研究和荣誉论文。",
+      "en": "Cognitive Science has a research mentoring course (COGS 3589) that new majors are encouraged to take, plus independent study and an honors thesis."
+    },
+    {
+      "area": "living",
+      "zh": "新生要求并保证住校；2026-27学年大二学生也获住房保证（需按期申请）。CT Transit 913快线持UPass免费，可到Manchester和Hartford。",
+      "en": "First-years must live on campus and are guaranteed housing; sophomores too for 2026-27. CT Transit 913 Express is free with UPass to Manchester/Hartford."
+    },
+    {
+      "area": "outcomes",
+      "zh": "2025届毕业六个月内积极去向率91%，就业56%、升学30%，平均起薪67,500美元，78%学生参加过实习或体验式学习。",
+      "en": "Class of 2025: 91% positive outcomes at six months (56% employed, 30% continuing education), $67,500 average starting salary, 78% did experiential learning."
+    }
+  ],
+  "cons": [
+    {
+      "area": "location",
+      "zh": "Storrs是乡村校园，没有地铁；到有中国直飞的波士顿机场约1.5至2小时车程（估算），周边实习机会少。",
+      "en": "Storrs is rural with no rail; Boston Logan, the nearest China-region nonstop airport, is ~1.5-2 hours' drive (estimate); local internships are few."
+    },
+    {
+      "area": "academics",
+      "zh": "计算机在工程学院，属名额受限专业，校内转入需3.0累计GPA加微积分、化学、物理先修课；数据科学项目需单独申请。",
+      "en": "CS is a restricted Engineering major: internal entry needs a 3.0 GPA plus calculus, chemistry, physics; data science degrees need a formal application."
+    },
+    {
+      "area": "campus",
+      "zh": "本科生约2万人，仅约41%的班级为2至19人，有193个班级超过100人；性格安静的学生需要主动找教授和导师。",
+      "en": "About 20,800 undergrads and only ~41% of sections have 2-19 students, with 193 sections of 100+; quiet students must seek out professors and mentors."
+    },
+    {
+      "area": "campus",
+      "zh": "国际生只占本科生约6%，中国本科生人数未公布；校内咨询页面未列出24小时危机热线。",
+      "en": "International students are only ~6% of undergrads and the Chinese undergraduate count is not published; the counseling page lists no 24/7 crisis line."
+    },
+    {
+      "area": "money",
+      "zh": "ED具有约束力（11月1日截止），且CDS显示无非约束的提前行动；若申请ED，将无法比较其他学校的资助方案。",
+      "en": "Early Decision is binding (Nov 1) and the CDS shows no non-binding early action, so applying ED means you cannot compare other schools' aid offers."
+    }
+  ],
+  "location": {
+    "safety_zh": "UConn每年发布Clery年度安全报告，2024年度报告于2025年9月发布，Storrs报告8起性侵。本次未核实校内夜间接送服务和周边犯罪数据。",
+    "safety_en": "UConn publishes an annual Clery report; the 2024 edition (Sept 2025) lists 8 Storrs sexual assaults. Night ride service and area crime not verified.",
+    "safety_sources": [
+      "https://today.uconn.edu/2025/09/uconn-releases-annual-safety-reports-7/",
+      "https://police.universitysafety.uconn.edu/clery-annual-security-report"
+    ],
+    "jan_avg_low_f": 19,
+    "jul_avg_high_f": 81,
+    "climate_sources": [
+      "https://data.rcc-acis.org/StnData?params=%7B%22sid%22%3A%22USC00068138%22%2C%22sdate%22%3A%222010-01%22%2C%22edate%22%3A%222010-12%22%2C%22elems%22%3A%5B%7B%22name%22%3A%22maxt%22%2C%22interval%22%3A%22mly%22%2C%22duration%22%3A%22mly%22%2C%22reduce%22%3A%22mean%22%2C%22normal%22%3A%221%22%7D%2C%7B%22name%22%3A%22mint%22%2C%22interval%22%3A%22mly%22%2C%22duration%22%3A%22mly%22%2C%22reduce%22%3A%22mean%22%2C%22normal%22%3A%221%22%7D%5D%7D"
+    ],
+    "airport": {
+      "code": "BDL",
+      "name": "Bradley International Airport (Hartford)",
+      "drive_minutes": 45
+    },
+    "china_flights": {
+      "nonstop_airport": "BOS",
+      "drive_minutes_to_it": 100,
+      "routes": [
+        "BOS–HKG (Cathay Pacific)"
+      ],
+      "sources": [
+        "https://news.cathaypacific.com/cathay-pacific-launches-flights-between-boston-and-hong-kong-expanding-north-american-gateways-to-eight"
+      ]
+    },
+    "internship_hub": {
+      "metro": "Boston",
+      "drive_minutes": 100
+    },
+    "hub_note_zh": "到波士顿约1.5至2小时车程、到纽约更远（均为估算），学期中不便往返；本次未核实康州本地雇主（如Hartford地区）数据。",
+    "hub_note_en": "Boston is about 1.5-2 hours' drive and New York farther (estimates), impractical during term; nearer Hartford-area employers were not researched."
+  },
+  "campus": {
+    "student_faculty_ratio": 16.8,
+    "pct_classes_under_20": 0.407,
+    "cds_year": "2025-26",
+    "cds_source": "https://bpir.media.uconn.edu/wp-content/uploads/sites/3452/2026/08/UConn_CDS_2025_2026_WEB.pdf",
+    "housing_guarantee_years": 2,
+    "first_year_live_on_required": true,
+    "housing_zh": "新生须住校一整年并获住房保证；2026-27学年大二学生按期申请也获保证（为该学年的政策），大三大四无保证。",
+    "housing_en": "First-years must live on campus and are guaranteed housing; sophomores were guaranteed for 2026-27 only; juniors and seniors have no guarantee.",
+    "housing_sources": [
+      "https://campushousing.uconn.edu/living-on-campus/policies/residency-requirement-information/",
+      "https://dailycampus.com/2025/11/07/uconn-guarantees-on-campus-housing-for-sophomores/"
+    ],
+    "intl_pct": 0.063,
+    "china_undergrads": null,
+    "intl_sources": [
+      "https://bpir.media.uconn.edu/wp-content/uploads/sites/3452/2026/08/UConn_CDS_2025_2026_WEB.pdf"
+    ],
+    "mental_health_zh": "先电话或线上预约筛查（860-486-4700），再做简要评估；个体治疗约50分钟。页面未列费用、等待时间和24小时热线，紧急情况拨911。",
+    "mental_health_en": "Phone/online screening first (860-486-4700), then a brief assessment; therapy is ~50 minutes. Cost, waits and a 24/7 line not listed; call 911 in emergencies.",
+    "mental_health_sources": [
+      "https://studenthealth.uconn.edu/mental-health",
+      "https://studenthealth.uconn.edu/lets-talk"
+    ],
+    "intl_support_zh": "国际学生与学者中心（CISS）负责签证和I-20，周一至周五8:30至4:30。费用中含每学期450美元签证合规费。本次未核实写作和英语支持。",
+    "intl_support_en": "CISS handles visas and I-20s, Mon-Fri 8:30-4:30; fees include a $450 per-semester visa compliance fee. Writing/English support not verified.",
+    "vibe_zh": "大型公立旗舰、乡村大学城，体育文化浓；资源多但规模大，个体关注需要主动争取，认知科学等小专业更容易接触教授。",
+    "vibe_en": "A large public flagship in a rural town with strong sports culture; many resources, but attention must be sought; smaller majors may ease access to faculty."
+  },
+  "living": {
+    "car_needed": "helpful",
+    "transit_zh": "CT Transit 913快线连接Storrs、Tolland、Manchester和Hartford，持UPass学生证免费（来源为2017年旧公告，请核对）；校内班车和夜间接送本次未核实。",
+    "transit_en": "CT Transit 913 Express links Storrs to Manchester and Hartford, free with UPass (2017 source, verify); campus shuttles and night rides not verified.",
+    "night_safe_ride": null,
+    "asian_grocery_zh": "本次未找到可靠来源确认Storrs附近的亚洲超市；Manchester方向有公交可达，但具体店铺和距离需自行核实。",
+    "asian_grocery_en": "No reliable source confirmed an Asian grocery near Storrs; the 913 bus reaches Manchester, but specific stores and distances need to be checked.",
+    "health_insurance_usd": null,
+    "health_zh": "Storrs校内有学生健康中心SHaW，缴健康费即可使用，心理健康在Arjona楼4层。学校保险费用本次未能从官方费率表核实。",
+    "health_en": "SHaW is the on-campus health center (health fee); mental health is in Arjona. The insurance premium could not be confirmed from an official rate table.",
+    "living_sources": [
+      "https://international.global.uconn.edu/on-campus-health-services",
+      "https://today.uconn.edu/?p=128376",
+      "https://transpo.uconn.edu/"
+    ]
+  },
+  "cost": {
+    "coa_total_usd": 70649,
+    "coa_year": "2026-27",
+    "summer_housing_zh": "官方页面未列夏季费用，称夏季项目的资金需另行覆盖；暑期校内住宿本次未核实。",
+    "summer_housing_en": "The official page lists no summer cost and says summer program expenses must be funded separately; summer on-campus housing was not verified.",
+    "cost_zh": "国际生本科预算：学费39,678、费用5,224、食宿17,082、其他8,665（含书本、旅费、保险）美元，合计70,649美元。",
+    "cost_en": "International undergrad budget: tuition $39,678, fees $5,224, room and board $17,082, other (books, travel, insurance, misc) $8,665 = $70,649.",
+    "cost_sources": [
+      "https://international.global.uconn.edu/coa",
+      "https://bpir.media.uconn.edu/wp-content/uploads/sites/3452/2026/08/UConn_CDS_2025_2026_WEB.pdf"
+    ]
+  },
+  "academics": {
+    "majors": {
+      "cs": {
+        "offered": true,
+        "name": "Computer Science (BS, College of Engineering)",
+        "stem_opt": true,
+        "entry": "competitive",
+        "zh": "属工程学院名额受限专业；校内转入需3.0累计GPA及微积分、化学、物理先修，实际竞争更高。CS的CIP一般属STEM。",
+        "en": "Space-limited Engineering major; internal entry needs 3.0 GPA plus calculus, chemistry, physics; real competition is higher. CS CIP is normally STEM."
+      },
+      "stats_ds": {
+        "offered": true,
+        "name": "Statistical Data Science (BS); Applied Data Analysis (BA)",
+        "stem_opt": null,
+        "entry": null,
+        "zh": "文理学院提供两个学位：偏数学的统计数据科学BS，和偏社会问题的应用数据分析BA；均需正式申请，要求两学期微积分。CIP未核实。",
+        "en": "CLAS offers a math-heavy Statistical Data Science BS and a social-focus Applied Data Analysis BA; both need a formal application. CIP unverified."
+      },
+      "cogsci": {
+        "offered": true,
+        "name": "Cognitive Science (BA or BS)",
+        "stem_opt": null,
+        "entry": "open",
+        "zh": "需40个2000级以上学分，含核心、研究、形式系统和高级课程；BS要求更多理科。可通过CLAS表格申报专业。STEM状态以I-20的CIP为准。",
+        "en": "40 credits at 2000+ level: core, research, formal systems, advanced; BS adds science. Declared via CLAS forms. STEM status depends on the I-20 CIP."
+      },
+      "psych": {
+        "offered": true,
+        "name": "Psychological Sciences (BA or BS)",
+        "stem_opt": null,
+        "entry": null,
+        "zh": "心理科学提供BA和BS，约90%学生走标准路径，另有研究和荣誉方向。入学规则本次未核实；STEM状态以I-20的CIP为准。",
+        "en": "BA and BS offered; about 90% take the standard track, with research and honors options. Entry rules unverified; STEM depends on the I-20 CIP."
+      },
+      "comm": {
+        "offered": true,
+        "name": "Communication (BA)",
+        "stem_opt": false,
+        "entry": null,
+        "zh": "传播BA需30个上级传播学分，至少一门写作强化课W。入学规则本次未核实；传播类CIP一般不属STEM，OPT为1年。",
+        "en": "BA needs 30 upper-level credits including a W course. Entry rules unverified; communication CIPs are normally not STEM (1-year OPT)."
+      },
+      "econ": {
+        "offered": true,
+        "name": "Economics (BA or BS)",
+        "stem_opt": null,
+        "entry": null,
+        "zh": "BA偏社科（24个上级学分），BS更量化（27个，据2023-24旧信息）；新生先以BA入学，之后可随时转换。STEM状态以I-20的CIP为准。",
+        "en": "BA is social-science oriented, BS more quantitative (per 2023-24 plans); freshmen enter as BA and can switch anytime. STEM depends on the I-20 CIP."
+      }
+    },
+    "undeclared_ok": null,
+    "declare_by_zh": "本次未核实文理学院的专业申报截止时间",
+    "declare_by_en": "The CLAS declaration deadline was not verified",
+    "switch_zh": "校内转入工程学院CS需3.0 GPA及先修课；文理学院内换专业通过CLAS表格，具体限制本次未核实。",
+    "switch_en": "Moving into Engineering CS needs a 3.0 GPA and prerequisites; CLAS majors change via CLAS forms, with limits not verified.",
+    "large_intro_classes_zh": "2025年秋有2,009个本科班级，100人以上193个、50至99人228个；约41%为2至19人。",
+    "large_intro_classes_en": "Fall 2025: 2,009 undergrad sections; 193 have 100+ students and 228 have 50-99; about 41% have 2-19.",
+    "academics_sources": [
+      "https://bpir.media.uconn.edu/wp-content/uploads/sites/3452/2026/08/UConn_CDS_2025_2026_WEB.pdf",
+      "https://admissions.uconn.edu/restricted-programs",
+      "https://dataanalysis.clas.uconn.edu/?p=22899",
+      "https://cogsci.uconn.edu/major/",
+      "https://catalog.uconn.edu/undergraduate/liberal-arts-sciences/psychological-sciences/",
+      "https://communication.uconn.edu/undergraduate/major/",
+      "https://econ.uconn.edu/major",
+      "https://www.ice.gov/doclib/sevis/pdf/stemList2024.pdf"
+    ]
+  },
+  "outcomes": {
+    "has_coop": false,
+    "internship_zh": "2025届78%学生参加过实习、合作项目或其他体验式学习；职业中心发布按学院和专业筛选的去向数据。本次未核实具体合作企业。",
+    "internship_en": "78% of the class of 2025 did an internship, co-op or other experiential learning; outcomes are published by college and major. Recruiters not verified.",
+    "top_employers": [],
+    "median_salary_usd": null,
+    "accelerated_masters": null,
+    "grad_school_zh": "2025届约30%继续读书，平均起薪67,500美元（平均数，非中位数）；知晓率仅70%。传播专业有FastTrack本硕连读，其他专业未核实。",
+    "grad_school_en": "About 30% continued education; $67,500 is an average, not median, with 70% of outcomes verified. Communication has a FastTrack BA-to-MA option.",
+    "outcomes_sources": [
+      "https://career.uconn.edu/blog/2026/01/12/2025-first-destination-outcomes-for-undergraduate-students/",
+      "https://career.uconn.edu/outcomes/",
+      "https://communication.uconn.edu/undergraduate/major/"
+    ]
+  },
+  "money": {
+    "merit_for_intl": "yes",
+    "merit_zh": "首年申请者自动参评多数奖学金（Nutmeg等需补充申请），12月1日为荣誉和奖学金优先截止日。CDS显示641名国际本科生平均获18,754美元，具体奖学金金额未核实。",
+    "merit_en": "First-years are auto-considered for most merit awards (some need a supplement); Dec 1 is the priority date. CDS: 641 intl undergrads averaged $18,754.",
+    "need_aid_for_intl": "limited",
+    "ed_zh": "ED具有约束力：11月1日截止，12月中下旬通知，CDS显示1,442人申请、672人录取；没有EA。常规截止日为1月15日，3月初出结果。",
+    "ed_en": "Early Decision is binding: Nov 1 deadline, notified mid-December (CDS: 672 admitted of 1,442); no early action. Regular deadline Jan 15.",
+    "money_sources": [
+      "https://admissions.uconn.edu/apply/deadlines/",
+      "https://admissions.uconn.edu/apply/international/first-year/",
+      "https://admissions.uconn.edu/cost-aid/scholarship/policies",
+      "https://bpir.media.uconn.edu/wp-content/uploads/sites/3452/2026/08/UConn_CDS_2025_2026_WEB.pdf"
+    ]
+  }
+}

@@ -1,0 +1,251 @@
+{
+  "id": "umn-twin-cities",
+  "updated": "2026-12-05",
+  "pros": [
+    {
+      "area": "cost",
+      "zh": "2026-27国际本科生12个月预算约73,002美元（9个月67,085美元），在大型研究型大学里偏低；学费为定额，13学分以上不再加价。",
+      "en": "2026-27 international budget is about $73,002 (12 months; $67,085 for 9), low for a major research university; flat tuition above 13 credits."
+    },
+    {
+      "area": "money",
+      "zh": "所有按期申请的国际生自动参评Global Excellence奖学金，每年5,000至20,000美元，最长四年，无需另行申请。",
+      "en": "All international applicants by the deadline are auto-considered for Global Excellence Scholarships of $5,000-$20,000/yr for up to four years."
+    },
+    {
+      "area": "academics",
+      "zh": "学院多、方向全：计算机BS（理工学院）和BA（文理学院）、数据科学BS、统计、心理学BA/BS、战略传播（广告与公关）、经济学BA/BS。",
+      "en": "Wide range: CS BS (CSE) and BA (CLA), Data Science BS, statistics, Psychology BA/BS, Strategic Communication (ad/PR), Economics BA/BS."
+    },
+    {
+      "area": "living",
+      "zh": "U-Pass使校内学生无限次乘公交和轻轨；Gopher Chauffeur夜间免费接送；一年级住房有保证（按期申请）。",
+      "en": "The U-Pass gives unlimited buses and light rail; Gopher Chauffeur is a free night ride; first-year housing is guaranteed if you meet deadlines."
+    },
+    {
+      "area": "campus",
+      "zh": "Boynton提供免费的Let's Talk单次谈话，24小时学生危机热线612-301-4673；EA I（11月1日）和EA II（12月1日）给早决定。",
+      "en": "Boynton offers free one-time Let's Talk conversations and a 24/7 student crisis line (612-301-4673); EA I and EA II give early decisions."
+    }
+  ],
+  "cons": [
+    {
+      "area": "campus",
+      "zh": "本科生约3.3万，师生比17:1，仅约36%的班级为2至19人，另有367个班级超过100人；需要主动找老师和顾问。",
+      "en": "About 32,600 undergrads, 17:1 ratio, only ~36% of sections have 2-19 students and 367 have 100+; you must seek out advisors and faculty."
+    },
+    {
+      "area": "location",
+      "zh": "冬天很冷，1月平均最低温约9°F（约-13°C）；明尼阿波利斯没有查到中国直飞，最近的是芝加哥ORD（约7小时车程）。",
+      "en": "Very cold winters (January average low about 9°F); no China nonstop was found at MSP, and the nearest is Chicago O'Hare, about a 7-hour drive (estimate)."
+    },
+    {
+      "area": "money",
+      "zh": "国际生没有全额奖学金；CDS显示386名国际本科生获校内资助，平均仅约3,783美元；奖学金在录取时决定，之后不能调整。",
+      "en": "No full-tuition awards; the CDS shows 386 international undergrads got institutional aid averaging only ~$3,783, and awards cannot be adjusted after admission."
+    },
+    {
+      "area": "academics",
+      "zh": "没有认知科学本科专业（只有研究生）；计算机BS需满足先修课和技术GPA（来源给出2.5至2.8，每年变化）才能直接进入。",
+      "en": "No undergraduate cognitive science major; CS BS direct entry needs prerequisites and a technical GPA (sources cite 2.5-2.8 and it changes each cycle)."
+    },
+    {
+      "area": "location",
+      "zh": "没有查到校园附近的大型中国超市；较近的有United Noodles和Shuang Hur，需坐公交或开车。",
+      "en": "No large Chinese supermarket was found near campus; United Noodles and Shuang Hur are a bus or car ride away."
+    }
+  ],
+  "location": {
+    "safety_zh": "Gopher Chauffeur为学生提供夜间免费接送（平均等待约31分钟），校内有UMPD。本次未找到2026年度安全报告，周边犯罪数据未核对。",
+    "safety_en": "Gopher Chauffeur gives students a free night ride (avg wait ~31 min) and UMPD patrols. 2026 Annual Security Report not found; area crime data not checked.",
+    "safety_sources": [
+      "https://publicsafety.umn.edu/gopher-chauffeur",
+      "https://publicsafety.umn.edu/campus-safety/getting-around-safely"
+    ],
+    "jan_avg_low_f": 9,
+    "jul_avg_high_f": 83,
+    "climate_sources": [
+      "https://data.rcc-acis.org/StnData?params=%7B%22sid%22%3A%22USW00014922%22%2C%22sdate%22%3A%222010-01%22%2C%22edate%22%3A%222010-12%22%2C%22elems%22%3A%5B%7B%22name%22%3A%22maxt%22%2C%22interval%22%3A%22mly%22%2C%22duration%22%3A%22mly%22%2C%22reduce%22%3A%22mean%22%2C%22normal%22%3A%221%22%7D%2C%7B%22name%22%3A%22mint%22%2C%22interval%22%3A%22mly%22%2C%22duration%22%3A%22mly%22%2C%22reduce%22%3A%22mean%22%2C%22normal%22%3A%221%22%7D%5D%7D"
+    ],
+    "airport": {
+      "code": "MSP",
+      "name": "Minneapolis-Saint Paul International Airport",
+      "drive_minutes": 20
+    },
+    "china_flights": {
+      "nonstop_airport": "ORD",
+      "drive_minutes_to_it": 420,
+      "routes": [
+        "ORD–HKG (Cathay Pacific)"
+      ],
+      "sources": [
+        "https://www.flightsfrom.com/ORD-HKG",
+        "https://news.cathaypacific.com/cathay-pacific-celebrates-launch-of-daily-non-stop-flights-to-chicago-174737"
+      ]
+    },
+    "internship_hub": {
+      "metro": "Chicago",
+      "drive_minutes": 420
+    },
+    "hub_note_zh": "离芝加哥约7小时车程（估算），不适合学期中往返；明尼阿波利斯本身是大都市区，但本次未核实本地雇主和实习数据。",
+    "hub_note_en": "About 7 hours to Chicago (estimate), too far during term; the Twin Cities are a large metro, but local employer and internship data were not verified."
+  },
+  "campus": {
+    "student_faculty_ratio": 17,
+    "pct_classes_under_20": 0.361,
+    "cds_year": "2025-26",
+    "cds_source": "https://idr.umn.edu/sites/idr.umn.edu/files/cds_2025_2026_tc_0.pdf",
+    "housing_guarantee_years": 1,
+    "first_year_live_on_required": false,
+    "housing_zh": "不强制住校，但按期（5月1日前申请并付费、5月15日前付200美元保证金）的新生保证有宿舍；住宿必须配餐饮方案。",
+    "housing_en": "Not required, but first-years who apply by May 1 and pay the $200 guarantee by May 15 are guaranteed a bed; residence-hall meal plans are mandatory.",
+    "housing_sources": [
+      "https://housing.umn.edu/guarantee",
+      "https://ote.umn.edu/fall-2026-first-year-students",
+      "https://housing.umn.edu/live/apply"
+    ],
+    "intl_pct": 0.074,
+    "china_undergrads": null,
+    "intl_sources": [
+      "https://pub.umn.edu/oem/Undergraduate-Enrollment-Report-26/files/Accessible-OEM-Report.pdf",
+      "https://mglobal.umn.edu/global-snapshot",
+      "https://mglobal.umn.edu/country-briefs/china"
+    ],
+    "mental_health_zh": "Boynton的Let's Talk和单次谈话免费，无需预约，但不是治疗；24小时学生危机热线612-301-4673，可拨打或发短信988。",
+    "mental_health_en": "Boynton's Let's Talk and single sessions are free, no appointment, but not treatment; 24/7 student crisis line 612-301-4673; call or text 988.",
+    "mental_health_sources": [
+      "https://boynton.umn.edu/single-sessions-lets-talk-program",
+      "https://boynton.umn.edu/mental-health-crisis-resources"
+    ],
+    "intl_support_zh": "ISSS负责签证和I-20。2025年秋双城校区国际生5,339人；中国是最大来源国（2024年约2,160人，含研究生），本科生中国人数未公布。",
+    "intl_support_en": "ISSS handles visas and I-20s. Fall 2025: 5,339 international students here; China is largest (~2,160 in 2024, all levels); undergrad count not published.",
+    "vibe_zh": "超大型公立研究型大学，学院制；资源丰富但个体关注少，安静的学生需通过小班、学习社区和办公时间主动建立联系。",
+    "vibe_en": "Very large public research university run by college; plentiful resources but little built-in attention, so quiet students must use seminars and office hours."
+  },
+  "living": {
+    "car_needed": "no",
+    "transit_zh": "U-Pass激活后可无限次乘Metro Transit公交和轻轨；Gopher Chauffeur夜间免费接送，时间表各页面不一致，请以官方为准。",
+    "transit_en": "An activated U-Pass gives unlimited Metro Transit buses and light rail; Gopher Chauffeur is a free night ride, though listed hours differ by page.",
+    "night_safe_ride": true,
+    "asian_grocery_zh": "United Noodles（E 24th St）可坐公交到；Shuang Hur超市在Nicollet大道，另一家在圣保罗；H Mart明尼苏达首店计划开在圣保罗Midway，离校区较远。",
+    "asian_grocery_en": "United Noodles (E 24th St) is a bus ride; Shuang Hur is on Nicollet Ave; the first Minnesota H Mart is planned for St. Paul Midway, not close to campus.",
+    "health_insurance_usd": 3590,
+    "health_zh": "国际生须购买学校强制医保，2026-27预算为3,590美元。",
+    "health_en": "International students must carry the mandatory university health insurance, budgeted at $3,590 for 2026-27.",
+    "living_sources": [
+      "https://admissions.tc.umn.edu/cost-aid/cost-aid-scholarships/costs-scholarships-and-visas-international-students",
+      "https://ocl.umn.edu/commuter-resources",
+      "https://publicsafety.umn.edu/gopher-chauffeur",
+      "https://www.axios.com/local/twin-cities/2022/03/28/minneapolis-st-paul-international-grocery-stores",
+      "https://mprnews.org/story/2026/11/24/h-mart-supermarket-chain-plans-first-minnesota-store-in-st-paul"
+    ]
+  },
+  "cost": {
+    "coa_total_usd": 73002,
+    "coa_year": "2026-27",
+    "summer_housing_zh": "I-20要求按12个月预算（含暑期生活费）；暑期校内住宿是否对国际生开放本次未核实。",
+    "summer_housing_en": "The I-20 uses the 12-month budget (including summer living costs); whether summer on-campus housing is open to internationals was not verified.",
+    "cost_zh": "12个月：学费及费用44,743、书本1,000、医保3,590、生活费23,669美元；9个月总计67,085美元。理工学院和商学院等另收学费附加费。",
+    "cost_en": "12-month budget: tuition/fees $44,743, books $1,000, insurance $3,590, living $23,669 (9-month total $67,085). CSE, Carlson and some CLA majors add a surcharge.",
+    "cost_sources": [
+      "https://admissions.tc.umn.edu/cost-aid/cost-aid-scholarships/costs-scholarships-and-visas-international-students"
+    ]
+  },
+  "academics": {
+    "majors": {
+      "cs": {
+        "offered": true,
+        "name": "Computer Science (BS in CSE; BA in CLA)",
+        "stem_opt": true,
+        "entry": "gpa-gate",
+        "zh": "BS可预备或直接入专业，要求先修课和技术GPA（来源给出2.5至2.8，每年变化）；BA更有竞争性。计算机CIP属STEM。",
+        "en": "BS is pre-major or direct entry with prerequisites and a technical GPA (sources cite 2.5-2.8, changes yearly); BA is competitive. CIP 11.0701 is STEM."
+      },
+      "stats_ds": {
+        "offered": true,
+        "name": "Data Science (BS, CSE); Statistics (CLA BS/BA)",
+        "stem_opt": true,
+        "entry": "gpa-gate",
+        "zh": "数据科学通常在大二末申请上学期，技术GPA 3.2以上保证录取，2.0以上视名额。统计学名称各页不同，细节未核实。这两类CIP通常属STEM。",
+        "en": "Data Science: apply near end of sophomore year; 3.2+ technical GPA guaranteed, 2.0+ if space. Statistics naming differs by page, unverified. Normally STEM CIPs."
+      },
+      "cogsci": {
+        "offered": false,
+        "name": null,
+        "stem_opt": null,
+        "entry": null,
+        "zh": "只查到认知科学研究生项目，没有本科专业；可通过心理学（BA/BS）修认知心理学课程。",
+        "en": "Only graduate cognitive science programs were found, no undergraduate major; cognitive psychology courses are available through Psychology."
+      },
+      "psych": {
+        "offered": true,
+        "name": "Psychology (BA and BS, CLA)",
+        "stem_opt": null,
+        "entry": null,
+        "zh": "BA偏社科人文，BS偏生物和量化心理学，只能选其一。STEM状态以I-20上的CIP为准，本次未核实；入学规则未核实。",
+        "en": "BA stresses social science/humanities, BS biological and quantitative psychology; only one allowed. STEM status depends on your I-20 CIP (not verified)."
+      },
+      "comm": {
+        "offered": true,
+        "name": "Strategic Communication: Advertising and Public Relations (BA)",
+        "stem_opt": false,
+        "entry": null,
+        "zh": "文理学院有战略传播（广告与公关）BA；本次未核实入学规则及是否另有传播学主修。传播类CIP一般不属STEM，OPT为1年。",
+        "en": "CLA offers the Strategic Communication (ad/PR) BA; entry rules and any separate communication major were not verified. Normally not STEM (1-year OPT)."
+      },
+      "econ": {
+        "offered": true,
+        "name": "Economics (BA, BS; BA Quantitative Emphasis, CLA)",
+        "stem_opt": null,
+        "entry": null,
+        "zh": "文理学院开设BA、BS和量化方向BA；STEM状态取决于I-20上的CIP，本次未核实；入学规则未核实。",
+        "en": "CLA offers BA, BS and a Quantitative Emphasis BA; STEM status depends on the CIP on your I-20 (not verified); entry rules not verified."
+      }
+    },
+    "undeclared_ok": null,
+    "declare_by_zh": "本次未核实",
+    "declare_by_en": "Not verified",
+    "switch_zh": "校内换学院需提交统一的Change of College表格；计算机BS和BA可在CSE与CLA之间转，但有各自的GPA要求。",
+    "switch_en": "Moving between colleges uses a single Change of College form; CS can move between CSE (BS) and CLA (BA), each with its own GPA requirements.",
+    "large_intro_classes_zh": "2025年秋有4,302个本科班级，100人以上367个、50至99人516个；约36%为2至19人。",
+    "large_intro_classes_en": "Fall 2025: 4,302 undergrad sections; 367 have 100+ students and 516 have 50-99; only about 36% have 2-19.",
+    "academics_sources": [
+      "https://idr.umn.edu/sites/idr.umn.edu/files/cds_2025_2026_tc_0.pdf",
+      "https://cse.umn.edu/college/transfer/transfer-within-umn-twin-cities/computer-science-inter-college-transfer-eligibility-and-admission-requirements",
+      "https://cse.umn.edu/datascience/undergraduate-admissions",
+      "https://cape.umn.edu/planning/changingcolleges",
+      "https://cape.umn.edu/majors/psychology",
+      "https://cape.umn.edu/majors/economics",
+      "https://cla.umn.edu/psychology/bs-psychology",
+      "https://www.ice.gov/doclib/sevis/pdf/stemList2024.pdf"
+    ]
+  },
+  "outcomes": {
+    "has_coop": false,
+    "internship_zh": "学校的IDR提供按专业的毕业生去向和自报起薪看板；本次未能读取文理和理工学院2025届的数据，故不给出薪资和雇主榜。",
+    "internship_en": "IDR publishes outcomes and self-reported starting salaries by major; CLA and CSE class-of-2025 figures could not be read, so no salary or employer list.",
+    "top_employers": [],
+    "median_salary_usd": null,
+    "accelerated_masters": null,
+    "grad_school_zh": "商学院（Carlson）2025届平均起薪73,149美元、中位数70,000美元，但这不是全校数据。本硕连读项目本次未核实。",
+    "grad_school_en": "Carlson (business) reports a $73,149 mean and $70,000 median starting salary for 2025, not university-wide. Accelerated BS/MS options were not verified.",
+    "outcomes_sources": [
+      "https://idr.umn.edu/reports-by-topic-student-outcomes/undergraduate-outcomes-by-major-program",
+      "https://careerhelp.umn.edu/career-outcomes",
+      "https://carlsonschool.umn.edu/undergraduate/careers/employment-statistics"
+    ]
+  },
+  "money": {
+    "merit_for_intl": "yes",
+    "merit_zh": "Global Excellence奖学金：每年5,000至20,000美元，最长四年，需保持学业进度和F-1身份；录取时决定，之后不能因困难或成绩调整。",
+    "merit_en": "Global Excellence: $5,000-$20,000/yr for up to four years, needing satisfactory progress and F-1 status; decided at admission, not adjustable later.",
+    "need_aid_for_intl": "limited",
+    "ed_zh": "未发现ED。EA I：11月1日截止，1月31日前出结果；EA II：12月1日，2月28日前；常规：1月1日，3月31日前。",
+    "ed_en": "No binding ED was found. EA I: Nov 1, decision by Jan 31; EA II: Dec 1, by Feb 28; Regular: Jan 1, by Mar 31.",
+    "money_sources": [
+      "https://admissions.tc.umn.edu/global-excellence-scholarships",
+      "https://admissions.tc.umn.edu/admissions/freshman-admission-university-minnesota-twin-cities",
+      "https://idr.umn.edu/sites/idr.umn.edu/files/cds_2025_2026_tc_0.pdf"
+    ]
+  }
+}

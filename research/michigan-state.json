@@ -1,0 +1,247 @@
+{
+  "id": "michigan-state",
+  "updated": "2026-12-05",
+  "pros": [
+    {
+      "area": "money",
+      "zh": "所有被录取的国际生自动参评非本州奖学金（3,000至18,000美元/年），2025-26国际新生76%获助学金，平均约19,348美元。",
+      "en": "Every admitted international student is auto-considered for a Non-resident Scholarship ($3k-$18k); 76% of 2025-26 intl freshmen got gift aid, avg ~$19,348."
+    },
+    {
+      "area": "academics",
+      "zh": "统计与概率（BA/BS）、数据科学（BS，自然科学院CMSE）、心理学（BA/BS）、传播学（BA）都有，选择面宽。",
+      "en": "Statistics and Probability (BA/BS), Data Science (BS, CMSE), Psychology (BA/BS) and Communication (BA) are all offered, so there is room to explore."
+    },
+    {
+      "area": "cost",
+      "zh": "2026-27国际新生估算总费用约73,100美元，在公立大学中偏低；中西部生活成本也较低。",
+      "en": "Estimated 2026-27 international first-year cost is about $73,100, lower than many public peers; Midwest living costs are also modest."
+    },
+    {
+      "area": "location",
+      "zh": "CATA校园公交对MSU学生免费，安全夜间有Safe Ride；校内一般不需要车。",
+      "en": "CATA campus buses are free for MSU students and ASMSU runs a free late-night Safe Ride, so a car is usually unnecessary."
+    },
+    {
+      "area": "campus",
+      "zh": "提前行动（EA）截止11月1日，1月15日前出结果；EA不绑定，可比较多校录取。",
+      "en": "Early Action deadline is Nov 1 with a decision by Jan 15; EA is non-binding, so you can compare offers."
+    }
+  ],
+  "cons": [
+    {
+      "area": "campus",
+      "zh": "规模很大：本科生约4.1万，师生比16.7:1，安静的学生需要主动找教授、助教和顾问。",
+      "en": "Very large: ~41,000 undergrads and a 16.7:1 student-faculty ratio; a quiet student must actively seek out professors and advisors."
+    },
+    {
+      "area": "academics",
+      "zh": "没有独立的认知科学本科专业（只查到辅修和研究生方向）；计算机在工程学院，需大一后以3.0综合GPA申请二次录取。",
+      "en": "No standalone cognitive science major found (minor and grad specialization only); CS sits in Engineering and needs a 3.0 combo GPA via secondary admission."
+    },
+    {
+      "area": "location",
+      "zh": "东兰辛是典型大学城，机会和实习机会相对少；离底特律机场约90分钟车程，离芝加哥约3.5小时。",
+      "en": "East Lansing is a classic college town with fewer local internships; Detroit airport is ~90 min away and Chicago ~3.5 hours (estimates)."
+    },
+    {
+      "area": "living",
+      "zh": "新生须住校内连续四个学期（两年），违反可能被终止学籍，例外申请很有限。",
+      "en": "First-years must live on campus for four semesters (two years) with limited exceptions; MSU says non-compliance can end enrollment."
+    },
+    {
+      "area": "location",
+      "zh": "冬季冷，1月平均最低温约17°F（约-8°C）。",
+      "en": "Cold winters: January average low is about 17°F."
+    }
+  ],
+  "location": {
+    "safety_zh": "东兰辛为大学城；MSU警察局按Clery法案发布年度安全与消防报告。ASMSU提供免费夜间Safe Ride，只送到学生住址。本次未逐项核对犯罪统计。",
+    "safety_en": "East Lansing is a college town; MSU publishes a Clery security report and ASMSU runs a free late-night Safe Ride home. Crime stats not checked in detail.",
+    "safety_sources": [
+      "https://dpps.msu.edu/safety-tools/security-fire-safety-report",
+      "https://asmsu.msu.edu/home/services/safe-ride/",
+      "https://oiss.isp.msu.edu/life-us-greater-lansing/life-us/us-laws-safety/msu-campus-safe/"
+    ],
+    "jan_avg_low_f": 17,
+    "jul_avg_high_f": 83,
+    "climate_sources": [
+      "https://data.rcc-acis.org/StnData?params=%7B%22sid%22%3A%22USW00014836%22%2C%22sdate%22%3A%222010-01%22%2C%22edate%22%3A%222010-12%22%2C%22elems%22%3A%5B%7B%22name%22%3A%22maxt%22%2C%22interval%22%3A%22mly%22%2C%22duration%22%3A%22mly%22%2C%22reduce%22%3A%22mean%22%2C%22normal%22%3A%221%22%7D%2C%7B%22name%22%3A%22mint%22%2C%22interval%22%3A%22mly%22%2C%22duration%22%3A%22mly%22%2C%22reduce%22%3A%22mean%22%2C%22normal%22%3A%221%22%7D%5D%7D"
+    ],
+    "airport": {
+      "code": "LAN",
+      "name": "Capital Region International Airport (Lansing)",
+      "drive_minutes": 20
+    },
+    "china_flights": {
+      "nonstop_airport": "DTW",
+      "drive_minutes_to_it": 90,
+      "routes": [
+        "DTW–PVG (Delta)"
+      ],
+      "sources": [
+        "https://news.delta.com/delta-to-optimize-china-us-services-to-deliver-more-premium-and-convenient-travel-experience-SC.md"
+      ]
+    },
+    "internship_hub": {
+      "metro": "Chicago",
+      "drive_minutes": 210
+    },
+    "hub_note_zh": "离芝加哥约3.5小时车程（估算）；密歇根本地有通用、福特等雇主，本科毕业生一半以上留在密歇根州。",
+    "hub_note_en": "About 3.5 hours' drive to Chicago (estimate); Michigan employers like GM and Ford are close, and over half of new grads stay in Michigan."
+  },
+  "campus": {
+    "student_faculty_ratio": 16.7,
+    "pct_classes_under_20": null,
+    "cds_year": "2025-26",
+    "cds_source": "https://edge.sitecorecloud.io/michiganstab57e-msustrategi129d-prod9868-7e5e/media/project/msu/ir/docs/cds/cds-2025-2026.pdf",
+    "housing_guarantee_years": null,
+    "first_year_live_on_required": true,
+    "housing_zh": "新生须住校连续四个学期（不含暑期），例外有限；官方页面未写明房源保证，并说明房源紧张时可能使用过渡住房。",
+    "housing_en": "First-years must live on campus for four semesters (summer excluded), with limited exceptions. No housing guarantee is stated, and overflow housing may be used.",
+    "housing_sources": [
+      "https://liveon.msu.edu/incoming-student-housing",
+      "https://liveon.msu.edu/housing-exceptions"
+    ],
+    "intl_pct": 0.047,
+    "china_undergrads": null,
+    "intl_sources": [
+      "https://edge.sitecorecloud.io/michiganstab57e-msustrategi129d-prod9868-7e5e/media/project/msu/ir/docs/cds/cds-2025-2026.pdf",
+      "https://statenews.com/article/2025/09/msu-seemingly-spared-from-anticipated-international-student-decline"
+    ],
+    "mental_health_zh": "CAPS新生先做不超过30分钟的初次咨询（Zoom或电话），24小时危机热线517-355-8270按1。费用和等待时间页面未写明。",
+    "mental_health_en": "CAPS starts with a consultation of up to 30 min (Zoom/phone); 24/7 crisis line 517-355-8270, press 1. Cost and wait times are not stated on the page.",
+    "mental_health_sources": [
+      "https://uhw.msu.edu/health-and-wellbeing-services/mental-health-and-trauma-support/caps"
+    ],
+    "intl_support_zh": "国际学生与学者办公室（OISS）负责签证与保险。2025年秋全校中国学生约1,035人（含研究生），本科生人数未单独公布。",
+    "intl_support_en": "OISS handles visas and insurance. Fall 2025 had about 1,035 students from China (all levels, per the student paper); undergrad-only count is not published.",
+    "vibe_zh": "典型的大型公立“校园文化”学校，体育和社团氛围浓；资源多但要主动争取，适合愿意自己找机会的学生。",
+    "vibe_en": "A big-public, sports-and-clubs campus: many resources, but you have to seek them out. Better for self-starters than for students wanting built-in attention."
+  },
+  "living": {
+    "car_needed": "no",
+    "transit_zh": "CATA校园线路对MSU学生免费；Night Owl覆盖凌晨时段；ASMSU Safe Ride免费送回住处。",
+    "transit_en": "CATA campus routes are free for MSU students; Night Owl covers early-morning hours; ASMSU Safe Ride is free to your home address.",
+    "night_safe_ride": true,
+    "asian_grocery_zh": "Grand River大道上有Fresh International Market（原Oriental Mart），为本地最大泛亚洲超市；营业情况请出行前确认。",
+    "asian_grocery_en": "Fresh International Market (formerly Oriental Mart) on Grand River Ave is the area's largest pan-Asian store; the sources are dated, so confirm it is open.",
+    "health_insurance_usd": 3998,
+    "health_zh": "国际生自动加入MSU学生保险（Aetna），2026-27全年约3,998美元（秋季1,999+春季1,999）；有符合条件的保险可申请豁免。",
+    "health_en": "International students are auto-enrolled in the MSU Aetna plan: $1,999 Fall + $1,999 Spring/Summer, about $3,998 for 2026-27; waiver needs qualifying coverage.",
+    "living_sources": [
+      "https://www.cata.org/MSU",
+      "https://asmsu.msu.edu/home/services/safe-ride/",
+      "https://myahpcare.com/wp-content/uploads/MSU_PC_INTL-26-27.pdf",
+      "https://hr.msu.edu/benefits/stu-grad-asst/internatl-stu-health.html",
+      "https://www.fox47news.com/neighborhoods/east-lansing-okemos/oriental-mart-will-reopen-as-fresh-international-market-after-extensive-renovation"
+    ]
+  },
+  "cost": {
+    "coa_total_usd": 73100,
+    "coa_year": "2026-27",
+    "summer_housing_zh": "本次未核实国际生暑期留校住宿及价格。",
+    "summer_housing_en": "Summer on-campus housing for international students and its price were not verified.",
+    "cost_zh": "官方估算：学费45,040、杂费1,966、食宿14,146、医疗3,998、书本1,420、个人3,930、旅行2,600美元。东兰辛租房成本中等。",
+    "cost_en": "Official estimate: tuition $45,040, fees $1,966, room/board $14,146, medical $3,998, books $1,420, personal $3,930, travel $2,600. Local rent is moderate.",
+    "cost_sources": [
+      "https://admissions.msu.edu/cost-aid/default.aspx"
+    ]
+  },
+  "academics": {
+    "majors": {
+      "cs": {
+        "offered": true,
+        "name": "Computer Science (BS, College of Engineering)",
+        "stem_opt": true,
+        "entry": "gpa-gate",
+        "zh": "先修课通过后申请二次录取：综合GPA须达3.0，微积分MTH 132/133各2.0以上、PHY 183、CSE 231、EGR 100；在校满28学分后可申请。",
+        "en": "Secondary admission after prerequisites: 3.0 combo GPA, MTH 132/133 (2.0+), PHY 183, CSE 231, EGR 100, 28+ MSU credits. CS is STEM-designated (CIP 11.0701)."
+      },
+      "stats_ds": {
+        "offered": true,
+        "name": "Statistics and Probability (BA/BS); Data Science (BS)",
+        "stem_opt": true,
+        "entry": null,
+        "zh": "统计在自然科学院，BS偏理科数学，BA偏文理；数据科学BS由CMSE开设。入学规则本次未核实，CIP通常为STEM（27.0501/30.7001）。",
+        "en": "Statistics is in Natural Science (BS math/science-heavy, BA more arts); Data Science BS is run by CMSE. Entry rules not verified; these CIPs are normally STEM."
+      },
+      "cogsci": {
+        "offered": false,
+        "name": null,
+        "stem_opt": null,
+        "entry": null,
+        "zh": "只查到认知科学辅修（18学分，语言学系）和研究生专修，未找到独立本科专业。需要认知科学可考虑神经科学、心理学加辅修。",
+        "en": "Only a Cognitive Science minor (18 credits) and a grad specialization were found, no undergrad major. Neuroscience or psychology plus the minor may substitute."
+      },
+      "psych": {
+        "offered": true,
+        "name": "Psychology (BA/BS, College of Social Science)",
+        "stem_opt": null,
+        "entry": null,
+        "zh": "BA和BS都有。是否属STEM取决于I-20上的CIP，本次未核实MSU所用CIP；入学规则也未核实。",
+        "en": "Both BA and BS exist. STEM status depends on the CIP on your I-20, which was not verified for MSU; entry rules were not verified either."
+      },
+      "comm": {
+        "offered": true,
+        "name": "Communication (BA); also Advertising Management (BS), Public Relations",
+        "stem_opt": false,
+        "entry": null,
+        "zh": "传播艺术与科学学院有传播学BA、广告管理BS等；部分专业历史上限制名额，当前入学规则未核实。传播类CIP一般不属STEM，OPT为1年。",
+        "en": "Comm Arts and Sciences offers Communication BA, Advertising Management BS etc.; older catalogs capped some majors, current rules unverified. Not STEM."
+      },
+      "econ": {
+        "offered": true,
+        "name": "Economics (BA/BS, College of Social Science)",
+        "stem_opt": false,
+        "entry": null,
+        "zh": "BA和BS都有；入学规则未核实。一般经济学CIP（45.0601）不在STEM清单，OPT为1年。",
+        "en": "Both BA and BS exist; entry rules not verified. General Economics (CIP 45.0601) is not on the STEM list, so OPT is 1 year."
+      }
+    },
+    "undeclared_ok": true,
+    "declare_by_zh": "本次未核实；工程偏好生须在56学分前获二次录取",
+    "declare_by_en": "Not verified; Engineering Preference students must be admitted before 56 credits",
+    "switch_zh": "换入计算机须通过工程学院二次录取（综合GPA 3.0）；其他学院的换专业规则本次未核实。",
+    "switch_en": "Switching into CS requires Engineering secondary admission (3.0 combo GPA); rules for other colleges were not verified.",
+    "large_intro_classes_zh": "CDS 2025-26的班级规模表在PDF中为空，无法给出小班比例；对大型公立校，入门课很可能是大班。",
+    "large_intro_classes_en": "The CDS 2025-26 class-size table is blank in the PDF, so no small-class share is given; at a university this size intro classes are likely large.",
+    "academics_sources": [
+      "https://engineering.msu.edu/admissions/undergraduate",
+      "https://admissions.msu.edu/academics/majors-degrees-programs/psychology",
+      "https://admissions.msu.edu/academics/majors-degrees-programs/economics",
+      "https://cmse.msu.edu/Academics/undergrad_program/bsds.aspx",
+      "https://admissions.msu.edu/academics/majors-degrees-programs/statistics",
+      "https://comartsci.msu.edu/node/744",
+      "https://www.cogsci.msu.edu/ugradreqs.html",
+      "https://www.ice.gov/doclib/sevis/pdf/stemList2024.pdf",
+      "https://edge.sitecorecloud.io/michiganstab57e-msustrategi129d-prod9868-7e5e/media/project/msu/ir/docs/cds/cds-2025-2026.pdf"
+    ]
+  },
+  "outcomes": {
+    "has_coop": false,
+    "internship_zh": "职业服务网络公布：2021-25届本科生93%已就业或升学，其中26%继续深造，半数以上留在密歇根。学校层面的雇主榜和薪资中位数页面未提供。",
+    "internship_en": "Career Services Network: 93% of 2021-25 bachelor grads working or studying (26% further study); over half stay in Michigan. No university-wide employer list.",
+    "top_employers": [],
+    "median_salary_usd": null,
+    "accelerated_masters": null,
+    "grad_school_zh": "本次未核实本硕连读项目。商学院2024届公布的起薪中位数为69,000美元，但这不是全校数据。",
+    "grad_school_en": "Accelerated BS/MS options were not verified. The Broad business college reports a $69,000 median starting salary for 2024, but that is not university-wide.",
+    "outcomes_sources": [
+      "https://careernetwork.msu.edu/outcomes/",
+      "https://broad.msu.edu/app/uploads/2024/12/Broad-Undergrad-Employment-Report-24-Palmer-Center.pdf"
+    ]
+  },
+  "money": {
+    "merit_for_intl": "yes",
+    "merit_zh": "非本州奖学金3,000至18,000美元/年，所有被录取国际生自动参评，名额有限；荣誉学院卓越奖学金13,000美元/年，可连续八学期。",
+    "merit_en": "Non-resident Scholarship $3,000-$18,000/yr, auto-considered but limited (renewal unstated); Honors Excellence $13,000/yr over eight semesters.",
+    "need_aid_for_intl": "limited",
+    "ed_zh": "页面只列出EA：11月1日截止，1月15日前出结果，非绑定。CDS显示约1,054名国际生获校内助学金，平均18,450美元。",
+    "ed_en": "Only Early Action is listed: Nov 1, decision by Jan 15, non-binding. The CDS shows 1,054 international undergrads got institutional aid, avg $18,450.",
+    "money_sources": [
+      "https://admissions.msu.edu/cost-aid/scholarships/international.aspx",
+      "https://edge.sitecorecloud.io/michiganstab57e-msustrategi129d-prod9868-7e5e/media/project/msu/ir/docs/cds/cds-2025-2026.pdf"
+    ]
+  }
+}

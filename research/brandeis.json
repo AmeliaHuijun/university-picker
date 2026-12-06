@@ -1,0 +1,259 @@
+{
+  "id": "brandeis",
+  "updated": "2026-12-05",
+  "pros": [
+    {
+      "area": "campus",
+      "zh": "师生比8:1，约59%的本科班级人数在2至19人，小班教学多，安静的学生也容易被老师看见。",
+      "en": "Student-faculty ratio is 8:1 and about 59% of undergrad class sections have 2-19 students, so quiet students are easier to notice."
+    },
+    {
+      "area": "location",
+      "zh": "位于波士顿近郊沃尔瑟姆，实习和科技、医疗、金融雇主近；波士顿洛根机场有国泰直飞香港。",
+      "en": "Waltham sits just outside Boston, close to tech, health and finance employers; Logan airport has a Cathay nonstop to Hong Kong."
+    },
+    {
+      "area": "outcomes",
+      "zh": "2025届98%在毕业六个月内就业、读研或从事其他活动（知晓率70%）；雇主含微软、谷歌、高盛、Cisco等。",
+      "en": "98% of the Class of 2025 was employed, in grad school or otherwise engaged within six months (70% known); employers include Microsoft, Google, Goldman."
+    },
+    {
+      "area": "living",
+      "zh": "新生须住校，并保证连续四个学期校内住宿；国际生全年医保约4,700美元。",
+      "en": "First-years live on campus with four consecutive semesters of housing guaranteed; the international plan is about $4,700 for the year."
+    },
+    {
+      "area": "money",
+      "zh": "国际生可在录取时被评奖学金（如Wien国际奖学金），CDS显示146名国际本科生获校内资助，平均约57,906美元。",
+      "en": "International students are considered for scholarships (e.g. Wien) at admission; the CDS shows 146 got institutional aid, averaging about $57,906."
+    }
+  ],
+  "cons": [
+    {
+      "area": "cost",
+      "zh": "学费73,080美元，按官方预算新生校内住宿加餐食书本约96,100美元/年，另有医保、国际生费等，是私立中偏贵的。",
+      "en": "Tuition is $73,080; budget items for an on-campus first-year come to about $96,100 before insurance and international fees. Expensive."
+    },
+    {
+      "area": "money",
+      "zh": "奖学金只能在录取时被考虑，拿到录取通知后不能再申请；对国际生考虑家庭需求（need-aware）。",
+      "en": "International scholarships are decided at admission only (no applying after the offer) and are need-sensitive, so aid can affect admission."
+    },
+    {
+      "area": "academics",
+      "zh": "没有找到统计或数据科学本科专业和认知科学专业，只有计算机、应用数学、神经科学、心理学等相近专业。",
+      "en": "No statistics, data science or cognitive science major was found; related options are CS, applied math, neuroscience, psychology and linguistics."
+    },
+    {
+      "area": "campus",
+      "zh": "本科生约3,400人，规模小、专业选择少；中国学生345人，占国际本科生约三分之二，社群大但国际多样性有限。",
+      "en": "About 3,400 undergrads, so fewer majors and resources; Chinese students number 345, about two-thirds of international undergrads, which limits diversity."
+    },
+    {
+      "area": "location",
+      "zh": "1月平均最低温约23°F（约-5°C），冬季寒冷多雪；校园在郊区，进市区要靠通勤或校车。",
+      "en": "January average low is about 23°F; the campus is suburban, so trips into Boston depend on shuttles or commuter rail."
+    }
+  ],
+  "location": {
+    "safety_zh": "校园在沃尔瑟姆郊区；学校公布Clery年度安全报告，学生报纸称2025年报告中宿舍内案件占比较突出。夜间出行和周边情况本次未逐项核实。",
+    "safety_en": "Suburban Waltham campus; Brandeis publishes Clery reports, and the student paper said residence-hall offenses stood out in 2025. Night travel not checked.",
+    "safety_sources": [
+      "https://www.brandeis.edu/university-police/safety/statistics.html",
+      "https://www.thejustice.org/article/2025/10/brandeis-annual-security-report-shows-prominence-of-residence-hall-offenses-brandeis"
+    ],
+    "jan_avg_low_f": 23,
+    "jul_avg_high_f": 82,
+    "climate_sources": [
+      "https://data.rcc-acis.org/StnData?params=%7B%22sid%22%3A%22USW00014739%22%2C%22sdate%22%3A%222010-01%22%2C%22edate%22%3A%222010-12%22%2C%22elems%22%3A%5B%7B%22name%22%3A%22maxt%22%2C%22interval%22%3A%22mly%22%2C%22duration%22%3A%22mly%22%2C%22reduce%22%3A%22mean%22%2C%22normal%22%3A%221%22%7D%2C%7B%22name%22%3A%22mint%22%2C%22interval%22%3A%22mly%22%2C%22duration%22%3A%22mly%22%2C%22reduce%22%3A%22mean%22%2C%22normal%22%3A%221%22%7D%5D%7D"
+    ],
+    "airport": {
+      "code": "BOS",
+      "name": "Boston Logan International Airport",
+      "drive_minutes": 30
+    },
+    "china_flights": {
+      "nonstop_airport": "BOS",
+      "drive_minutes_to_it": 30,
+      "routes": [
+        "BOS–HKG (Cathay Pacific)"
+      ],
+      "sources": [
+        "https://news.cathaypacific.com/cathay-pacific-launches-flights-between-boston-and-hong-kong-expanding-north-american-gateways-to-eight"
+      ]
+    },
+    "internship_hub": {
+      "metro": "Boston",
+      "drive_minutes": 25
+    },
+    "hub_note_zh": "离波士顿市区约25分钟车程（估算）。BOS–北京（海南航空）航线本次未能核实，故只列香港。",
+    "hub_note_en": "About 25 minutes' drive to downtown Boston (estimate). A BOS–Beijing Hainan nonstop could not be verified, so only Hong Kong is listed."
+  },
+  "campus": {
+    "student_faculty_ratio": 8,
+    "pct_classes_under_20": 0.593,
+    "cds_year": "2025-26",
+    "cds_source": "https://www.brandeis.edu/institutional-research/docs/cds-2025-26.pdf",
+    "housing_guarantee_years": 2,
+    "first_year_live_on_required": true,
+    "housing_zh": "2026-27新生须住校；官方保证连续四个学期校内住宿，大二学生可参加抽签并有保证，大三、大四不保证。",
+    "housing_en": "First-years must live on campus for 2026-27; four consecutive semesters are guaranteed, rising sophomores are guaranteed, juniors and seniors are not.",
+    "housing_sources": [
+      "https://www.brandeis.edu/dcl/housing-on-campus/new-first-year/",
+      "https://www.brandeis.edu/dcl/housing-on-campus/residence-halls/index.html",
+      "https://www.brandeis.edu/dcl/_docs/housingselectionguide26-27.pdf"
+    ],
+    "intl_pct": 0.158,
+    "china_undergrads": 345,
+    "intl_sources": [
+      "https://www.brandeis.edu/institutional-research/docs/cds-2025-26.pdf",
+      "https://www.brandeis.edu/isso/about/stats.html"
+    ],
+    "mental_health_zh": "咨询中心对学生免费，学年内周一至周五有紧急咨询时段，危机可当天处理；非工作时间有24小时应答服务781-736-3785。",
+    "mental_health_en": "Counseling Center sessions are free; urgent-care hours run Mon-Fri in term and crises get same-day service; 24-hour after-hours line 781-736-3785.",
+    "mental_health_sources": [
+      "https://www.brandeis.edu/counseling/urgent-concerns/index.html",
+      "https://www.brandeis.edu/counseling/hours-location.html",
+      "https://www.brandeis.edu/counseling/faqs.html"
+    ],
+    "intl_support_zh": "ISSO负责签证、OPT和STEM OPT；2025年秋国际本科生528人，国际生共1,002人，来自106个国家。本次未核实写作/英语支持细节。",
+    "intl_support_en": "ISSO handles visas, OPT and STEM OPT; Fall 2025 had 528 international undergrads (1,002 all levels) from 106 countries. Writing/English support not verified.",
+    "vibe_zh": "中小型研究型大学，师生关系紧密、课堂参与多；比大型公立校更容易得到指导，但社团、体育和专业选择较少。",
+    "vibe_en": "Small-to-mid research university with close faculty contact and discussion classes; easier mentoring than at a big public, but fewer majors and activities."
+  },
+  "living": {
+    "car_needed": "helpful",
+    "transit_zh": "官网列有校园班车时刻表，但具体线路、是否通往波士顿和夜间安全接送本次未核实。",
+    "transit_en": "Brandeis posts shuttle schedules, but routes, Boston service and any night safe-ride program were not verified.",
+    "night_safe_ride": null,
+    "asian_grocery_zh": "沃尔瑟姆Moody街有印度超市Patel Brothers；中餐超市Super 88在波士顿Allston，需开车或搭车前往。附近未发现H Mart/99 Ranch。",
+    "asian_grocery_en": "Moody St, Waltham has the Indian market Patel Brothers; Chinese supermarket Super 88 is in Allston, needing a ride. No H Mart or 99 Ranch found nearby.",
+    "health_insurance_usd": 4700,
+    "health_zh": "国际生自动加入学校医保（SHP），2026-27预计全年4,700美元；另收国际生费每学期252美元和新生费635美元（入学学期）。",
+    "health_en": "International students are auto-enrolled in the School Health Plan, projected $4,700 for 2026-27; plus $252/semester international fee and $635 new-student fee.",
+    "living_sources": [
+      "https://www.brandeis.edu/sfs/tuition-calculator",
+      "https://www.brandeis.edu/transportation/shuttles/index.html",
+      "https://www.brandeis.edu/global/student-insights/dining-in-waltham.html",
+      "https://www.sayweee.com/en/grocery-near-me/asian-supermarket-in-usa/massachusetts/city-waltham/chinese-store"
+    ]
+  },
+  "cost": {
+    "coa_total_usd": 96138,
+    "coa_year": "2026-27",
+    "summer_housing_zh": "本次未核实国际生暑假校内住宿；官网有暑期学校住宿页面。",
+    "summer_housing_en": "Summer on-campus housing for international students was not verified; Brandeis has a summer-school housing page.",
+    "cost_zh": "按官方预算新生校内：学费73,080+活动费598+双人间11,560+餐饮8,700+书1,000+个人1,200。未含医保4,700和国际生费、旅费。",
+    "cost_en": "My sum of the first-year on-campus budget: tuition $73,080, fee $598, double $11,560, meals $8,700, books $1,000, personal $1,200. Excludes insurance/travel.",
+    "cost_sources": [
+      "https://www.brandeis.edu/sfs/tuition-calculator"
+    ]
+  },
+  "academics": {
+    "majors": {
+      "cs": {
+        "offered": true,
+        "name": "Computer Science (BA 9.5 courses / BS 14.5 courses)",
+        "stem_opt": true,
+        "entry": null,
+        "zh": "BA偏跨学科，BS偏深入；声明专业有单独流程，入学限制本次未核实。计算机类CIP（11.0701）在STEM清单上。",
+        "en": "BA is a bridge to other fields, BS is in-depth; declaration has its own process and any cap was not verified. CS (CIP 11.0701) is on the STEM list."
+      },
+      "stats_ds": {
+        "offered": false,
+        "name": null,
+        "stem_opt": null,
+        "entry": null,
+        "zh": "专业列表中未找到统计或数据科学本科专业；相近的有应用数学、数学、计量经济（Quantitative Economics）。",
+        "en": "No statistics or data science major in the majors list; nearest are Applied Math, Mathematics and Quantitative Economics. Confirm in the bulletin."
+      },
+      "cogsci": {
+        "offered": false,
+        "name": null,
+        "stem_opt": null,
+        "entry": null,
+        "zh": "专业列表中未找到认知科学专业；可考虑神经科学、心理学或语言学。",
+        "en": "No cognitive science major appears in the list; neuroscience, psychology or linguistics are the nearest options."
+      },
+      "psych": {
+        "offered": true,
+        "name": "Psychology",
+        "stem_opt": null,
+        "entry": null,
+        "zh": "心理学是国际本科生人数最多的专业之一。STEM状态取决于I-20上的CIP，本次未核实；入学规则未核实。",
+        "en": "Psychology is among the top majors for international undergrads. STEM status depends on the CIP on your I-20 and was not verified; entry rules not verified."
+      },
+      "comm": {
+        "offered": true,
+        "name": "Communication and Media Studies",
+        "stem_opt": false,
+        "entry": null,
+        "zh": "招生页专业列表中有传播与媒体研究；本次未核实其为专业还是辅修及入学规则。传播类CIP一般不属STEM。",
+        "en": "Listed on the admissions majors page; whether it is a major or minor and its rules were not verified. Communication CIPs are normally not STEM."
+      },
+      "econ": {
+        "offered": true,
+        "name": "Economics; Quantitative Economics",
+        "stem_opt": false,
+        "entry": null,
+        "zh": "经济学是国际本科生最多的专业；须先修微积分。一般经济学CIP（45.0601）非STEM，计量经济CIP是否STEM未核实。",
+        "en": "Top major for international undergrads; calculus required. General Economics (CIP 45.0601) is not STEM; the quantitative track CIP was not verified."
+      }
+    },
+    "undeclared_ok": true,
+    "declare_by_zh": "大二结束前（逾期会限制大三秋季选课）",
+    "declare_by_en": "End of sophomore year (a registration hold applies otherwise)",
+    "switch_zh": "多数专业可在大二结束前声明或更改；计算机、商科、生物、神经科学等有单独声明流程。",
+    "switch_en": "Most majors can be declared or changed by sophomore year; CS, Business, Biology and Neuroscience have their own declaration processes.",
+    "large_intro_classes_zh": "2025年秋有562个班级，只有10个超过100人、34个50-99人；大班较少。",
+    "large_intro_classes_en": "In the CDS there are 562 class sections: only 10 have 100+ students and 34 have 50-99, so large lectures are uncommon.",
+    "academics_sources": [
+      "https://www.brandeis.edu/institutional-research/docs/cds-2025-26.pdf",
+      "https://brandeis.edu/majors",
+      "https://www.brandeis.edu/computer-science/undergraduate/index.html",
+      "https://www.brandeis.edu/registrar/bulletin/2025-2026/arts-sciences/req-ugrd-beginning-fall-2019/major.html",
+      "https://www.brandeis.edu/registrar/forms/major-minor.html",
+      "https://www.brandeis.edu/advising/firstyears/academics/majors.html",
+      "https://www.ice.gov/doclib/sevis/pdf/stemList2024.pdf"
+    ]
+  },
+  "outcomes": {
+    "has_coop": false,
+    "internship_zh": "Hiatt职业中心举办科技创新招聘会和纽约多校实习招聘会；计算机系每年邀请30多家公司。波士顿地区实习机会多。",
+    "internship_en": "Hiatt runs a technology career fair and a multi-school NYC internship fair; CS invites 30+ companies yearly. Boston offers many internships.",
+    "top_employers": [
+      "Microsoft",
+      "Google",
+      "Goldman Sachs",
+      "Deloitte",
+      "Ernst & Young",
+      "BlackRock",
+      "Cisco",
+      "Broad Institute",
+      "Boston Children's Hospital"
+    ],
+    "median_salary_usd": null,
+    "accelerated_masters": null,
+    "grad_school_zh": "2025届平均全职起薪62,923美元（是平均数，非中位数）；约45%（三年平均）读研。本硕连读项目本次未核实。",
+    "grad_school_en": "Class of 2025 average full-time starting salary $62,923 (average, not median); ~45% go to grad school (three-year). BS/MS options not verified.",
+    "outcomes_sources": [
+      "https://www.brandeis.edu/hiatt/outcomes/class-2025.html",
+      "https://www.brandeis.edu/hiatt/outcomes/index.html",
+      "https://www.brandeis.edu/stories/2026/march/brandeis-outcomes.html",
+      "https://www.brandeis.edu/hiatt/explore/ecosystem/tech-inno.html"
+    ]
+  },
+  "money": {
+    "merit_for_intl": "yes",
+    "merit_zh": "奖学金按学业和个人材料评定且考虑家庭需求，录取通知中会写明，之后不能申请；Wien国际奖学金按需发放，最多续八学期。金额范围本次未核实。",
+    "merit_en": "Scholarships rest on academic/personal records and are need-sensitive, announced with the offer; no applying afterward. Wien awards renew up to 8 semesters.",
+    "need_aid_for_intl": "need-aware",
+    "ed_zh": "ED1截止11月3日（12月11日出结果），ED2截止1月15日（2月5日出结果），具有约束力；拿到ED录取就无法比较其他学校的资助。",
+    "ed_en": "ED1 closes Nov 3 (decision Dec 11), ED2 Jan 15 (decision Feb 5); both binding, so an ED offer means you cannot compare other aid offers (2025-26 CDS).",
+    "money_sources": [
+      "https://www.brandeis.edu/student-financial-services/forms-links/guides/international-financial-aid-information-26-27.html",
+      "https://www.brandeis.edu/student-financial-services/commitment/",
+      "https://www.brandeis.edu/institutional-research/docs/cds-2025-26.pdf"
+    ]
+  }
+}

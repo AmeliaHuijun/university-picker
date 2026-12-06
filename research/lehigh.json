@@ -1,0 +1,250 @@
+{
+  "id": "lehigh",
+  "updated": "2026-12-05",
+  "pros": [
+    {
+      "area": "academics",
+      "zh": "文理学院有认知科学（BA/BS）；工程学院有数据科学BS，还有计算机相关专业，相关方向都在同一所中型大学里。",
+      "en": "Arts and Sciences has Cognitive Science (BA/BS) and Rossin has a Data Science BS plus CS, all inside one mid-sized university."
+    },
+    {
+      "area": "outcomes",
+      "zh": "2025届88%完成过实习或实践学习；平均起薪约77,000美元，577家雇主招聘；国际生机会获得率98%。",
+      "en": "88% of the Class of 2025 did an internship or experiential learning; average starting salary ~$77K, 577 employers hired; 98% for international students."
+    },
+    {
+      "area": "money",
+      "zh": "优异奖学金从5,000美元到全额学费不等，无需另行申请；CDS显示208名国际本科生获校内资助，平均62,165美元。",
+      "en": "Merit scholarships run from $5,000 to full tuition with no separate application; the CDS shows 208 international undergrads got aid averaging $62,165."
+    },
+    {
+      "area": "living",
+      "zh": "大一大二须住校并有住房保证；Lehigh Pass可免费乘坐LANTA公交，校内有班车。",
+      "en": "First- and second-years must live on campus with housing guaranteed; students ride LANTA buses free with Lehigh ID and campus buses run."
+    },
+    {
+      "area": "campus",
+      "zh": "师生比11:1，约42%的班级为2至19人，单个班级100人以上的只有35个。",
+      "en": "Student-faculty ratio is 11:1 and about 42% of sections have 2-19 students; only 35 of 1,030 sections have 100+."
+    }
+  ],
+  "cons": [
+    {
+      "area": "cost",
+      "zh": "2026-27国际本科生官方预算约96,689美元（含医保2,800美元），是私立中偏高的。",
+      "en": "The official 2026-27 international undergraduate budget is about $96,689 including $2,800 insurance, high even among privates."
+    },
+    {
+      "area": "money",
+      "zh": "对国际生考虑申请人家庭需求（need-aware）；援助名额有限，第一年未获助学金，以后也不能再申请。",
+      "en": "Admission is need-aware for international students and aid funds are limited; if you get no aid as a first-year you cannot get it later."
+    },
+    {
+      "area": "location",
+      "zh": "伯利恒是宾州小城，不在大都市；最近的中国直飞机场是纽约JFK，约需近两小时车程。",
+      "en": "Bethlehem is a small PA city; the nearest airport with China nonstops is JFK, roughly two hours' drive (estimate)."
+    },
+    {
+      "area": "academics",
+      "zh": "没有统计学专业；入学时要选学院（文理、工程、商学院），换学院需要申请，满24学分且有12学分在Lehigh。",
+      "en": "No statistics major found; you enter one college (Arts and Sciences, Engineering, Business) and switching needs a petition with 24 credits, 12 at Lehigh."
+    },
+    {
+      "area": "location",
+      "zh": "1月平均最低温约22°F（约-6°C），冬季寒冷。",
+      "en": "Cold winters: January average low is about 22°F."
+    }
+  ],
+  "location": {
+    "safety_zh": "本次未找到2026年Clery报告和夜间安全接送服务的确认信息；校园警察电话610-758-4200，夜间咨询师值班电话610-758-3880。",
+    "safety_en": "The 2026 Clery report and any night safe-ride service were not found. Campus Police is 610-758-4200; the counselor on call is 610-758-3880.",
+    "safety_sources": [
+      "https://studentaffairs.lehigh.edu/content/counseling-psychological-services-ucps"
+    ],
+    "jan_avg_low_f": 22,
+    "jul_avg_high_f": 86,
+    "climate_sources": [
+      "https://data.rcc-acis.org/StnData?params=%7B%22sid%22%3A%22USW00014737%22%2C%22sdate%22%3A%222010-01%22%2C%22edate%22%3A%222010-12%22%2C%22elems%22%3A%5B%7B%22name%22%3A%22maxt%22%2C%22interval%22%3A%22mly%22%2C%22duration%22%3A%22mly%22%2C%22reduce%22%3A%22mean%22%2C%22normal%22%3A%221%22%7D%2C%7B%22name%22%3A%22mint%22%2C%22interval%22%3A%22mly%22%2C%22duration%22%3A%22mly%22%2C%22reduce%22%3A%22mean%22%2C%22normal%22%3A%221%22%7D%5D%7D"
+    ],
+    "airport": {
+      "code": "ABE",
+      "name": "Lehigh Valley International Airport (Allentown)",
+      "drive_minutes": 20
+    },
+    "china_flights": {
+      "nonstop_airport": "JFK",
+      "drive_minutes_to_it": 110,
+      "routes": [
+        "JFK–PEK (Air China)",
+        "JFK–PVG (China Eastern)",
+        "JFK–HKG (Cathay Pacific)"
+      ],
+      "sources": [
+        "https://www.flightsfrom.com/JFK-PEK",
+        "https://www.flightsfrom.com/JFK-PVG"
+      ]
+    },
+    "internship_hub": {
+      "metro": "New York",
+      "drive_minutes": 100
+    },
+    "hub_note_zh": "离纽约约100分钟车程（估算）；机场航线信息来自航班汇总网站，订票前请核对航空公司时刻表。",
+    "hub_note_en": "About 100 minutes' drive to New York (estimate). Route data comes from aggregator sites, so check airline timetables before booking."
+  },
+  "campus": {
+    "student_faculty_ratio": 11,
+    "pct_classes_under_20": 0.417,
+    "cds_year": "2025-26",
+    "cds_source": "https://data.lehigh.edu/sites/data.lehigh.edu/files/682026_CDS-2025-26_Revised_Published.pdf",
+    "housing_guarantee_years": 2,
+    "first_year_live_on_required": true,
+    "housing_zh": "大一、大二学生必须住校内，因此有住房保证；大三及以上抽签，不保证。",
+    "housing_en": "First- and second-year students must live in university housing and are therefore guaranteed a bed; juniors and above use a lottery with no guarantee.",
+    "housing_sources": [
+      "https://auxiliaryservices.lehigh.edu/university-residency-policy",
+      "https://auxiliaryservices.lehigh.edu/housing-selection"
+    ],
+    "intl_pct": 0.062,
+    "china_undergrads": null,
+    "intl_sources": [
+      "https://data.lehigh.edu/sites/data.lehigh.edu/files/682026_CDS-2025-26_Revised_Published.pdf",
+      "https://global.lehigh.edu/oiss/about/statistics"
+    ],
+    "mental_health_zh": "UCPS工作时间可要求紧急预约，非工作时间拨610-758-3880按0找值班咨询师；My SSP提供免费24/7电话和在线支持。个人咨询是否免费未核实。",
+    "mental_health_en": "UCPS gives urgent appointments in office hours; after hours call 610-758-3880, press 0. My SSP is free 24/7. Whether sessions are free not verified.",
+    "mental_health_sources": [
+      "https://studentaffairs.lehigh.edu/content/counseling-psychological-services-ucps",
+      "https://news.lehigh.edu/new-student-support-program-offers-free-247-remote-mental-health-and-well-being-support-for"
+    ],
+    "intl_support_zh": "国际学生与学者办公室（OISS）负责签证和文件；另有国际学术与职业英语中心。全校（含研究生）2025年国际生占12.8%；本科中国人数未公布。",
+    "intl_support_en": "OISS handles visas; an English center (ICAPE) exists. 12.8% of all students were international in 2025; undergrad China count not published.",
+    "vibe_zh": "中型私立研究型大学，工程和商科氛围较强，希腊生活活跃；班级规模中等，主动找教授就能得到关注。",
+    "vibe_en": "Mid-sized private research school with strong engineering/business culture and active Greek life; attention comes if you approach faculty."
+  },
+  "living": {
+    "car_needed": "helpful",
+    "transit_zh": "持Lehigh Pass可免费乘LANTA公交；校内有班车和goLehigh应用；学期内有免费周六班车去购物中心和沃尔玛。夜间接送服务未核实。",
+    "transit_en": "LANTA buses are free with a Lehigh Pass; campus buses and goLehigh app; free Saturday shopping shuttle. Night safe-ride not verified.",
+    "night_safe_ride": null,
+    "asian_grocery_zh": "未查到伯利恒或阿伦敦的H Mart/99 Ranch；可用Weee!等网上配送。本次未核实本地实体亚洲超市。",
+    "asian_grocery_en": "No H Mart or 99 Ranch was confirmed in Bethlehem or Allentown; online delivery such as Weee! is an option. Local physical Asian stores were not verified.",
+    "health_insurance_usd": 2800,
+    "health_zh": "国际生自动加入并被收取学校医保，2026-27预算为2,800美元；另有国际生迎新费200美元和新生体验迎新费459美元（首学期）。",
+    "health_en": "International students are auto-billed for the Lehigh health plan, budgeted $2,800 for 2026-27; plus $200 international and $459 first-year orientation fees.",
+    "living_sources": [
+      "https://global.lehigh.edu/oiss/getting-started/admitted-students/I-20-DS-2019-process/estimate-expenses",
+      "https://auxiliaryservices.lehigh.edu/more-transportation-options/lanta",
+      "https://studentaffairs.lehigh.edu/sites/studentaffairs.lehigh.edu/files/offices/ofye/docs/Family%20Field%20Guide%202026_website.pdf",
+      "https://www.sayweee.com/en/grocery-near-me/asian-supermarket-in-usa/pennsylvania/city-bethlehem"
+    ]
+  },
+  "cost": {
+    "coa_total_usd": 96689,
+    "coa_year": "2026-27",
+    "summer_housing_zh": "官方说明：如暑假留在美国，生活费应按12个月估算；是否能住校内未核实。",
+    "summer_housing_en": "Lehigh says to budget 12 months of living costs if you stay in the US over summer; whether on-campus summer housing is open was not verified.",
+    "cost_zh": "国际生本科预算：学费和杂费72,159、食宿19,230、医保2,800、书本个人2,500美元（9个月）；部分专业另加910美元学院费。",
+    "cost_en": "International undergrad budget (9 months): tuition/fees $72,159, room/board $19,230, insurance $2,800, incidentals $2,500; some programs add $910.",
+    "cost_sources": [
+      "https://global.lehigh.edu/oiss/getting-started/admitted-students/I-20-DS-2019-process/estimate-expenses",
+      "https://www.lehigh.edu/~infao/forms/Final_Lehigh%20COF_2026.pdf"
+    ]
+  },
+  "academics": {
+    "majors": {
+      "cs": {
+        "offered": true,
+        "name": "Computer Science (BA/BS)",
+        "stem_opt": true,
+        "entry": null,
+        "zh": "计算机在工程学院（也有文理学院版本），入学时需选学院；院内选拔规则本次未核实。计算机CIP（11.0701）属STEM。",
+        "en": "CS sits in Engineering (an Arts and Sciences version exists); you pick a college at entry; internal selection rules not verified. CIP 11.0701 is STEM."
+      },
+      "stats_ds": {
+        "offered": true,
+        "name": "Data Science (BS, Rossin; also AI, Machine Learning and Data Science)",
+        "stem_opt": true,
+        "entry": null,
+        "zh": "工程学院设数据科学BS；未找到独立统计学专业。数据科学CIP（30.7001）属STEM；具体入学规则未核实。",
+        "en": "Rossin offers a Data Science BS; no standalone statistics major found. CIP 30.7001 is STEM; entry rules and exact program name not verified."
+      },
+      "cogsci": {
+        "offered": true,
+        "name": "Cognitive Science (BA 14 courses / BS 20 courses)",
+        "stem_opt": true,
+        "entry": null,
+        "zh": "文理学院设认知科学BA和BS，涉及认知心理、哲学、人工智能和神经科学。认知科学CIP（30.2501）属STEM；入学规则未核实。",
+        "en": "Arts and Sciences offers BA and BS (cognitive psychology, philosophy, AI, neuroscience). CIP 30.2501 is STEM; entry rules not verified."
+      },
+      "psych": {
+        "offered": true,
+        "name": "Psychology",
+        "stem_opt": null,
+        "entry": null,
+        "zh": "文理学院设有心理学；本次未核实学位类型、CIP或入学规则，STEM状态以I-20为准。",
+        "en": "Offered in Arts and Sciences; degree type, CIP and entry rules were not verified. STEM status depends on your I-20."
+      },
+      "comm": {
+        "offered": true,
+        "name": "Journalism; Journalism and Science and Environmental Writing",
+        "stem_opt": false,
+        "entry": null,
+        "zh": "没有传播学大类专业，只有新闻学等；要求搭配第二专业或辅修，含数据新闻和统计课程。新闻类CIP一般不属STEM。",
+        "en": "No general communication major, only Journalism options; needs a second major or minor, includes data journalism and statistics. Normally not STEM."
+      },
+      "econ": {
+        "offered": true,
+        "name": "Economics; Business and Economics (College of Business)",
+        "stem_opt": false,
+        "entry": null,
+        "zh": "商学院的经济商科BS有单独入学要求；其他经济学路径本次未核实。一般经济学CIP（45.0601）不在STEM清单。",
+        "en": "The Business and Economics BS has its own entry requirements; other economics routes were not verified. General Economics (CIP 45.0601) is not on the STEM list."
+      }
+    },
+    "undeclared_ok": null,
+    "declare_by_zh": "本次未核实",
+    "declare_by_en": "Not verified",
+    "switch_zh": "换学院须提交申请：已修24学分、其中至少12学分在Lehigh、成绩合格，并由原学院副院长签字，新学院批准。",
+    "switch_en": "Switching colleges takes a petition: 24 credits earned, at least 12 at Lehigh, good standing, associate dean sign-off and approval by the new college.",
+    "large_intro_classes_zh": "2025年秋本科共1,030个班级，100人以上35个、50至99人65个，约42%班级为2至19人。",
+    "large_intro_classes_en": "Fall 2025: 1,030 undergraduate sections, 35 with 100+ students and 65 with 50-99; about 42% have 2-19 students.",
+    "academics_sources": [
+      "https://data.lehigh.edu/sites/data.lehigh.edu/files/682026_CDS-2025-26_Revised_Published.pdf",
+      "https://catalog.lehigh.edu/coursesprogramsandcurricula/artsandsciences/cognitivescience",
+      "https://catalog.lehigh.edu/coursesprogramsandcurricula/engineeringandappliedscience/datascience/",
+      "https://engineering.lehigh.edu/cse/academics/undergraduate",
+      "https://catalog.lehigh.edu/coursesprogramsandcurricula/artsandsciences/journalismandcommunication",
+      "https://advising.lehigh.edu/changing-your-college-or-program",
+      "https://businessundergrad.lehigh.edu/advising/college-change-process",
+      "https://www.ice.gov/doclib/sevis/pdf/stemList2024.pdf"
+    ]
+  },
+  "outcomes": {
+    "has_coop": false,
+    "internship_zh": "2025届88%完成实习或体验式学习；92%在六个月内就业（64%）、升学（24%）或其他（4%），数据覆盖90%毕业生。",
+    "internship_en": "88% of Class of 2025 did an internship or experiential learning; 92% employed (64%), studying (24%) or other (4%) in six months; 90% of grads covered.",
+    "top_employers": [],
+    "median_salary_usd": null,
+    "accelerated_masters": null,
+    "grad_school_zh": "2025届平均起薪约77,000美元（是平均数，非中位数）；约24%升学。本硕连读项目和雇主榜单本次未核实。",
+    "grad_school_en": "Class of 2025 average starting salary ~$77K (average, not median); ~24% study further. BS/MS options and top employers not verified.",
+    "outcomes_sources": [
+      "https://careercenter.lehigh.edu/sites/careercenter.lehigh.edu/files/Accessible_04-10_Digital-FDR-ClassOf2025.pdf",
+      "https://news.lehigh.edu/strong-post-graduation-career-outcomes-reported-from-lehighs-class-of-2025",
+      "https://www2.lehigh.edu/admissions/post-graduation-career-outcomes"
+    ]
+  },
+  "money": {
+    "merit_for_intl": "yes",
+    "merit_zh": "优异奖学金从5,000美元到全额学费，无需另行申请；需要助学金的非美国公民须提交CSS Profile，名额有限，且助学金预算用完时可能被拒录。",
+    "merit_en": "Merit awards run $5,000 to full tuition, no separate application; aid needs the CSS Profile, funds are limited and admission may be declined if aid runs out.",
+    "need_aid_for_intl": "need-aware",
+    "ed_zh": "ED1截止11月1日（12月5日出结果），ED2截止1月1日（2月5日出结果），均有约束力；2025年入学班ED共录取966人（申请2,040人）。",
+    "ed_en": "ED1 closes Nov 1 (decision Dec 5), ED2 Jan 1 (Feb 5); both binding, so you cannot compare other offers. Fall 2025: 966 ED admits of 2,040 applicants.",
+    "money_sources": [
+      "https://www2.lehigh.edu/admissions/international-students",
+      "https://catalog.lehigh.edu/informationofgeneralinterest/financialaid/applicationprocedures/",
+      "https://data.lehigh.edu/sites/data.lehigh.edu/files/682026_CDS-2025-26_Revised_Published.pdf"
+    ]
+  }
+}

@@ -1,0 +1,251 @@
+{
+  "id": "indiana-bloomington",
+  "updated": "2026-12-05",
+  "pros": [
+    {
+      "area": "cost",
+      "zh": "国际生九个月官方预算约61,156美元（页面未标注学年），在大型研究型大学中偏低；学费为定额，可在秋春及短学期修满40学分。",
+      "en": "The official nine-month international budget is about $61,156 (page does not label the year), low for a big research university; flat tuition covers 40 credits."
+    },
+    {
+      "area": "academics",
+      "zh": "Luddy学院有数据科学BS和商务智能与数据科学BS（与Kelley联合）；计算机BS也在Luddy；另有认知科学BA/BS等。",
+      "en": "Luddy offers a Data Science BS and a Business Intelligence and Data Science BS with Kelley, plus CS; a Cognitive Science BA/BS also exists."
+    },
+    {
+      "area": "money",
+      "zh": "Global Excellence奖学金为四年期，2月1日前材料齐全即可参评；OIS页面称学业奖学金约1,000至11,000美元；中国公民另有C.V. Starr奖学金。",
+      "en": "Global Excellence is a four-year merit award (Feb 1 deadline; an OIS page says ,000-1,000); Chinese citizens may also get the C.V. Starr scholarship."
+    },
+    {
+      "area": "living",
+      "zh": "校内公交对IU学生免费，部分Bloomington Transit线路用学生证免费；IU Ride夜间接送；不需要车。",
+      "en": "Campus buses are fare-free for IU students, select Bloomington Transit routes are free with a CrimsonCard, and IU Ride runs at night; no car needed."
+    },
+    {
+      "area": "campus",
+      "zh": "CAPS对已交健康费的学生免费，24小时危机热线812-855-5711按1；工作日有当天紧急drop-in，另有TimelyCare 24/7。",
+      "en": "CAPS is free to students who paid the health fee, with a 24/7 crisis line (812-855-5711, press 1), weekday same-day drop-in and TimelyCare 24/7."
+    }
+  ],
+  "cons": [
+    {
+      "area": "location",
+      "zh": "小城大学城，离最近的中国直飞机场芝加哥ORD约4.5至5小时车程，只有国泰到香港；到芝加哥实习也很远。",
+      "en": "A small college town about 4.5-5 hours' drive from Chicago O'Hare, whose only China-region nonstop is Cathay to Hong Kong; Chicago internships are far."
+    },
+    {
+      "area": "campus",
+      "zh": "本科生约3.8万，师生比17:1，仅约35%的班级为2至19人，另有303个班级超过100人。",
+      "en": "About 38,000 undergrads, 17:1 ratio, only ~35% of sections have 2-19 students, and 303 have 100+; quiet students must seek out attention."
+    },
+    {
+      "area": "money",
+      "zh": "CDS显示785名国际本科生获校内资助，平均约13,865美元（2024-25年度），远不够覆盖费用；国际生没有全额奖学金。",
+      "en": "The CDS shows 785 international undergrads got institutional aid averaging ~$13,865 (2024-25), far from covering costs; no full awards."
+    },
+    {
+      "area": "academics",
+      "zh": "计算机和数据科学默认先进University Division，满30学分、GPA 2.0且英语写作C以上才能进专业；直接录取门槛较高（旧公告3.75 GPA）。",
+      "en": "CS and Data Science start in University Division: 30 credits, 2.0 GPA, C in English composition; direct admission is tougher (3.75 GPA, older bulletin)."
+    },
+    {
+      "area": "campus",
+      "zh": "国际生人数近年下降（OIS：2024年5,037人到2025年4,461人），中国学生社群变小；在校中国本科生人数未公布。",
+      "en": "International numbers fell (OIS: 5,037 in 2024 to 4,461 in 2025); the Chinese undergraduate count is not published."
+    }
+  ],
+  "location": {
+    "safety_zh": "IU警察局在Protect IU网站发布年度安全报告（2025版称犯罪统计将放在2026版）；IU Ride学生运营的夜间接送限布鲁明顿市区内。周边犯罪数据本次未核对。",
+    "safety_en": "IUPD posts Annual Security Reports on Protect IU (2025 page says crime stats come in the 2026 edition); IU Ride runs at night in city limits.",
+    "safety_sources": [
+      "https://protect.iu.edu/iu-police-department/campus-security-reports/annual-security-reports/2025/index.html",
+      "https://iuride.indiana.edu/about/",
+      "https://bloomington.iu.edu/about/safety.html"
+    ],
+    "jan_avg_low_f": 21,
+    "jul_avg_high_f": 85,
+    "climate_sources": [
+      "https://data.rcc-acis.org/StnData?params=%7B%22sid%22%3A%22USC00120784%22%2C%22sdate%22%3A%222010-01%22%2C%22edate%22%3A%222010-12%22%2C%22elems%22%3A%5B%7B%22name%22%3A%22maxt%22%2C%22interval%22%3A%22mly%22%2C%22duration%22%3A%22mly%22%2C%22reduce%22%3A%22mean%22%2C%22normal%22%3A%221%22%7D%2C%7B%22name%22%3A%22mint%22%2C%22interval%22%3A%22mly%22%2C%22duration%22%3A%22mly%22%2C%22reduce%22%3A%22mean%22%2C%22normal%22%3A%221%22%7D%5D%7D"
+    ],
+    "airport": {
+      "code": "BMG",
+      "name": "Monroe County Airport (Bloomington)",
+      "drive_minutes": 15
+    },
+    "china_flights": {
+      "nonstop_airport": "ORD",
+      "drive_minutes_to_it": 290,
+      "routes": [
+        "ORD–HKG (Cathay Pacific)"
+      ],
+      "sources": [
+        "https://www.flightsfrom.com/ORD-HKG",
+        "https://news.cathaypacific.com/cathay-pacific-celebrates-launch-of-daily-non-stop-flights-to-chicago-174737"
+      ]
+    },
+    "internship_hub": {
+      "metro": "Chicago",
+      "drive_minutes": 290
+    },
+    "hub_note_zh": "离芝加哥约4.5至5小时车程（估算），学期中不便往返；本次未核实印第安纳波利斯等近处雇主数据。",
+    "hub_note_en": "About 4.5-5 hours' drive to Chicago (estimate), impractical during term; nearer employers such as Indianapolis were not researched."
+  },
+  "campus": {
+    "student_faculty_ratio": 17,
+    "pct_classes_under_20": 0.349,
+    "cds_year": "2025-26",
+    "cds_source": "https://iuapps.iu.edu/cds/?campus=Bloomington&i=home&p=index&section=I.+Instructional+Faculty+and+Class+Size&year=2025",
+    "housing_guarantee_years": null,
+    "first_year_live_on_required": true,
+    "housing_zh": "新入学的一年级本科生须住校（有例外，如住在25英里内的家中），并需加入餐饮计划；二年级是否保证住房本次未核实。",
+    "housing_en": "New first-year undergrads must live on campus (exemptions exist, e.g. family within 25 miles) and take a meal plan; second-year housing was not verified.",
+    "housing_sources": [
+      "https://housing.indiana.edu/living-on-campus/contracts/residency-exemption.html",
+      "https://housing.indiana.edu/living-on-campus/apply/new-students/index.html"
+    ],
+    "intl_pct": 0.044,
+    "china_undergrads": null,
+    "intl_sources": [
+      "https://iuapps.iu.edu/cds/?campus=Bloomington&i=home&p=index&section=B.+Enrollment+and+Persistence&year=2025",
+      "https://atlas.iu.edu/istart/controllers/dashboard/DashboardEngine.cfm?serviceid=StudentEnrollmentChartServiceProvider",
+      "https://bloomington.iu.edu/about/ranking-statistics.html"
+    ],
+    "mental_health_zh": "CAPS首次为45分钟初次咨询，对已交健康费的学生免费；24小时危机热线812-855-5711按1；工作日8点至4点半有当天紧急drop-in。",
+    "mental_health_en": "CAPS: 45-minute initial consult, free with the health fee; 24/7 crisis line 812-855-5711 (press 1); weekday 8-4:30 same-day drop-in.",
+    "mental_health_sources": [
+      "https://healthcenter.indiana.edu/counseling/index.html",
+      "https://studentlife.indiana.edu/health-well-being/counseling/index.html",
+      "https://healthcenter.indiana.edu/about/emergency-after-hours.html"
+    ],
+    "intl_support_zh": "国际服务办公室（OIS）负责签证和I-20。2025年秋布鲁明顿国际生约4,461人（OIS口径）或4,984人（校方简介），两者不一致；中国本科生人数未公布。",
+    "intl_support_en": "OIS handles visas and I-20s. Fall 2025: about 4,461 international students (OIS) or 4,984 (campus profile); China undergrad count not published.",
+    "vibe_zh": "大型公立大学，校园文化浓、体育和学生社团活跃；学院较多，资源丰富但个体关注需主动争取，适合愿意自己找机会的学生。",
+    "vibe_en": "A big public university with strong campus and sports culture; many schools and resources, but individual attention must be sought, which suits self-starters."
+  },
+  "living": {
+    "car_needed": "no",
+    "transit_zh": "校园公交对IU学生免费；部分Bloomington Transit线路用学生证免费（11、12、14路除外），支付方式可能已改；IU Ride夜间接送（约晚8点至1:45）。",
+    "transit_en": "Campus buses are fare-free; some Bloomington Transit routes are free with a CrimsonCard (not 11, 12, 14), may have changed; IU Ride about 8pm-1:45am.",
+    "night_safe_ride": true,
+    "asian_grocery_zh": "本地有Rong Cheng（亚洲杂货较全）和B-Town International Market，另有南亚为主的Apna Bazaar；Sayweee为线上配送。营业情况请先确认。",
+    "asian_grocery_en": "Bloomington has Rong Cheng (broad Asian selection), B-Town International Market and the South Asian Apna Bazaar; Weee! is online only. Confirm hours first.",
+    "health_insurance_usd": 1916,
+    "health_zh": "国际生自动加入IU保险并计入学费账单，官方预算约1,916美元（页面未标注学年）。",
+    "health_en": "International students are auto-enrolled in the IU plan and billed through the bursar; the official budget is about $1,916 (the page does not label the year).",
+    "living_sources": [
+      "https://bloomington.iu.edu/cost-aid/cost-attendance/international/undergraduate.html",
+      "https://bloomington.iu.edu/about/transportation.html",
+      "https://iuride.indiana.edu/about/",
+      "https://www.idsnews.com/article/2025/07/bloomington-international-markets"
+    ]
+  },
+  "cost": {
+    "coa_total_usd": 61156,
+    "coa_year": "2026-27",
+    "summer_housing_zh": "官方页面只给九个月预算；若夏季留在美国需额外资金，暑期校内住宿是否开放本次未核实。",
+    "summer_housing_en": "The official page gives only a nine-month budget and says summer in the US needs extra funds; on-campus summer housing was not verified.",
+    "cost_zh": "九个月预算：学费及强制费用44,339、食宿12,431、医保1,916、书本及杂费2,470美元，合计61,156美元。该页面未标明学年，按2026-27处理，请核对。",
+    "cost_en": "Nine-month budget: tuition/fees $44,339, housing/food $12,431, insurance $1,916, misc $2,470 = $61,156. Year not labeled on page; treated as 2026-27, verify.",
+    "cost_sources": [
+      "https://bloomington.iu.edu/cost-aid/cost-attendance/international/undergraduate.html"
+    ]
+  },
+  "academics": {
+    "majors": {
+      "cs": {
+        "offered": true,
+        "name": "Computer Science (BS, Luddy School)",
+        "stem_opt": true,
+        "entry": "gpa-gate",
+        "zh": "可直接录取或先进University Division，满30学分、GPA 2.0、英语写作C以上后进入；直接录取门槛来自2020-21旧公告（3.75 GPA），请核对。",
+        "en": "Direct admission or via University Division after 30 credits, 2.0 GPA, C in English composition; direct thresholds from a 2020-21 bulletin, verify. STEM CIP."
+      },
+      "stats_ds": {
+        "offered": true,
+        "name": "Data Science (BS, Luddy); Business Intelligence and Data Science (BS)",
+        "stem_opt": true,
+        "entry": "gpa-gate",
+        "zh": "数据科学和计算机相同，需修满30学分并达到GPA要求；也有与Kelley联合的商务智能与数据科学BS。统计学BS仅在旧公告中见到，未核实现状。",
+        "en": "Data Science follows the CS rule (30 credits, GPA); a joint BS with Kelley exists. A Statistics BS appears only in an older bulletin. STEM CIP likely."
+      },
+      "cogsci": {
+        "offered": true,
+        "name": "Cognitive Science (BA and BS)",
+        "stem_opt": null,
+        "entry": null,
+        "zh": "综合计算机、心理、哲学和神经科学；BS要求更多数学和研究学分。依据为旧公告，现状和入学规则未核实；STEM状态以I-20的CIP为准。",
+        "en": "Interdisciplinary (CS, psychology, philosophy, neuroscience); BS adds math/research credits. From an older bulletin; current rules and STEM status unverified."
+      },
+      "psych": {
+        "offered": true,
+        "name": "Psychology (BS; BA likely)",
+        "stem_opt": null,
+        "entry": null,
+        "zh": "旧公告列有心理学BS；当前学位类型、入学规则和CIP本次未核实，STEM状态以I-20为准。",
+        "en": "An older bulletin lists a Psychology BS; current degree types, entry rules and CIP were not verified, so STEM status depends on your I-20."
+      },
+      "comm": {
+        "offered": null,
+        "name": null,
+        "stem_opt": null,
+        "entry": null,
+        "zh": "本次未能核实Media School本科专业的名称和入学规则。传播类CIP一般不属STEM，OPT为1年。",
+        "en": "The Media School's undergraduate majors and entry rules were not verified. Communication CIPs are normally not STEM (1-year OPT)."
+      },
+      "econ": {
+        "offered": true,
+        "name": "Economics (BA)",
+        "stem_opt": null,
+        "entry": null,
+        "zh": "旧公告把经济学列为文理学院跨系BA；是否有BS、入学规则和STEM状态本次未核实。",
+        "en": "An older bulletin lists Economics as an Arts and Sciences BA; whether a BS exists, entry rules and STEM status were not verified."
+      }
+    },
+    "undeclared_ok": true,
+    "declare_by_zh": "计算机和数据科学：满一学期University Division并修满30学分后；其他专业本次未核实",
+    "declare_by_en": "CS/Data Science: after a semester in University Division with 30 credits; other majors not verified",
+    "switch_zh": "转入Luddy专业须先和Luddy顾问面谈；其他学院的换专业规则本次未核实。",
+    "switch_en": "Moving into a Luddy major starts with a Luddy advisor meeting; other schools' switching rules were not verified.",
+    "large_intro_classes_zh": "2025年秋有4,479个本科班级，100人以上303个、50至99人589个；约35%为2至19人。",
+    "large_intro_classes_en": "Fall 2025: 4,479 undergrad sections; 303 have 100+ students and 589 have 50-99; about 35% have 2-19.",
+    "academics_sources": [
+      "https://iuapps.iu.edu/cds/?campus=Bloomington&i=home&p=index&section=I.+Instructional+Faculty+and+Class+Size&year=2025",
+      "https://bulletins.iu.edu/iub/sice/2020-2021/undergraduate/admission/index.shtml",
+      "https://luddy.iu.edu/academics/undergraduate/bs-data-science.html",
+      "https://luddy.iu.edu/academics/undergraduate/bs-business-intelligence-data-science.html",
+      "https://academics.iu.edu/degrees/bloomington/bachelor-of-arts/cognitive-science.html",
+      "https://bulletins.iu.edu/iub/college/2016-2017/admission/majors-minors/bachelor-science.shtml",
+      "https://www.ice.gov/doclib/sevis/pdf/stemList2024.pdf"
+    ]
+  },
+  "outcomes": {
+    "has_coop": false,
+    "internship_zh": "本次未找到全校本科毕业去向报告。Luddy的计算机BS 2025届自报平均年薪85,996美元（46份样本）；Luddy有自己的职业服务。",
+    "internship_en": "No university-wide outcomes report found. Luddy reports an average $85,996 for CS BS class of 2025 (46 salaries) and has its own career services.",
+    "top_employers": [],
+    "median_salary_usd": null,
+    "accelerated_masters": null,
+    "grad_school_zh": "Luddy研究生2025届平均起薪96,490美元，但本科数据有限。本硕连读项目本次未核实。",
+    "grad_school_en": "Luddy graduate students averaged $96,490 for 2025, but undergraduate data is limited. Accelerated BS/MS options were not verified.",
+    "outcomes_sources": [
+      "https://luddy.iu.edu/docs/career-services-2026-ugrad-handout.pdf",
+      "https://luddy.iu.edu/student-experience/career-services/index.html"
+    ]
+  },
+  "money": {
+    "merit_for_intl": "yes",
+    "merit_zh": "Global Excellence奖学金为四年期学业奖学金，2月1日前材料齐全者参评，金额不等；OIS页面称约1,000至11,000美元、可续四年。中国公民另有C.V. Starr奖学金。",
+    "merit_en": "Global Excellence: four-year merit award, complete applications by Feb 1; OIS page says $1,000-$11,000. Chinese citizens may get the C.V. Starr scholarship.",
+    "need_aid_for_intl": "limited",
+    "ed_zh": "没有ED。提前行动（EA）：11月1日截止，1月15日前出结果，非约束；常规截止日为2月1日。",
+    "ed_en": "No early decision. Early Action: Nov 1, decision by Jan 15, non-binding; the regular deadline is Feb 1.",
+    "money_sources": [
+      "https://bloomington.iu.edu/cost-aid/scholarships/international/",
+      "https://scholarships.indiana.edu/future-scholars/iu-scholarships/index.html",
+      "https://ois.iu.edu/for-parents/english/finances.html",
+      "https://iuapps.iu.edu/cds/?campus=Bloomington&i=home&p=index&section=H.+Financial+Aid&year=2025",
+      "https://iuapps.iu.edu/cds/?campus=Bloomington&i=home&p=index&section=C.+First-Time%2C+%28Freshman%29+Admission&year=2025"
+    ]
+  }
+}

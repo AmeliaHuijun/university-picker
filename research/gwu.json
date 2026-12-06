@@ -1,0 +1,245 @@
+{
+  "id": "gwu",
+  "updated": "2026-12-05",
+  "pros": [
+    {
+      "area": "location",
+      "zh": "校园就在华盛顿特区，政府、智库、国际组织、咨询公司就在身边，应用型和数据类实习机会多；地铁站在校园内。",
+      "en": "Campus sits in Washington DC beside government, think tanks, international bodies and consultancies, so applied and data internships are close."
+    },
+    {
+      "area": "academics",
+      "zh": "统计学BS、数据科学BS（均为STEM）在文理学院；心理与脑科学BA/BS、认知神经科学BS、传播BA和经济BA/BS也都有。",
+      "en": "Statistics BS and Data Science BS (both STEM) are in CCAS, plus Psych and Brain Sciences BA/BS, Cognitive Neuroscience BS, Communication BA, Economics BA/BS."
+    },
+    {
+      "area": "campus",
+      "zh": "师生比13:1，约52%的本科班级人数为2至19人；2,138个班级中仅47个超过100人。",
+      "en": "Student-faculty ratio is 13:1 and about 52% of undergrad sections have 2-19 students; only 47 of 2,138 have 100+."
+    },
+    {
+      "area": "living",
+      "zh": "CAPS对学生免费，24小时危机热线202-994-5300按3；另有TimelyCare免费24/7远程医疗和咨询。",
+      "en": "CAPS is free for students with a 24/7 crisis line (202-994-5300, option 3), and TimelyCare adds free 24/7 telehealth and counseling."
+    },
+    {
+      "area": "outcomes",
+      "zh": "中心称约九成本科生六个月内有明确去向；机会多，但本次未找到2025届本科薪资和雇主榜。",
+      "en": "The career center reports about 9 in 10 undergrads with post-graduation plans within six months; 2025 salary and employer detail was not found."
+    }
+  ],
+  "cons": [
+    {
+      "area": "cost",
+      "zh": "2026-27学费72,000美元，官方估算新生总费用约95,155美元，高年级约98,165美元，还不含医保。",
+      "en": "2026-27 tuition is $72,000; GW's estimate is about $95,155 for new students and $98,165 later, before health insurance."
+    },
+    {
+      "area": "money",
+      "zh": "国际生没有需求型助学金，只有优异奖学金（2024-25手册为5,000至25,000美元/年），录取信中写明。",
+      "en": "International students get no need-based aid, only merit awards ($5,000-$25,000/yr per the 2024-25 brochure), stated in the admission letter."
+    },
+    {
+      "area": "living",
+      "zh": "新生须住校，官方页面称2030届起要住满三年（六个学期）；约30%新生被分到Mount Vernon校区。",
+      "en": "First-years must live on campus, and from the class of 2030 for three years (six semesters); about 30% of first-years live on Mount Vernon campus."
+    },
+    {
+      "area": "campus",
+      "zh": "城市型校园，没有传统的封闭校园感；本科生约1.1万，学生需要主动联系教授和顾问。",
+      "en": "An urban campus without a traditional enclosed feel and ~11,000 undergrads; students must reach out to professors and advisors themselves."
+    },
+    {
+      "area": "location",
+      "zh": "附近没有大型亚洲超市，最近的H Mart在弗吉尼亚州，地铁约一小时。",
+      "en": "No full-size Asian supermarket nearby; the closest H Mart is in Virginia, about an hour by Metro."
+    }
+  ],
+  "location": {
+    "safety_zh": "GW警察局24小时在两个校区巡逻，设有紧急呼叫蓝灯和GW Guardian应用；2023年报告称有夜间免费Safe Ride。DC市区犯罪统计本次未核对。",
+    "safety_en": "GWPD patrols both campuses 24/7 with blue-light phones and the GW Guardian app; a 2023 report lists a free late-night Safe Ride. DC crime data not checked.",
+    "safety_sources": [
+      "https://safety.gwu.edu/annual-security-report",
+      "https://safety.gwu.edu/sites/g/files/zaxdzs6901/files/2025-01/2023_annual_security_and_fire_report_0.pdf"
+    ],
+    "jan_avg_low_f": 30,
+    "jul_avg_high_f": 90,
+    "climate_sources": [
+      "https://data.rcc-acis.org/StnData?params=%7B%22sid%22%3A%22USW00013743%22%2C%22sdate%22%3A%222010-01%22%2C%22edate%22%3A%222010-12%22%2C%22elems%22%3A%5B%7B%22name%22%3A%22maxt%22%2C%22interval%22%3A%22mly%22%2C%22duration%22%3A%22mly%22%2C%22reduce%22%3A%22mean%22%2C%22normal%22%3A%221%22%7D%2C%7B%22name%22%3A%22mint%22%2C%22interval%22%3A%22mly%22%2C%22duration%22%3A%22mly%22%2C%22reduce%22%3A%22mean%22%2C%22normal%22%3A%221%22%7D%5D%7D"
+    ],
+    "airport": {
+      "code": "DCA",
+      "name": "Ronald Reagan Washington National Airport",
+      "drive_minutes": 15
+    },
+    "china_flights": {
+      "nonstop_airport": "IAD",
+      "drive_minutes_to_it": 40,
+      "routes": [
+        "IAD–PEK (Air China)"
+      ],
+      "sources": [
+        "https://www.flydulles.com/newnonstops2026"
+      ]
+    },
+    "internship_hub": {
+      "metro": "Washington DC",
+      "drive_minutes": 0
+    },
+    "hub_note_zh": "校园本身就在华盛顿特区；去杜勒斯机场约40分钟车程（估算）。北京航班频次较低，可能随季节调整，订票前请核对。",
+    "hub_note_en": "Campus is in Washington DC itself; Dulles is about 40 minutes by car (estimate). The Beijing flight is infrequent, maybe seasonal; verify before booking."
+  },
+  "campus": {
+    "student_faculty_ratio": 13,
+    "pct_classes_under_20": 0.517,
+    "cds_year": "2025-26",
+    "cds_source": "https://irp.gwu.edu/sites/g/files/zaxdzs6056/files/2026-04/CDS-PDF-2025-2026.pdf",
+    "housing_guarantee_years": 3,
+    "first_year_live_on_required": true,
+    "housing_zh": "第一、二年必须住校并有保证；官方居住页称2030届起要住满三年，招生页也说三年，具体以学校最新通知为准。",
+    "housing_en": "Years one and two are required and guaranteed; the residency page says the class of 2030 onward must live on campus three years. Confirm with Campus Living.",
+    "housing_sources": [
+      "https://living.gwu.edu/residency-requirement-exemptions",
+      "https://living.gwu.edu/first-year-students"
+    ],
+    "intl_pct": 0.075,
+    "china_undergrads": null,
+    "intl_sources": [
+      "https://irp.gwu.edu/sites/g/files/zaxdzs6056/files/2026-04/CDS-PDF-2025-2026.pdf",
+      "https://facultysenate.gwu.edu/sites/g/files/zaxdzs6626/files/2025-12/faculty_senate_fall_2025_enrollment_update_pre_read.pdf"
+    ],
+    "mental_health_zh": "CAPS免费，先做简短初次咨询；当天预约时段约为中午12点到4点（来源不一致，请核实）；24小时危机热线202-994-5300按3。",
+    "mental_health_en": "CAPS is free, starting with a brief initial consultation; same-day hours are about noon-4pm (sources differ); 24/7 crisis line 202-994-5300, option 3.",
+    "mental_health_sources": [
+      "https://healthcenter.gwu.edu/counseling-and-psychological-services",
+      "https://healthcenter.gwu.edu/caps-appointments"
+    ],
+    "intl_support_zh": "国际服务办公室（ISO）负责签证。2025年秋全校国际生3,281人，中国学生676人（含研究生，本科数未单独公布，口径不明）。",
+    "intl_support_en": "International Services handles visas. Fall 2025: 3,281 international students, China 676 (scope unclear, likely all levels); undergrad-only count not published.",
+    "vibe_zh": "城市型、国际化、实习导向的氛围；学生自主性强，政治和国际关系氛围浓，安静的学生需主动联系教授和顾问。",
+    "vibe_en": "Urban, international and internship-driven, with strong politics and international-affairs culture; quiet students need to approach professors and advisors."
+  },
+  "living": {
+    "car_needed": "no",
+    "transit_zh": "校园内有Foggy Bottom地铁站；去Mount Vernon校区有班车；2023年报告列有GW Safe Ride夜间免费接送。",
+    "transit_en": "Metro service is at Foggy Bottom, with a shuttle to Mount Vernon campus; the 2023 safety report lists a free late-night GW Safe Ride.",
+    "night_safe_ride": true,
+    "asian_grocery_zh": "Trader Joe's（25街）和Whole Foods（I街）在步行范围，但亚洲食品有限；最近的H Mart在弗吉尼亚州Annandale，地铁约一小时。",
+    "asian_grocery_en": "Trader Joe's and Whole Foods are walkable but limited for Asian foods; the nearest H Mart is in Annandale, VA, about an hour by Metro (older sources).",
+    "health_insurance_usd": null,
+    "health_zh": "F-1/J-1学生自动加入GW的Aetna学生医保并加入学费账单；只有大使馆、美国雇主或市场计划才能豁免。2026-27保费本次未找到。",
+    "health_en": "F-1/J-1 students are auto-enrolled in GW's Aetna plan (billed with tuition); waivers need embassy, US-employer or Marketplace plans. 2026-27 premium not found.",
+    "living_sources": [
+      "https://healthcenter.gwu.edu/insurance",
+      "https://safety.gwu.edu/sites/g/files/zaxdzs6901/files/2025-01/2023_annual_security_and_fire_report_0.pdf",
+      "https://gwhatchet.com/?p=1215287"
+    ]
+  },
+  "cost": {
+    "coa_total_usd": 95155,
+    "coa_year": "2026-27",
+    "summer_housing_zh": "校内有暑期住宿页面，国际生是否可住及价格本次未核实。",
+    "summer_housing_en": "GW has a summer housing page; eligibility for international students and the price were not verified.",
+    "cost_zh": "新生估算：学费72,000、杂费420、入学费350、食宿18,160、书本交通杂项4,225美元；高年级总计约98,165美元。不含医保。华盛顿生活成本高。",
+    "cost_en": "First-year estimate: tuition $72,000, fees $420, matriculation $350, housing/food $18,160, books/transport $4,225; later years ~$98,165. Excludes insurance.",
+    "cost_sources": [
+      "https://www.gwu.edu/cost-gw-education"
+    ]
+  },
+  "academics": {
+    "majors": {
+      "cs": {
+        "offered": true,
+        "name": "Computer Science (BS and BA, School of Engineering and Applied Science)",
+        "stem_opt": true,
+        "entry": null,
+        "zh": "BS偏深入，BA须配第二专业或两个辅修；文理学院学生要加修计算机专业需满足入学标准，具体条件本次未核实。计算机CIP属STEM。",
+        "en": "BS is in-depth; BA requires a second major or two minors. CCAS students adding CS must meet admission criteria (not verified). CS CIP 11.0701 is STEM."
+      },
+      "stats_ds": {
+        "offered": true,
+        "name": "Statistics (BS, STEM); Data Science (BS, STEM) in CCAS",
+        "stem_opt": true,
+        "entry": null,
+        "zh": "两个专业在GW学位说明里都标注为STEM；入学规则和大一能否直接申请本次未核实。",
+        "en": "Both are labelled STEM in the GW Bulletin. Entry rules and whether first-years can apply directly were not verified."
+      },
+      "cogsci": {
+        "offered": true,
+        "name": "Cognitive Neuroscience (BS)",
+        "stem_opt": null,
+        "entry": null,
+        "zh": "没有找到“认知科学”专业名称，最接近的是心理与脑科学系的认知神经科学BS。STEM状态以I-20上的CIP为准，本次未核实。",
+        "en": "No major named 'cognitive science' was found; the nearest is the Cognitive Neuroscience BS. STEM status depends on the CIP on your I-20 (not verified)."
+      },
+      "psych": {
+        "offered": true,
+        "name": "Psychological and Brain Sciences (BA and BS)",
+        "stem_opt": null,
+        "entry": null,
+        "zh": "BS要求更多生物和微积分，更偏STEM；BA侧重研究方法和统计。两者都含研究实验课。CIP未核实，STEM状态以I-20为准。",
+        "en": "BS adds biology and calculus and is the STEM-oriented option; BA stresses methods and stats. Both include a research lab. CIP not verified."
+      },
+      "comm": {
+        "offered": true,
+        "name": "Communication (BA, CCAS)",
+        "stem_opt": false,
+        "entry": null,
+        "zh": "传播BA在文理学院；另有媒体与公共事务学院（SMPA）。入学规则未核实。传播类CIP一般不属STEM，OPT为1年。",
+        "en": "Communication BA is in CCAS; the School of Media and Public Affairs is separate. Entry rules not verified. Communication CIPs are normally not STEM (1-yr OPT)."
+      },
+      "econ": {
+        "offered": true,
+        "name": "Economics (BA and BS, CCAS)",
+        "stem_opt": null,
+        "entry": null,
+        "zh": "BA和BS都有；是否STEM取决于I-20上的CIP，本次未核实。入学规则未核实。",
+        "en": "Both BA and BS exist; STEM status depends on the CIP on your I-20, which was not verified. Entry rules not verified."
+      }
+    },
+    "undeclared_ok": true,
+    "declare_by_zh": "文理学院：第四个全日制学期注册期前，或修满45学分后的下学期（以先到者为准）",
+    "declare_by_en": "CCAS: by the registration period of the fourth full-time semester or the term after 45 credits, whichever is first",
+    "switch_zh": "文理学院内部换专业较灵活；转入工程学院等其他学院的规则本次未核实。",
+    "switch_en": "Changing majors within CCAS is fairly flexible; rules for moving into Engineering or other schools were not verified.",
+    "large_intro_classes_zh": "2025年秋本科有2,138个班级，100人以上47个、50至99人163个；约52%为2至19人。",
+    "large_intro_classes_en": "Fall 2025: 2,138 undergrad sections; 47 have 100+ students and 163 have 50-99; about 52% have 2-19.",
+    "academics_sources": [
+      "https://irp.gwu.edu/sites/g/files/zaxdzs6056/files/2026-04/CDS-PDF-2025-2026.pdf",
+      "https://cs.engineering.gwu.edu/undergraduate-programs",
+      "https://bulletin.gwu.edu/arts-sciences/statistics/bs/",
+      "https://bulletin.gwu.edu/arts-sciences/data-science/bs",
+      "https://psychology.columbian.gwu.edu/undergraduate",
+      "https://advising.columbian.gwu.edu/cross-school-majors-minors",
+      "https://www.ice.gov/doclib/sevis/pdf/stemList2024.pdf"
+    ]
+  },
+  "outcomes": {
+    "has_coop": false,
+    "internship_zh": "中心称约九成本科生毕业六个月内有明确去向；华盛顿的实习覆盖政府、智库、非营利组织和咨询。具体数据和雇主榜本次未找到。",
+    "internship_en": "Career center reports ~9 in 10 undergrads with plans in six months; DC offers government, think-tank, nonprofit and consulting internships. Detail not found.",
+    "top_employers": [],
+    "median_salary_usd": null,
+    "accelerated_masters": null,
+    "grad_school_zh": "经济系2019至2023届毕业生薪资中位数为67,000美元（仅经济专业，非全校）。本硕连读项目本次未核实。",
+    "grad_school_en": "GW Economics reports a $67,000 median salary for 2019-2023 majors (economics only, not university-wide). Accelerated BS/MS options were not verified.",
+    "outcomes_sources": [
+      "https://careerservices.gwu.edu/undergraduate-employment-education-outcomes",
+      "https://economics.columbian.gwu.edu/sites/g/files/zaxdzs5966/files/2025-06/career_outcomes-econ_2025.pdf"
+    ]
+  },
+  "money": {
+    "merit_for_intl": "yes",
+    "merit_zh": "所有国际申请者自动参评优异奖学金，录取信中写明（2024-25手册：每年5,000至25,000美元）；“You Are Welcome Here”奖学金需另行申请。续期条件未核实。",
+    "merit_en": "All international applicants are auto-considered; awards are in the admission letter ($5k-$25k/yr per 2024-25 brochure). Renewal terms not verified.",
+    "need_aid_for_intl": "none",
+    "ed_zh": "ED1截止11月1日，ED2和常规轮截止1月5日；ED具有约束力。国际生无需求型助学金，ED约束的代价主要是无法比较奖学金。",
+    "ed_en": "ED1 closes Nov 1; ED2 and Regular close Jan 5; ED is binding. With no need-based aid for internationals, ED mainly costs you scholarship comparison.",
+    "money_sources": [
+      "https://undergraduate.admissions.gwu.edu/financial-aid/scholarships-aid",
+      "https://undergraduate.admissions.gwu.edu/apply/international-applicants",
+      "https://undergraduate.admissions.gwu.edu/apply/first-year-applicants",
+      "https://irp.gwu.edu/sites/g/files/zaxdzs6056/files/2026-04/CDS-PDF-2025-2026.pdf"
+    ]
+  }
+}
