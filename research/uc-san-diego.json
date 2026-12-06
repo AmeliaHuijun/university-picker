@@ -1,0 +1,264 @@
+{
+  "id": "uc-san-diego",
+  "updated": "2026-12-05",
+  "pros": [
+    {
+      "area": "academics",
+      "zh": "认知科学、心理学、经济学、传播学和概率统计在专业列表中没有选拔标记，入学后可直接申报（需在90学分前）。",
+      "en": "Cognitive Science, Psychology, Economics, Communication and Probability & Statistics carry no selective marker; declare via TritonLink before 90 units."
+    },
+    {
+      "area": "money",
+      "zh": "CDS披露有214名本科非居民学生获得校方助学金，平均约10,290美元；国际生有可能拿到小额资助，但不保证。",
+      "en": "The CDS reports 214 nonresident undergrads received institutional aid averaging about $10,290, so a small award is possible but not guaranteed."
+    },
+    {
+      "area": "living",
+      "zh": "2026年新生享两年校内住宿保证（需住满第一年），Triton U-Pass让学生免费乘MTS电车和公交。",
+      "en": "The fall 2026 class gets a two-year housing guarantee if they live on campus all of year one, and the Triton U-Pass gives free MTS trolley and bus rides."
+    },
+    {
+      "area": "location",
+      "zh": "校园有蓝线电车站，天气温和：1月平均最低约50°F，7月平均最高约75°F，几乎没有严寒。",
+      "en": "A trolley station serves campus, and the weather is mild: January average low about 50°F and July average high about 75°F."
+    },
+    {
+      "area": "campus",
+      "zh": "CAPS对注册学生免费，常有当天预约；全天候危机咨询，拨(858) 534-3755选2。",
+      "en": "CAPS counseling is free for registered students with same-day slots often available; after-hours crisis counseling at (858) 534-3755, option 2."
+    }
+  ],
+  "cons": [
+    {
+      "area": "campus",
+      "zh": "生师比19.6:1，2025年秋只有约35%的本科班少于20人，另有316个百人以上大班；被老师看见要靠主动。",
+      "en": "Student-faculty ratio is 19.6:1; only about 35% of Fall 2025 sections had under 20 students and 316 had 100+. You must work to be noticed."
+    },
+    {
+      "area": "academics",
+      "zh": "数据科学和Jacobs工程学院的计算机（CSE）是选拔专业；入学后转入不保证，且要等到第一年暑期后才能申请。",
+      "en": "Data Science and Jacobs' Computer Science (CSE) are selective majors; later entry is not guaranteed and applications open only after the first year."
+    },
+    {
+      "area": "cost",
+      "zh": "2026-27外州/国际新生学费、杂费和食宿合计约77,704美元（CDS），书本、交通、个人开支另计。",
+      "en": "2026-27 nonresident first-year tuition, fees and food/housing total about $77,704 (CDS); books, transport and personal costs are extra."
+    },
+    {
+      "area": "location",
+      "zh": "离洛杉矶（LAX有多条直飞中国航线）车程约2小时；圣地亚哥机场是否有直飞中国航班本次未核实。",
+      "en": "LAX, with many China nonstops, is about a 2-hour drive; I did not verify whether San Diego's airport has any China nonstops."
+    },
+    {
+      "area": "money",
+      "zh": "校方奖学金多限美国公民、永久居民或AB540学生，国际生能拿到什么官方未说清，不能把资助算进预算。",
+      "en": "Many UCSD scholarships are limited to citizens, permanent residents or AB540 students, and what internationals can get is unclear; do not budget on aid."
+    }
+  ],
+  "location": {
+    "safety_zh": "UCSD警察局发布年度安全与消防报告（2025版2026年2月重发）；学生CSO提供日落到日出的校园护送。夜间仍建议结伴。",
+    "safety_en": "UCSD Police publishes an annual security and fire report (2025 edition reissued Feb 2026); student CSOs escort from sunset to sunrise. Go in groups at night.",
+    "safety_sources": [
+      "https://police.ucsd.edu/alerts/clery.html",
+      "https://adminrecords.ucsd.edu/Notices/2026/2026-2-26-1.html",
+      "https://police.ucsd.edu/"
+    ],
+    "jan_avg_low_f": 50,
+    "jul_avg_high_f": 75,
+    "climate_sources": [
+      "https://data.rcc-acis.org/StnData?params=%7b%22sid%22%3a%22USW00023188%22%2c%22sdate%22%3a%222010-01%22%2c%22edate%22%3a%222010-12%22%2c%22elems%22%3a%5b%7b%22name%22%3a%22maxt%22%2c%22interval%22%3a%22mly%22%2c%22duration%22%3a%22mly%22%2c%22reduce%22%3a%22mean%22%2c%22normal%22%3a%221%22%7d%2c%7b%22name%22%3a%22mint%22%2c%22interval%22%3a%22mly%22%2c%22duration%22%3a%22mly%22%2c%22reduce%22%3a%22mean%22%2c%22normal%22%3a%221%22%7d%5d%7d"
+    ],
+    "airport": {
+      "code": "SAN",
+      "name": "San Diego International Airport",
+      "drive_minutes": 25
+    },
+    "china_flights": {
+      "nonstop_airport": "LAX",
+      "drive_minutes_to_it": 120,
+      "routes": [
+        "LAX–PVG (China Eastern, Delta, United)",
+        "LAX–PEK",
+        "LAX–CAN",
+        "LAX–HKG (Delta, daily from 2026-06-06)",
+        "LAX–XMN",
+        "LAX–SZX (Air China)"
+      ],
+      "sources": [
+        "https://www.flightconnections.com/flights-from-los-angeles-lax",
+        "https://flightconnections.com/flights-from-pvg-to-lax",
+        "https://www.flightconnections.com/flights-from-lax-to-szx",
+        "https://thriftytraveler.com/news/airlines/delta-to-fly-los-angeles-to-hong-kong-next-year/"
+      ]
+    },
+    "internship_hub": {
+      "metro": "Los Angeles",
+      "drive_minutes": 120
+    },
+    "hub_note_zh": "到洛杉矶约2小时车程（估计，视交通）；San Diego本地也有雇主，校友调查显示毕业两年后常见雇主含Qualcomm、亚马逊、苹果。",
+    "hub_note_en": "Los Angeles is about 2 hours away (estimate). San Diego has local employers; the career survey lists Qualcomm, Amazon and Apple among top employers."
+  },
+  "campus": {
+    "student_faculty_ratio": 19.6,
+    "pct_classes_under_20": 0.349,
+    "cds_year": "2025-26",
+    "cds_source": "https://ir.ucsd.edu/stats/undergrad/CDS-2025-2026-Final4.pdf",
+    "housing_guarantee_years": 2,
+    "first_year_live_on_required": false,
+    "housing_zh": "2026年新生有两年校内住宿保证，但必须从秋季起住满第一学年、并按时办手续，否则保证作废；未强制住校。",
+    "housing_en": "The fall 2026 class has a two-year guarantee if you live on campus from fall quarter for all of year one and meet deadlines; otherwise it is forfeited.",
+    "housing_sources": [
+      "https://hdhughousing.ucsd.edu/living-on-campus/housing-contract/contract-process.html",
+      "https://iseo.ucsd.edu/_files/student-services/new-program/advising-resources/UG_Housing_2026.pdf",
+      "https://issuu.com/ucsandiego/docs/2026_admit_packet_digital_"
+    ],
+    "intl_pct": 0.121,
+    "china_undergrads": null,
+    "intl_sources": [
+      "https://ir.ucsd.edu/stats/undergrad/CDS-2025-2026-Final4.pdf",
+      "https://admissions.ucsd.edu/international/"
+    ],
+    "mental_health_zh": "CAPS对注册学生免费；初次电话咨询和单次咨询常可当天约，危机时可拨(858) 534-3755选2，24小时有人。",
+    "mental_health_en": "CAPS is free for registered students; the initial phone consultation often has same-day slots. Crisis counseling 24/7 at (858) 534-3755, option 2.",
+    "mental_health_sources": [
+      "https://caps.ucsd.edu/services/counseling.html",
+      "https://today.ucsd.edu/story/no-cost-no-long-term-commitment-five-caps-programs-for-student-wellness",
+      "https://parents.ucsd.edu/supporting-your-student/health-wellbeing.html"
+    ],
+    "intl_support_zh": "有国际生服务办公室和新生国际生活动；中国学生是最大国际生群体（媒体报道），但本科中国人数未公布。国际本科生约4,300人，占比为我据CDS表格估算。",
+    "intl_support_en": "International student office and orientation exist. China is the largest international group (KPBS); undergrad count unpublished. ~4,300 intl undergrads.",
+    "vibe_zh": "规模大、偏理工和研究导向，多个书院各有住宿和通识体系，有一定归属感；但大班多，想被导师看见要主动联系。",
+    "vibe_en": "Large and research-heavy. Residential colleges give some belonging, but large classes are common and quiet students must contact professors themselves."
+  },
+  "living": {
+    "car_needed": "helpful",
+    "transit_zh": "Triton U-Pass让学生免费乘MTS/NCTD公交和蓝线电车，电车站在校内；去机场可转电车和公交。夜间校内有CSO护送。",
+    "transit_en": "The Triton U-Pass gives free MTS/NCTD bus and Blue Line trolley rides, with a station on campus; reach the airport via trolley plus bus. CSOs escort at night.",
+    "night_safe_ride": true,
+    "asian_grocery_zh": "圣地亚哥的Convoy区（Kearny Mesa）有99 Ranch、Mitsuwa和H Mart；从UCSD的距离和时间本次未核实。",
+    "asian_grocery_en": "San Diego's Convoy District (Kearny Mesa) has 99 Ranch, Mitsuwa and H Mart; travel time from UCSD was not verified.",
+    "health_insurance_usd": 3195,
+    "health_zh": "UC SHIP默认自动加入；迎新资料写明2026-27每季1,065美元，三个季度约3,195美元。国际生豁免条件本次未核实。",
+    "health_en": "UC SHIP enrolls you by default; the orientation deck lists $1,065 per quarter for 2026-27 (~$3,195 for three). International waiver terms not verified.",
+    "living_sources": [
+      "https://transportation.ucsd.edu/commute/transit/u-pass.html",
+      "https://adminrecords.ucsd.edu/Notices/2021/2021-11-8-2.html",
+      "https://shwadmin.ucsd.edu/_files/insurance/UCSanDiego_UNDERGRAD_insurance-orientation.pdf",
+      "https://shwadmin.ucsd.edu/uc-ship/waive/",
+      "https://www.sandiego.org/ko-kr/node/101191"
+    ]
+  },
+  "cost": {
+    "coa_total_usd": 77704,
+    "coa_year": "2026-27",
+    "summer_housing_zh": "夏季校内住宿对国际生是否开放及费用本次未核实。",
+    "summer_housing_en": "Whether international students can stay in on-campus housing in summer, and the price, was not verified.",
+    "cost_zh": "按CDS G1：外州学费53,472 + 必缴费用3,789 + 食宿20,443 = 约77,704美元，不含书本、交通、个人开支，也未单列保险。",
+    "cost_en": "Per CDS G1: nonresident tuition $53,472 + required fees $3,789 + food and housing $20,443 = about $77,704; books, transport and personal costs not included.",
+    "cost_sources": [
+      "https://ir.ucsd.edu/stats/undergrad/CDS-G1.pdf",
+      "https://students.ucsd.edu/finances/fees/registration/2026-27/index.html"
+    ]
+  },
+  "academics": {
+    "majors": {
+      "cs": {
+        "offered": true,
+        "name": "Computer Science and Engineering (BS, Jacobs School)",
+        "stem_opt": true,
+        "entry": "competitive",
+        "zh": "CSE是选拔专业，申请时选；入学后转入要通过选拔申请，不保证。官网只列CSE一个计算机选项。计算机科学属STEM。",
+        "en": "CSE is a selective major, so choose it on the application; later entry needs a selective application with no guarantee. Computer science is STEM."
+      },
+      "stats_ds": {
+        "offered": true,
+        "name": "Data Science (BS) / Probability and Statistics (BS)",
+        "stem_opt": true,
+        "entry": "competitive",
+        "zh": "数据科学是选拔专业，申请时选或入学后经选拔申请（须修完筛选课、UC GPA不低于2.0）；概率统计无选拔标记。均属STEM。",
+        "en": "Data Science is selective (apply at admission or later: screening courses, 2.0+ UC GPA); Probability and Statistics has no marker. Both STEM."
+      },
+      "cogsci": {
+        "offered": true,
+        "name": "Cognitive Science (BA/BS)",
+        "stem_opt": true,
+        "entry": "open",
+        "zh": "专业列表无选拔标记，通过TritonLink申报。认知科学标准CIP 30.2501属STEM，以I-20上的代码为准。",
+        "en": "No selective marker; declare through TritonLink. The standard cognitive science CIP 30.2501 is STEM, but check the code on your I-20."
+      },
+      "psych": {
+        "offered": true,
+        "name": "Psychology (BA/BS)",
+        "stem_opt": null,
+        "entry": "open",
+        "zh": "专业列表无选拔标记，先修课要求本次未核实。STEM取决于I-20上的CIP，未核实。",
+        "en": "No selective marker; prerequisite details were not verified. STEM status depends on the CIP on your I-20, which I did not verify."
+      },
+      "comm": {
+        "offered": true,
+        "name": "Communication (BA)",
+        "stem_opt": false,
+        "entry": "open",
+        "zh": "专业列表无选拔标记，申报条件本次未逐项核实。CIP 09类不在STEM清单，OPT为1年。",
+        "en": "No selective marker on the major list; declaration details were not checked. CIP series 09 is not on the STEM list, so OPT is 1 year."
+      },
+      "econ": {
+        "offered": true,
+        "name": "Economics (BA/BS)",
+        "stem_opt": null,
+        "entry": "open",
+        "zh": "专业列表无选拔标记，先修课要求本次未核实。STEM取决于CIP（计量经济学在清单上，普通经济学不在），未核实。",
+        "en": "No selective marker; prerequisites were not verified. STEM depends on the CIP (econometrics is listed, general economics is not), which I did not verify."
+      }
+    },
+    "undeclared_ok": true,
+    "declare_by_zh": "90个学分之前",
+    "declare_by_en": "Before completing 90 units",
+    "switch_zh": "非选拔专业在学院内通过TritonLink申报；选拔专业须在第一年后暑期起申请，截止9月1日，不保证。",
+    "switch_en": "Non-selective majors are declared through TritonLink; selective majors accept applications from the summer after year one (Sept 1 deadline), with no guarantee.",
+    "large_intro_classes_zh": "2025年秋1,917个本科班中，2–19人的有670个（约35%），100人以上316个，50–99人216个。",
+    "large_intro_classes_en": "Of 1,917 Fall 2025 undergraduate sections, 670 had 2–19 students (~35%), 216 had 50–99 and 316 had 100+.",
+    "academics_sources": [
+      "https://undergrad.ucsd.edu/academics/selective-major-process/index.html",
+      "https://students.ucsd.edu/academics/advising/majors-minors/undergraduate-majors.html",
+      "https://students.ucsd.edu/academics/advising/majors-minors/declare-or-change-major.html",
+      "https://datascience.ucsd.edu/prospective-students/prospective-first-year-students/",
+      "https://www.ice.gov/doclib/sevis/pdf/stemList2024.pdf",
+      "https://ir.ucsd.edu/stats/undergrad/CDS-2025-2026-Final4.pdf"
+    ]
+  },
+  "outcomes": {
+    "has_coop": false,
+    "internship_zh": "没有学分制co-op。毕业生调查显示40%的受访者靠实习找到工作，但2023-24年仅839人应答，不能代表全体。",
+    "internship_en": "No formal co-op. In the career survey 40% of respondents found their job through an internship, but only 839 responded in 2023-24, so it is not representative.",
+    "top_employers": [
+      "UC San Diego",
+      "University of California",
+      "Amazon",
+      "Apple",
+      "Qualcomm"
+    ],
+    "median_salary_usd": null,
+    "accelerated_masters": null,
+    "grad_school_zh": "雇主名单来自职业中心2022–24届毕业两年后的统计；薪资中位数和读研比例本次未能读取，本硕连读项目也未核实。",
+    "grad_school_en": "Employers come from the career center's 2022-24 data two years after graduation; median salary, grad-school share and BS/MS options were not verified.",
+    "outcomes_sources": [
+      "https://career.ucsd.edu/_files/UCSD-FDS-Info-Graphic-2022-2023-2023-2024-FINAL.pdf",
+      "https://career.ucsd.edu/about/employment-data.html"
+    ]
+  },
+  "money": {
+    "merit_for_intl": "limited",
+    "merit_zh": "CDS显示214名非居民本科生获校方助学金，平均10,290美元；但官方奖学金页多限公民、永久居民或AB540学生，国际生资格不明。",
+    "merit_en": "CDS: 214 nonresident undergrads got institutional aid averaging $10,290, but scholarship pages often limit eligibility to citizens/residents.",
+    "need_aid_for_intl": "limited",
+    "ed_zh": "UC只有一份统一申请，无ED/EA；2027年秋季入学申请窗口为10月1日至11月30日，现已截止。各校可比较录取后的总费用。",
+    "ed_en": "UC uses one application with no ED/EA. The fall 2027 filing window ran Oct 1 to Nov 30, 2026 and has closed. Compare total cost after admission.",
+    "money_sources": [
+      "https://ir.ucsd.edu/stats/undergrad/CDS-2025-2026-Final4.pdf",
+      "https://fas.ucsd.edu/applying/international-students/index.html",
+      "https://fas.ucsd.edu/types/scholarships/",
+      "https://admission.universityofcalifornia.edu/how-to-apply/applying-as-a-first-year/dates-and-deadlines.html"
+    ]
+  }
+}

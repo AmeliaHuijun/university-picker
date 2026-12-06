@@ -1,0 +1,250 @@
+{
+  "id": "uc-davis",
+  "updated": "2026-12-05",
+  "pros": [
+    {
+      "area": "money",
+      "zh": "CDS勾选了面向非居民的需求型和非需求型校方资助，195名本科非居民学生平均获约14,753美元；另有国际生勤工助学申请。",
+      "en": "CDS marks need-based and non-need-based institutional aid for nonresidents; 195 got about $14,753 on average, and an international work-study form exists."
+    },
+    {
+      "area": "academics",
+      "zh": "统计、数据科学、认知科学、心理学、传播学、经济学都设有本科专业，覆盖你感兴趣的方向；统计和经济学的转入门槛是2.0 GPA。",
+      "en": "Statistics, Data Science, Cognitive Science, Psychology, Communication and Economics are all offered; Statistics and Economics gates are 2.0 GPA."
+    },
+    {
+      "area": "campus",
+      "zh": "咨询免费，包括当天危机预约，可到校或用Zoom；电话530-752-0871。",
+      "en": "Counseling is free, including same-day crisis appointments in person or on Zoom; call 530-752-0871."
+    },
+    {
+      "area": "living",
+      "zh": "Safe Ride每天晚8点至凌晨3点免费接送，Unitrans公交对本科生免费（日期需再确认）。",
+      "en": "Safe Ride gives free rides from 8 p.m. to 3 a.m. daily, and Unitrans buses have been free for undergrads (confirm current status)."
+    },
+    {
+      "area": "academics",
+      "zh": "统计学转入门槛较低（2.0 GPA，修完STA 13/32/100），传播学需要先修课平均2.0；可以先学再决定。",
+      "en": "Statistics change-of-major needs a 2.0 GPA after STA 13/32/100, and Communication asks a 2.0 average in prep courses, so you can explore before committing."
+    }
+  ],
+  "cons": [
+    {
+      "area": "campus",
+      "zh": "生师比22:1，2025年秋仅约29%的本科班少于20人，另有334个百人以上大班；被老师注意到需要主动。",
+      "en": "Student-faculty ratio is 22:1; only about 29% of Fall 2025 sections had under 20 students and 334 had 100+. Being noticed takes initiative."
+    },
+    {
+      "area": "academics",
+      "zh": "数据科学是限额专业，非直接录取者只能抽签进入；计算机转入需微积分课3.0 GPA，且不接受TAG转学。",
+      "en": "Data Science is capped; students admitted elsewhere enter only by lottery. CS change-of-major needs 3.0 in calculus and is closed to TAG transfers."
+    },
+    {
+      "area": "living",
+      "zh": "新生只保证一年校内住宿，可争取第二年；之后要在戴维斯租房。",
+      "en": "First-years are guaranteed one year on campus with a chance to commit to a second; afterwards you rent in Davis."
+    },
+    {
+      "area": "location",
+      "zh": "戴维斯是大学城，到SFO约90分钟、到湾区约1.25–1.5小时（估计），学期中去湾区实习不现实，多为暑期实习。",
+      "en": "Davis is a college town ~90 minutes from SFO and 1.25–1.5 hours from the Bay Area (estimates); in-term Bay Area internships are unrealistic."
+    },
+    {
+      "area": "location",
+      "zh": "夏季炎热：7月平均最高约93°F；1月平均最低约38°F。",
+      "en": "Summers are hot: July average high about 93°F, with January average lows around 38°F."
+    }
+  ],
+  "location": {
+    "safety_zh": "UC Davis警察局发布年度Clery安全报告；Safe Ride每晚8点至3点提供免费接送和步行护送。夜间仍建议结伴。",
+    "safety_en": "UC Davis Police publishes an annual Clery security report, and Safe Ride offers free rides and walking escorts from 8 p.m. to 3 a.m. Go in groups at night.",
+    "safety_sources": [
+      "https://police.ucdavis.edu/crime-safety-data/clery",
+      "https://police.ucdavis.edu/safe-rides",
+      "https://www.ucdavis.edu/about/safety-services/transportation-safety"
+    ],
+    "jan_avg_low_f": 38,
+    "jul_avg_high_f": 93,
+    "climate_sources": [
+      "https://data.rcc-acis.org/StnData?params=%7b%22sid%22%3a%22USC00042294%22%2c%22sdate%22%3a%222010-01%22%2c%22edate%22%3a%222010-12%22%2c%22elems%22%3a%5b%7b%22name%22%3a%22maxt%22%2c%22interval%22%3a%22mly%22%2c%22duration%22%3a%22mly%22%2c%22reduce%22%3a%22mean%22%2c%22normal%22%3a%221%22%7d%2c%7b%22name%22%3a%22mint%22%2c%22interval%22%3a%22mly%22%2c%22duration%22%3a%22mly%22%2c%22reduce%22%3a%22mean%22%2c%22normal%22%3a%221%22%7d%5d%7d"
+    ],
+    "airport": {
+      "code": "SMF",
+      "name": "Sacramento International Airport",
+      "drive_minutes": 25
+    },
+    "china_flights": {
+      "nonstop_airport": "SFO",
+      "drive_minutes_to_it": 90,
+      "routes": [
+        "SFO–PEK (Air China, United)",
+        "SFO–PVG (China Eastern, United)",
+        "SFO–CAN",
+        "SFO–WUH (China Southern)",
+        "SFO–HKG (Cathay Pacific, United and others)"
+      ],
+      "sources": [
+        "https://www.flightconnections.com/flights-to-san-francisco-sfo",
+        "https://www.flightconnections.com/flights-from-sfo-to-pek",
+        "https://www.flightconnections.com/flights-from-sfo-to-pvg",
+        "https://www.flightconnections.com/flights-from-sfo-to-wuh"
+      ]
+    },
+    "internship_hub": {
+      "metro": "SF Bay Area",
+      "drive_minutes": 80
+    },
+    "hub_note_zh": "到旧金山湾区约1.25–1.5小时车程（估计，视交通），到SFO约90分钟；学期中通勤不现实，更适合暑期实习。",
+    "hub_note_en": "The Bay Area is roughly 1.25–1.5 hours by car and SFO about 90 minutes (estimates); in-term commuting is unrealistic, so summer internships fit better."
+  },
+  "campus": {
+    "student_faculty_ratio": 22,
+    "pct_classes_under_20": 0.287,
+    "cds_year": "2025-26",
+    "cds_source": "https://aggiedata.ucdavis.edu/sites/g/files/dgvnsk1841/files/media/documents/CDS_UCD_0.pdf",
+    "housing_guarantee_years": 1,
+    "first_year_live_on_required": null,
+    "housing_zh": "新生有一年校内住宿保证，并可争取第二年；须按时办理手续、秋季入学。具体第二年条件本次未核实。",
+    "housing_en": "First-years have a one-year on-campus guarantee with a chance to commit to a second; deadlines and fall entry apply. Second-year terms were not verified.",
+    "housing_sources": [
+      "https://housing.ucdavis.edu/guaranteed-housing",
+      "https://housing.ucdavis.edu/freshmen-students-program"
+    ],
+    "intl_pct": 0.12,
+    "china_undergrads": null,
+    "intl_sources": [
+      "https://aggiedata.ucdavis.edu/sites/g/files/dgvnsk1841/files/media/documents/CDS_UCD_0.pdf"
+    ],
+    "mental_health_zh": "咨询对学生免费，当天危机预约可来校或Zoom；SHCS关门后可拨同一电话走夜间流程；也可拨988。",
+    "mental_health_en": "Counseling is free; same-day crisis appointments are in person or on Zoom. After hours, call the same number (530-752-0871) for crisis consultation, or 988.",
+    "mental_health_sources": [
+      "https://shcs.ucdavis.edu/services/counseling.html",
+      "https://www.ucdavis.edu/about/safety-services/mental-wellbeing-recovery"
+    ],
+    "intl_support_zh": "有国际学生与学者服务办公室（SISS）。2025秋CDS列出3,819名本科非居民学生（约12%）；本科中国人数未公布，SISS具体服务本次未核实。",
+    "intl_support_en": "An international student services office (SISS) exists. CDS counts 3,819 nonresident undergrads (~12%); China-only count unpublished; services not verified.",
+    "vibe_zh": "大学城氛围，班级偏大；想被老师看见要主动参加办公时间、科研和小班课。",
+    "vibe_en": "A college-town campus where most classes are large. Quiet students should use office hours, research and small seminars to get noticed."
+  },
+  "living": {
+    "car_needed": "helpful",
+    "transit_zh": "Unitrans公交对本科生免费（需确认当前政策）；Safe Ride夜间免费。去萨克拉门托或湾区较不方便。",
+    "transit_en": "Unitrans buses have been free for undergrads (confirm current policy), and Safe Ride is free at night. Sacramento or the Bay Area is less convenient.",
+    "night_safe_ride": true,
+    "asian_grocery_zh": "戴维斯市中心有Kim's Mart（4th St，亚洲食品店），也有Ho Ho Market；99 Ranch和H Mart在Davis是否有分店未核实，可能要去萨克拉门托。",
+    "asian_grocery_en": "Downtown Davis has Kim's Mart (4th St) and Ho Ho Market; I did not confirm a 99 Ranch or H Mart in Davis, and those may mean a trip to Sacramento.",
+    "health_insurance_usd": 3996,
+    "health_zh": "官方预算列出医疗保险2026-27约3,996美元，默认加入，有同等保险可申请豁免。",
+    "health_en": "The 2026-27 official budget lists health insurance at $3,996; it is automatic and can be waived with comparable coverage.",
+    "living_sources": [
+      "https://police.ucdavis.edu/safe-rides",
+      "https://www.ucdavis.edu/about/safety-services/transportation-safety",
+      "https://theaggie.org/2018/05/20/best-asian-grocery-store-kims-mart/",
+      "https://siss.ucdavis.edu/node/3801",
+      "https://www.ucdavis.edu/admissions/cost"
+    ]
+  },
+  "cost": {
+    "coa_total_usd": 88279,
+    "coa_year": "2026-27",
+    "summer_housing_zh": "夏季校内住宿对国际生是否开放及费用本次未核实。",
+    "summer_housing_en": "Whether international students can stay in on-campus housing in summer, and the price, was not verified.",
+    "cost_zh": "官方预算：学费15,588、外州附加学费39,270、医保3,996、食宿22,252、书本1,205、个人2,656、交通672、校内费用2,490、文件费150，合计88,279美元。",
+    "cost_en": "Tuition $15,588, nonresident tuition $39,270, health $3,996, room and board $22,252, books $1,205, personal $2,656, transport $672, fees $2,640 = $88,279.",
+    "cost_sources": [
+      "https://www.ucdavis.edu/admissions/cost"
+    ]
+  },
+  "academics": {
+    "majors": {
+      "cs": {
+        "offered": true,
+        "name": "Computer Science (BS)",
+        "stem_opt": true,
+        "entry": "gpa-gate",
+        "zh": "转入需微积分MAT 21A/B成绩C-以上且累计3.0，并满足院系要求；不接受TAG转学。计算机科学属STEM。",
+        "en": "Switching in needs C- or better and a 3.0 in MAT 21A/B plus department requirements; closed to TAG transfers. Computer science is STEM."
+      },
+      "stats_ds": {
+        "offered": true,
+        "name": "Statistics (AB/BS) / Data Science (BS)",
+        "stem_opt": true,
+        "entry": "competitive",
+        "zh": "数据科学限额，非直接录取者只能随机抽签；统计学转入需2.0 GPA及STA 13/32/100。均属STEM。",
+        "en": "Data Science is capped, with a random lottery for students not admitted into it; Statistics needs a 2.0 GPA and STA 13/32/100. Both are STEM."
+      },
+      "cogsci": {
+        "offered": true,
+        "name": "Cognitive Science (AB/BS)",
+        "stem_opt": true,
+        "entry": null,
+        "zh": "目录中有认知科学AB和BS；转入条件本次未核实。认知科学标准CIP属STEM，以I-20为准。",
+        "en": "The catalog lists Cognitive Science AB and BS; change-of-major rules were not verified. The standard cognitive science CIP is STEM; confirm on your I-20."
+      },
+      "psych": {
+        "offered": true,
+        "name": "Psychology (AB/BS)",
+        "stem_opt": null,
+        "entry": "gpa-gate",
+        "zh": "通过OASIS申报；目录写BS申报需两门课2.5 GPA（或三门上课2.0），可能已变。STEM取决于I-20上的CIP，未核实。",
+        "en": "Declare via OASIS; a catalog note says the BS needs 2.5 across two courses (or 2.0 in three upper-division); may have changed. STEM depends on I-20 CIP."
+      },
+      "comm": {
+        "offered": true,
+        "name": "Communication (AB)",
+        "stem_opt": false,
+        "entry": "open",
+        "zh": "须已修一门该专业课、预备课平均2.0，通过OASIS申报；未见入学GPA门槛。CIP 09类非STEM，OPT为1年。",
+        "en": "Need one major course completed and a 2.0 average in prep courses, filed via OASIS; no admission GPA bar found. CIP series 09 is not STEM, so OPT is 1 year."
+      },
+      "econ": {
+        "offered": true,
+        "name": "Economics (AB)",
+        "stem_opt": null,
+        "entry": "gpa-gate",
+        "zh": "转入需ECON 1A、1B及微积分，这些课2.0以上；是否适用于新生录取者页面未说明。STEM取决于CIP，未核实。",
+        "en": "Switching in needs ECON 1A, 1B and calculus with a 2.0 or better; the page doesn't say if it applies to freshman admits. STEM depends on the CIP; not verified."
+      }
+    },
+    "undeclared_ok": null,
+    "declare_by_zh": "入学第一学季不能转专业，第二学季起可申请",
+    "declare_by_en": "No major changes in the first quarter; allowed from the second quarter",
+    "switch_zh": "文理学院通过OASIS提交转专业申请，须有一门专业课；数据科学抽签，计算机3.0，经济学2.0，统计学2.0。",
+    "switch_en": "L&S changes are filed in OASIS and need one major course; Data Science is a lottery, CS needs 3.0, Economics 2.0 and Statistics 2.0.",
+    "large_intro_classes_zh": "2025年秋1,995个本科班中，2–19人的有573个（约29%），50–99人275个，100人以上334个。",
+    "large_intro_classes_en": "Of 1,995 Fall 2025 undergrad sections, 573 had 2–19 students (~29%), 275 had 50–99 and 334 had 100+.",
+    "academics_sources": [
+      "https://statistics.ucdavis.edu/undergrad/advising/change-of-major/statistics",
+      "https://statistics.ucdavis.edu/undergrad/advising/change-of-major/data-science",
+      "https://cs.ucdavis.edu/undergraduate/changing-majors-double-majors",
+      "https://gsm.ucdavis.edu/undergraduate/uc-davis-business-economics-cluster/change-major-requirements",
+      "https://catalog.ucdavis.edu/departments-programs-degrees/psychology/psychology-bs/",
+      "https://communication.ucdavis.edu/communication-major",
+      "https://catalog.ucdavis.edu/departments-programs-degrees/cognitive-science/cognitive-science-bs/",
+      "https://www.ice.gov/doclib/sevis/pdf/stemList2024.pdf"
+    ]
+  },
+  "outcomes": {
+    "has_coop": false,
+    "internship_zh": "没有学分制co-op。实习与职业中心提供辅导，但本次没有找到毕业去向统计，因此没有就业率、薪资和雇主数据。",
+    "internship_en": "No formal co-op. The Internship & Career Center offers advising, but I found no first-destination statistics, so no employment rate, salary or employer data.",
+    "top_employers": [],
+    "median_salary_usd": null,
+    "accelerated_masters": null,
+    "grad_school_zh": "读研比例和本硕连读项目本次未核实。",
+    "grad_school_en": "Grad-school share and accelerated BS/MS options were not verified.",
+    "outcomes_sources": []
+  },
+  "money": {
+    "merit_for_intl": "limited",
+    "merit_zh": "CDS显示向非居民提供需求型和非需求型校方资助：195人平均14,753美元，申请资助需交国际勤工助学表；资格条件未核实。",
+    "merit_en": "CDS: need-based and non-need-based aid for nonresidents; 195 averaged $14,753. An International Work-Study application is required; eligibility not verified.",
+    "need_aid_for_intl": "limited",
+    "ed_zh": "UC只有一份统一申请，无ED/EA；2027年秋季入学申请窗口为10月1日至11月30日，现已截止。各校可比较录取后的总费用。",
+    "ed_en": "UC uses one application with no ED/EA. The fall 2027 filing window ran Oct 1 to Nov 30, 2026 and has closed. Compare total cost after admission.",
+    "money_sources": [
+      "https://aggiedata.ucdavis.edu/sites/g/files/dgvnsk1841/files/media/documents/CDS_UCD_0.pdf",
+      "https://admission.universityofcalifornia.edu/how-to-apply/applying-as-a-first-year/dates-and-deadlines.html"
+    ]
+  }
+}

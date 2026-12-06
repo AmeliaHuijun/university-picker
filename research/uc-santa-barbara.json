@@ -1,0 +1,249 @@
+{
+  "id": "uc-santa-barbara",
+  "updated": "2026-12-05",
+  "pros": [
+    {
+      "area": "campus",
+      "zh": "本科约2.3万人；生师比18:1，2025年秋约55%的本科班少于20人，班级规模相对可控。",
+      "en": "About 23,000 undergrads; student-faculty ratio 18:1 and about 55% of Fall 2025 sections had under 20 students."
+    },
+    {
+      "area": "living",
+      "zh": "2026年秋起新生和转学生可获两年校内住宿保证；持UCSB学生卡可免费乘当地MTD公交。",
+      "en": "From fall 2026 first-years get a two-year university housing guarantee, and a UCSB student ID gives free rides on local MTD buses."
+    },
+    {
+      "area": "location",
+      "zh": "气候温和：1月平均最低约41°F，7月平均最高约73°F，校园靠海。",
+      "en": "Mild coastal climate: January average low about 41°F and July average high about 73°F."
+    },
+    {
+      "area": "money",
+      "zh": "CDS披露74名本科非居民学生获校方助学金，平均约27,537美元，但勾选项有矛盾，是否对国际新生开放不确定。",
+      "en": "CDS: 74 nonresident undergrads got institutional aid averaging $27,537, but its policy boxes conflict, so access for new internationals is unclear."
+    },
+    {
+      "area": "academics",
+      "zh": "心理与脑科学、传播学入学后通过先修课和绩点申请完整专业，规则公开透明。",
+      "en": "Psychological & Brain Sciences and Communication have published pre-major courses and GPA rules for moving into the full major."
+    }
+  ],
+  "cons": [
+    {
+      "area": "cost",
+      "zh": "2026-27外州/国际新生住宿舍总费用约90,216美元，含外州附加学费39,270美元，几乎要全额自费。",
+      "en": "2026-27 nonresident cost in a residence hall is about $90,216, including $39,270 nonresident tuition; plan to pay nearly full cost."
+    },
+    {
+      "area": "academics",
+      "zh": "经济学、统计与数据科学、计算机都是选拔专业；经济学须申请时就选，转入计算机名额有限。",
+      "en": "Economics, Statistics and Data Science, and CS are selective; Economics must be chosen at application and CS change-of-major approvals are limited."
+    },
+    {
+      "area": "location",
+      "zh": "离洛杉矶LAX车程约2小时，离湾区更远；本地实习机会本次未核实，学期中通勤去大城市实习不方便。",
+      "en": "LAX is about 2 hours away and the Bay Area farther; local internship options were not verified, and commuting to big-city internships during term is hard."
+    },
+    {
+      "area": "academics",
+      "zh": "我没能确认UCSB设有认知科学专业；想学认知方向可看心理与脑科学（含认知、感知与认知神经科学方向）。",
+      "en": "I could not confirm that UCSB has a Cognitive Science major; Psychological & Brain Sciences has a cognition and cognitive neuroscience area."
+    },
+    {
+      "area": "campus",
+      "zh": "仍有194个百人以上大班和227个50–99人的班；热门专业先修课竞争激烈，不主动联系老师难被看见。",
+      "en": "Still 194 sections with 100+ students and 227 with 50–99; popular prerequisites are competitive, and quiet students must reach out to be noticed."
+    }
+  ],
+  "location": {
+    "safety_zh": "UCPD发布年度安全与消防报告；学生CSO提供免费结伴护送（校园和伊斯拉维斯塔），电话805-893-2000。夜间仍建议结伴。",
+    "safety_en": "UCPD publishes an annual security and fire report, and CSOs give free buddy escorts on campus and in Isla Vista (805-893-2000). Still go in groups at night.",
+    "safety_sources": [
+      "https://police.ucsb.edu/asr",
+      "https://www.police.ucsb.edu/blog/topic/cso",
+      "https://chancellor.ucsb.edu/memos/2026-05-20-building-safer-stronger-campus-community"
+    ],
+    "jan_avg_low_f": 41,
+    "jul_avg_high_f": 73,
+    "climate_sources": [
+      "https://data.rcc-acis.org/StnData?params=%7b%22sid%22%3a%22USW00023190%22%2c%22sdate%22%3a%222010-01%22%2c%22edate%22%3a%222010-12%22%2c%22elems%22%3a%5b%7b%22name%22%3a%22maxt%22%2c%22interval%22%3a%22mly%22%2c%22duration%22%3a%22mly%22%2c%22reduce%22%3a%22mean%22%2c%22normal%22%3a%221%22%7d%2c%7b%22name%22%3a%22mint%22%2c%22interval%22%3a%22mly%22%2c%22duration%22%3a%22mly%22%2c%22reduce%22%3a%22mean%22%2c%22normal%22%3a%221%22%7d%5d%7d"
+    ],
+    "airport": {
+      "code": "SBA",
+      "name": "Santa Barbara Airport",
+      "drive_minutes": 15
+    },
+    "china_flights": {
+      "nonstop_airport": "LAX",
+      "drive_minutes_to_it": 120,
+      "routes": [
+        "LAX–PVG (China Eastern, Delta, United)",
+        "LAX–PEK",
+        "LAX–CAN",
+        "LAX–HKG (Delta, daily from 2026-06-06)",
+        "LAX–XMN",
+        "LAX–SZX (Air China)"
+      ],
+      "sources": [
+        "https://www.flightconnections.com/flights-from-los-angeles-lax",
+        "https://flightconnections.com/flights-from-pvg-to-lax",
+        "https://www.flightconnections.com/flights-from-lax-to-szx",
+        "https://thriftytraveler.com/news/airlines/delta-to-fly-los-angeles-to-hong-kong-next-year/"
+      ]
+    },
+    "internship_hub": {
+      "metro": "Los Angeles",
+      "drive_minutes": 120
+    },
+    "hub_note_zh": "到洛杉矶约2小时车程（估计，视交通），学期中通勤不现实；可考虑远程实习或暑期去洛杉矶、湾区。",
+    "hub_note_en": "Los Angeles is about 2 hours by car (estimate, traffic varies), too far to commute in term; consider remote or summer internships in LA or the Bay Area."
+  },
+  "campus": {
+    "student_faculty_ratio": 18,
+    "pct_classes_under_20": 0.551,
+    "cds_year": "2025-26",
+    "cds_source": "https://bap.ucsb.edu/institutional-research",
+    "housing_guarantee_years": 2,
+    "first_year_live_on_required": null,
+    "housing_zh": "2026年秋起新生可获两年校内住宿保证，需按时申请并满足注册要求；第二年可选宿舍或校属公寓。是否强制住校未核实。",
+    "housing_en": "From fall 2026 first-years get two years of university housing if they meet deadlines and enrollment rules. Whether living on campus is required: not verified.",
+    "housing_sources": [
+      "https://dailynexus.com/2026-07-01/ucsb-extends-freshmen-and-transfer-student-housing-guarantee-to-2-years/"
+    ],
+    "intl_pct": 0.085,
+    "china_undergrads": null,
+    "intl_sources": [
+      "https://isduwmygvmdozhpvzaix.supabase.co/storage/v1/object/public/sources/uc-santa-barbara/2025-26/1d5c592b942dc743bdbb454ac38e3dacb4ac5fc15b456f77d472e47682252c2b.pdf",
+      "https://bap.ucsb.edu/institutional-research"
+    ],
+    "mental_health_zh": "所有注册学生可使用CAPS，先做初步简短评估；24小时电话805-893-4411。是否免费、能否当天约本次未核实。",
+    "mental_health_en": "All registered students can use CAPS, starting with an Initial Brief Assessment; 24/7 phone at 805-893-4411. Cost and same-day availability were not verified.",
+    "mental_health_sources": [
+      "https://caps.sa.ucsb.edu/",
+      "https://caps.sa.ucsb.edu/resources"
+    ],
+    "intl_support_zh": "2025秋CDS列出1,963名本科非居民学生（约8.5%）；本科中国人数未公布。国际生服务办公室的细节本次未核实。",
+    "intl_support_en": "The 2025-26 CDS counts 1,963 nonresident undergrads (~8.5%); China-only undergrad count isn't published. Details of the international office were not verified.",
+    "vibe_zh": "海滨校园，本科约2.3万人，社交活跃；班级规模相对可控，但热门专业竞争激烈。",
+    "vibe_en": "A beachside campus of about 23,000 undergrads with an active social scene. Class sizes are moderate, but popular majors are competitive."
+  },
+  "living": {
+    "car_needed": "no",
+    "transit_zh": "凭UCSB Access ID可免费乘MTD所有公交；27路连接校园和伊斯拉维斯塔。去外地买东西或去机场较不方便。",
+    "transit_en": "Your UCSB Access ID gives free rides on all MTD buses; Line 27 links campus and Isla Vista. Reaching shops or the airport farther away is less convenient.",
+    "night_safe_ride": true,
+    "asian_grocery_zh": "本次未核实圣塔芭芭拉附近99 Ranch或H Mart的位置与路程。",
+    "asian_grocery_en": "I did not verify where the nearest 99 Ranch or H Mart is, or how long the trip takes.",
+    "health_insurance_usd": 4009,
+    "health_zh": "UC SHIP默认加入，2026-27本科每季1,336.28美元，三季合计约4,008.84美元。有同等保险可申请豁免。",
+    "health_en": "UC SHIP enrolls you by default: $1,336.28 per quarter for undergrads in 2026-27, about $4,008.84 for three quarters. Waivers need comparable coverage.",
+    "living_sources": [
+      "https://sbmtd.gov/?p=81045",
+      "https://tps.ucsb.edu/commuter-options/bus-programs/santa-barbara-metropolitan-transit-district-mtd",
+      "https://studenthealth.sa.ucsb.edu/node/281"
+    ]
+  },
+  "cost": {
+    "coa_total_usd": 90216,
+    "coa_year": "2026-27",
+    "summer_housing_zh": "夏季校内住宿对国际生是否开放及费用本次未核实。",
+    "summer_housing_en": "Whether international students can stay in on-campus housing in summer, and the price, was not verified.",
+    "cost_zh": "官方预算（外州新生住宿舍）总额90,216美元：学费15,588、外州附加学费39,270、杂费2,085、房租13,203、餐费10,782、医保4,008等。",
+    "cost_en": "Nonresident freshman residence-hall budget: $90,216 (tuition $15,588, nonresident tuition $39,270, fees $2,085, rent $13,203, food $10,782, health $4,008).",
+    "cost_sources": [
+      "https://www.finaid.ucsb.edu/costs-estimated-aid/cost-attendance/ucsb-undergraduate-cost-attendance-budget",
+      "https://www.finaid.ucsb.edu/docs/default-source/default-document-library/2026-2027-undergrad-coa.pdf"
+    ]
+  },
+  "academics": {
+    "majors": {
+      "cs": {
+        "offered": true,
+        "name": "Computer Science (BS, College of Engineering)",
+        "stem_opt": true,
+        "entry": "competitive",
+        "zh": "工程学院的选拔专业，申请时就要选；入学后转入需满足最低要求并经批准，名额有限。计算机科学属STEM。",
+        "en": "Selective College of Engineering major, chosen at application; later transfer-in needs minimum requirements and approval, with limited spots. CS is STEM."
+      },
+      "stats_ds": {
+        "offered": true,
+        "name": "Statistics and Data Science (BS)",
+        "stem_opt": true,
+        "entry": "gpa-gate",
+        "zh": "先进入预备专业，预备课UC GPA须2.5以上且各课C以上；进预备专业不保证转为正式专业，须提交转专业申请。统计与数据科学属STEM。",
+        "en": "Enter as a pre-major; prep courses need a 2.5+ UC GPA, C or better each. Pre-major doesn't guarantee the full major; petition required. STEM."
+      },
+      "cogsci": {
+        "offered": null,
+        "name": null,
+        "stem_opt": null,
+        "entry": null,
+        "zh": "我没能在UCSB目录中确认认知科学专业是否存在，故未填写。认知方向可参考心理与脑科学专业。",
+        "en": "I could not confirm whether UCSB has a Cognitive Science major, so this is left blank. See Psychological & Brain Sciences for cognition-related study."
+      },
+      "psych": {
+        "offered": true,
+        "name": "Psychological & Brain Sciences (BS)",
+        "stem_opt": null,
+        "entry": "gpa-gate",
+        "zh": "预备专业：心理学入门、微积分、统计等（UC GPA 2.7以上），另有化学和生物（2.0以上），完成后提交转专业申请。STEM取决于CIP，未核实。",
+        "en": "Pre-major: intro psych, calculus, statistics (2.7+ UC GPA) plus chemistry and biology (2.0+), then a petition. STEM depends on the CIP; not verified."
+      },
+      "comm": {
+        "offered": true,
+        "name": "Communication (BA)",
+        "stem_opt": false,
+        "entry": "gpa-gate",
+        "zh": "先修COMM 1、87、88、89，GPA须3.0以上且无低于C-；2.85–2.99可申诉。CIP 09类不在STEM清单，OPT为1年。",
+        "en": "Finish COMM 1, 87, 88 and 89 with a 3.0+ GPA and nothing below C-; 2.85–2.99 can appeal. CIP series 09 is not STEM, so OPT is 1 year."
+      },
+      "econ": {
+        "offered": true,
+        "name": "Economics (BA)",
+        "stem_opt": null,
+        "entry": "direct-admit",
+        "zh": "经济学是选拔专业，须在申请时作为第一志愿选择；未被录取者会转入其他专业，之后难以转入。STEM取决于CIP，未核实。",
+        "en": "Selective: choose it as first choice on the application; if not admitted you enter another major and cannot easily switch in. STEM not verified."
+      }
+    },
+    "undeclared_ok": true,
+    "declare_by_zh": "因专业而异；多数先在预备专业完成先修课",
+    "declare_by_en": "Varies by major; most start in a pre-major and finish prerequisites first",
+    "switch_zh": "文理学院内多数专业靠先修课和GPA转入；经济学、生物学不能入学后转入，计算机名额有限，统计需提交申请。",
+    "switch_en": "In L&S most majors need prerequisites and GPA; Economics and Biology can't be entered after enrolling, CS spots are limited, Statistics needs a petition.",
+    "large_intro_classes_zh": "2025年秋2,154个本科班中，2–19人的有1,186个（约55%），50–99人227个，100人以上194个。",
+    "large_intro_classes_en": "Of 2,154 Fall 2025 undergrad sections, 1,186 had 2–19 students (~55%), 227 had 50–99 and 194 had 100+.",
+    "academics_sources": [
+      "https://admissions.sa.ucsb.edu/selective-majors",
+      "https://psych.ucsb.edu/node/690",
+      "https://comm.ucsb.edu/undergrad/admissions",
+      "https://pstat.ucsb.edu/undergraduate/majors-minors/stats-and-data-science-major",
+      "https://www.pstat.ucsb.edu/media/156",
+      "https://my.sa.ucsb.edu/catalog/current/CollegesDepartments/coe/ChangeofMajorCollege.aspx",
+      "https://www.ice.gov/doclib/sevis/pdf/stemList2024.pdf"
+    ]
+  },
+  "outcomes": {
+    "has_coop": false,
+    "internship_zh": "没有学分制co-op。职业服务中心的首份就业调查结果本次未能找到，没有就业率、薪资和主要雇主数据。",
+    "internship_en": "No formal co-op. I could not find UCSB's first-destination results, so there is no employment rate, salary or top-employer data here.",
+    "top_employers": [],
+    "median_salary_usd": null,
+    "accelerated_masters": null,
+    "grad_school_zh": "读研比例和本硕连读项目本次未核实。",
+    "grad_school_en": "Grad-school share and accelerated BS/MS options were not verified.",
+    "outcomes_sources": []
+  },
+  "money": {
+    "merit_for_intl": "limited",
+    "merit_zh": "CDS显示74名非居民本科生获校方助学金，平均27,537美元，但政策勾选项自相矛盾；官方是否向国际新生提供奖学金本次未核实。",
+    "merit_en": "CDS: 74 nonresident undergrads got $27,537 on average in institutional aid, but its policy boxes conflict; eligibility for new internationals not verified.",
+    "need_aid_for_intl": "limited",
+    "ed_zh": "UC只有一份统一申请，无ED/EA；2027年秋季入学申请窗口为10月1日至11月30日，现已截止。各校可比较录取后的总费用。",
+    "ed_en": "UC uses one application with no ED/EA. The fall 2027 filing window ran Oct 1 to Nov 30, 2026 and has closed. Compare total cost after admission.",
+    "money_sources": [
+      "https://isduwmygvmdozhpvzaix.supabase.co/storage/v1/object/public/sources/uc-santa-barbara/2025-26/1d5c592b942dc743bdbb454ac38e3dacb4ac5fc15b456f77d472e47682252c2b.pdf",
+      "https://admission.universityofcalifornia.edu/how-to-apply/applying-as-a-first-year/dates-and-deadlines.html"
+    ]
+  }
+}

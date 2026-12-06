@@ -1,0 +1,250 @@
+{
+  "id": "uc-irvine",
+  "updated": "2026-12-05",
+  "pros": [
+    {
+      "area": "academics",
+      "zh": "认知科学、数据科学、心理学、经济学的转入条件公开，按累计GPA（2.0–3.2）和先修课成绩设门槛。",
+      "en": "Change-of-major rules are published for Cognitive Sciences, Data Science, Psychology and Economics: GPA bars of 2.0–3.2 plus prerequisite grades."
+    },
+    {
+      "area": "living",
+      "zh": "新生可获两年校内住宿保证（须5月2日前申请并住满第一年）；Anteater Express校内班车凭UCI卡免费。",
+      "en": "First-years get a two-year on-campus guarantee (apply by May 2 and live on campus all of year one), and Anteater Express shuttles are free with a UCI ID."
+    },
+    {
+      "area": "location",
+      "zh": "离洛杉矶LAX（直飞中国航线多）车程约1小时，约翰韦恩机场（SNA）仅约15分钟；1月平均最低约49°F，几乎不冷。",
+      "en": "LAX, with many China nonstops, is about 1 hour away and John Wayne (SNA) about 15 minutes; January average low is about 49°F, so winters are mild."
+    },
+    {
+      "area": "living",
+      "zh": "Irvine有99 Ranch（Culver Dr）和多家H Mart；具体距离UCI未核实，通常需开车。",
+      "en": "Irvine has a 99 Ranch on Culver Dr and several H Mart stores; distance from UCI was not verified, and you will likely drive."
+    },
+    {
+      "area": "money",
+      "zh": "CDS显示52名本科非居民学生获校方助学金，平均约24,494美元，国际生并非完全无资助，但具体条件未核实。",
+      "en": "The CDS reports 52 nonresident undergrads got institutional aid averaging about $24,494, so aid is not zero, but eligibility rules weren't verified."
+    }
+  ],
+  "cons": [
+    {
+      "area": "cost",
+      "zh": "外州/国际新生2026-27仅学费和各项费用（含学生医保）就约59,375美元，加上住宿餐饮后总额大幅更高；官方总额本次未取得。",
+      "en": "Nonresident tuition and fees alone (incl. student health insurance) are about $59,375 for 2026-27; housing and food add more. Official total not obtained."
+    },
+    {
+      "area": "academics",
+      "zh": "计算机转入门槛高：累计GPA 3.0、专业课GPA 3.0，先修课平均3.3以上，且受名额限制，ICS不接受入学前改专业。",
+      "en": "Switching into CS is hard: 3.0 cumulative and major GPA, 3.3+ average in prerequisites, capacity limits, and no change requests before enrolling."
+    },
+    {
+      "area": "campus",
+      "zh": "生师比19:1，2025年秋仅约48%的本科班少于20人，另有265个百人以上大班；要主动找老师。",
+      "en": "Student-faculty ratio is 19:1; only about 48% of Fall 2025 sections had under 20 students and 265 had 100+. You must seek out faculty."
+    },
+    {
+      "area": "location",
+      "zh": "Anteater Express校内班车只在周一至周五运行、以白天为主；去洛杉矶实习多半要开车。",
+      "en": "Anteater Express runs only on weekdays, mostly in daytime, so reaching Los Angeles internships will likely mean driving."
+    },
+    {
+      "area": "academics",
+      "zh": "我没能确认UCI是否设传播学本科专业，也没取得统计学本科的转入规则，这两项留空。",
+      "en": "I could not confirm whether UCI offers an undergraduate Communication major or find change rules for a Statistics major, so those are left blank."
+    }
+  ],
+  "location": {
+    "safety_zh": "UCI警察局发布年度安全与消防报告；949-824-SAFE提供免费夜间护送（不同页面写的时段不一致）。夜间仍建议结伴。",
+    "safety_en": "UCI Police publishes an annual security and fire report, and 949-824-SAFE gives free escorts (pages disagree on hours). Go in groups at night.",
+    "safety_sources": [
+      "https://police.uci.edu/clery/annual-reports/uci_security_report.pdf",
+      "https://newstudents.uci.edu/campus-safety",
+      "https://www.police.uci.edu/how-do-i/_brochures/personal_safety.pdf"
+    ],
+    "jan_avg_low_f": 49,
+    "jul_avg_high_f": 79,
+    "climate_sources": [
+      "https://data.rcc-acis.org/StnData?params=%7b%22sid%22%3a%22USW00093184%22%2c%22sdate%22%3a%222010-01%22%2c%22edate%22%3a%222010-12%22%2c%22elems%22%3a%5b%7b%22name%22%3a%22maxt%22%2c%22interval%22%3a%22mly%22%2c%22duration%22%3a%22mly%22%2c%22reduce%22%3a%22mean%22%2c%22normal%22%3a%221%22%7d%2c%7b%22name%22%3a%22mint%22%2c%22interval%22%3a%22mly%22%2c%22duration%22%3a%22mly%22%2c%22reduce%22%3a%22mean%22%2c%22normal%22%3a%221%22%7d%5d%7d"
+    ],
+    "airport": {
+      "code": "SNA",
+      "name": "John Wayne Airport (Orange County)",
+      "drive_minutes": 15
+    },
+    "china_flights": {
+      "nonstop_airport": "LAX",
+      "drive_minutes_to_it": 60,
+      "routes": [
+        "LAX–PVG (China Eastern, Delta, United)",
+        "LAX–PEK",
+        "LAX–CAN",
+        "LAX–HKG (Delta, daily from 2026-06-06)",
+        "LAX–XMN",
+        "LAX–SZX (Air China)"
+      ],
+      "sources": [
+        "https://www.flightconnections.com/flights-from-los-angeles-lax",
+        "https://flightconnections.com/flights-from-pvg-to-lax",
+        "https://www.flightconnections.com/flights-from-lax-to-szx",
+        "https://thriftytraveler.com/news/airlines/delta-to-fly-los-angeles-to-hong-kong-next-year/"
+      ]
+    },
+    "internship_hub": {
+      "metro": "Los Angeles",
+      "drive_minutes": 60
+    },
+    "hub_note_zh": "到洛杉矶市区和LAX车程约1小时（估计，视交通）；实习通勤多半要开车。",
+    "hub_note_en": "Downtown Los Angeles and LAX are about 1 hour by car (estimate, traffic varies); internship commutes likely need a car."
+  },
+  "campus": {
+    "student_faculty_ratio": 19,
+    "pct_classes_under_20": 0.477,
+    "cds_year": "2025-26",
+    "cds_source": "https://irap.uci.edu/files/2026/05/2025-26-CDS-PDF-Upload.pdf",
+    "housing_guarantee_years": 2,
+    "first_year_live_on_required": false,
+    "housing_zh": "新生可获两年校内住宿保证：须在5月2日前申请，且住满第一年才能保证第二年；并非强制住校。",
+    "housing_en": "First-years get a two-year guarantee if they apply by May 2 and live on campus all of year one. Living on campus is not strictly required.",
+    "housing_sources": [
+      "https://housing.uci.edu/first-year",
+      "https://admission.universityofcalifornia.edu/counselors/_files/documents/next-steps-for-admitted-first-years.pdf"
+    ],
+    "intl_pct": 0.122,
+    "china_undergrads": null,
+    "intl_sources": [
+      "https://irap.uci.edu/files/2026/05/2025-26-CDS-PDF-Upload.pdf",
+      "https://admissions.uci.edu/apply/international-students.php"
+    ],
+    "mental_health_zh": "咨询中心工作日8–5点开放，危机时可当天约；24小时危机线(949) 824-6457按2。是否免费、次数限制本次未核实。",
+    "mental_health_en": "Counseling Center open weekdays 8–5 with same-day crisis appointments; 24/7 crisis line (949) 824-6457, option 2. Cost and session limits not verified.",
+    "mental_health_sources": [
+      "https://counseling.uci.edu/",
+      "https://counseling.uci.edu/wp-content/uploads/sites/19/2022/07/Counseling-Center-Brochure.pdf"
+    ],
+    "intl_support_zh": "2025秋CDS列出3,682名本科非居民学生（约12%）；本科中国人数未公布。国际生办公室具体服务本次未核实。",
+    "intl_support_en": "The 2025-26 CDS counts 3,682 nonresident undergrads (~12%); the China-only undergrad count isn't published. International office services were not verified.",
+    "vibe_zh": "规模较大的郊区校园，宿舍和通勤生并存；想被老师看见需要主动找老师、参与科研。",
+    "vibe_en": "A large suburban campus with a mix of dorm and commuter life. Quiet students must seek out professors and research to be noticed."
+  },
+  "living": {
+    "car_needed": "helpful",
+    "transit_zh": "凭UCI卡免费乘Anteater Express校内班车，仅周一至周五、傍晚前为主；去校外或夜间多靠自驾或网约车。",
+    "transit_en": "Anteater Express shuttles are free with a UCI ID but run weekdays, mostly before evening. Off-campus or late trips usually need a car or ride-hail.",
+    "night_safe_ride": true,
+    "asian_grocery_zh": "99 Ranch在Culver Dr，Irvine有多家H Mart；具体距离UCI未核实，需开车。",
+    "asian_grocery_en": "99 Ranch is on Culver Dr and Irvine has several H Mart stores; the distance from UCI wasn't verified, so plan to drive.",
+    "health_insurance_usd": 3214,
+    "health_zh": "官方费用表列出学生健康保险约3,213.90美元（2026-27），默认加入，有同等保险可豁免。",
+    "health_en": "The 2026-27 fee table lists student health insurance at about $3,213.90 per year; it is automatic and waivable with comparable coverage.",
+    "living_sources": [
+      "https://www.reg.uci.edu/fees/2026-2027/undergrad_26.html",
+      "https://shuttle.uci.edu/ride/updates-and-faqs/",
+      "https://www.irvinecompanyretail.com/centers/irvine/99-ranch-market/",
+      "https://en.koreadaily.com/?p=50551"
+    ]
+  },
+  "cost": {
+    "coa_total_usd": null,
+    "coa_year": "2026-27",
+    "summer_housing_zh": "夏季校内住宿对国际生是否开放及费用本次未核实。",
+    "summer_housing_en": "Whether international students can stay in on-campus housing in summer, and the price, was not verified.",
+    "cost_zh": "官方注册处列出2026-27外州新生学费及各项费用共59,375.05美元（含外州附加学费39,270、医保3,213.90）；住宿、餐费和总预算页面无法打开。",
+    "cost_en": "Registrar: 2026-27 nonresident tuition and fees $59,375.05 (incl. $39,270 nonresident tuition, $3,213.90 insurance); housing and food not obtained.",
+    "cost_sources": [
+      "https://www.reg.uci.edu/fees/2026-2027/undergrad_26.html",
+      "https://www.admissions.uci.edu/afford/cost.php"
+    ]
+  },
+  "academics": {
+    "majors": {
+      "cs": {
+        "offered": true,
+        "name": "Computer Science (BS, Bren School of ICS)",
+        "stem_opt": true,
+        "entry": "competitive",
+        "zh": "入学后转入需累计及专业课GPA 3.0、先修课平均3.3以上，受名额限制；ICS不接受入学前改专业。计算机科学属STEM。",
+        "en": "Switching in needs 3.0 cumulative and major GPA, a 3.3+ prerequisite average and capacity; no change requests before enrolling. CS is STEM."
+      },
+      "stats_ds": {
+        "offered": true,
+        "name": "Data Science (BS, ICS)",
+        "stem_opt": true,
+        "entry": "gpa-gate",
+        "zh": "转入需累计GPA 2.7、先修课平均3.0；统计学本科的转入规则本次未找到。数据科学属STEM。",
+        "en": "Switching in needs a 2.7 cumulative GPA and a 3.0 prerequisite average; rules for a Statistics major were not found. Data science is STEM."
+      },
+      "cogsci": {
+        "offered": true,
+        "name": "Cognitive Sciences (BS, School of Social Sciences)",
+        "stem_opt": true,
+        "entry": "gpa-gate",
+        "zh": "转入需累计GPA 3.2及前一学季3.2，多门先修课不低于C。认知科学标准CIP属STEM，以I-20为准。",
+        "en": "Switching in needs a 3.2 cumulative GPA and 3.2 prior quarter, C or better in prerequisites. Standard CogSci CIP is STEM; confirm on your I-20."
+      },
+      "psych": {
+        "offered": true,
+        "name": "Psychology (BS)",
+        "stem_opt": null,
+        "entry": "gpa-gate",
+        "zh": "2025年秋入学者转入需累计GPA 2.7及前一学季2.7，并修认知科学基础课；STEM取决于I-20上的CIP，未核实。",
+        "en": "For fall 2025 entrants, switching needs a 2.7 cumulative and prior-quarter GPA plus cognitive-science foundation courses. STEM depends on the CIP, not verified."
+      },
+      "comm": {
+        "offered": null,
+        "name": null,
+        "stem_opt": null,
+        "entry": null,
+        "zh": "我没能确认UCI是否设传播学本科专业，故未填写。",
+        "en": "I could not confirm whether UCI offers an undergraduate Communication major, so this is left blank."
+      },
+      "econ": {
+        "offered": true,
+        "name": "Economics (BA, School of Social Sciences)",
+        "stem_opt": null,
+        "entry": "gpa-gate",
+        "zh": "转入需累计GPA 2.0，数学和经济先修课平均2.5且各课不低于C。STEM取决于CIP，未核实。",
+        "en": "Switching in needs a 2.0 cumulative GPA and a 2.5 average in math and economics prerequisites with C or better. STEM depends on the CIP, not verified."
+      }
+    },
+    "undeclared_ok": null,
+    "declare_by_zh": "转专业须在前6个学季内直接申请",
+    "declare_by_en": "Direct change-of-major applications are open during the first 6 quarters",
+    "switch_zh": "前6个学季可直接申请转专业，第7–9学季须走申诉，第9学季后不再受理；是否受理取决于GPA和名额。",
+    "switch_en": "Direct change-of-major applications are allowed in the first 6 quarters; quarters 7–9 need an appeal; later requests are not eligible. GPA and capacity decide.",
+    "large_intro_classes_zh": "2025年秋2,391个本科班中，2–19人的有1,140个（约48%），50–99人236个，100人以上265个。",
+    "large_intro_classes_en": "Of 2,391 Fall 2025 undergrad sections, 1,140 had 2–19 students (~48%), 236 had 50–99 and 265 had 100+.",
+    "academics_sources": [
+      "https://changeofmajor.uci.edu/school-of-information-and-computer-sciences",
+      "https://changeofmajor.uci.edu/school-of-social-sciences",
+      "https://www.ice.gov/doclib/sevis/pdf/stemList2024.pdf",
+      "https://irap.uci.edu/files/2026/05/2025-26-CDS-PDF-Upload.pdf"
+    ]
+  },
+  "outcomes": {
+    "has_coop": false,
+    "internship_zh": "没有学分制co-op。职业中心有校友去向仪表盘（Steppingblocks），但本次没有取得就业率、薪资和主要雇主数据。",
+    "internship_en": "No formal co-op. The Career Center offers an alumni outcomes dashboard (Steppingblocks), but I did not obtain employment rate, salary or top-employer data.",
+    "top_employers": [],
+    "median_salary_usd": null,
+    "accelerated_masters": null,
+    "grad_school_zh": "读研比例和本硕连读项目本次未核实。",
+    "grad_school_en": "Grad-school share and accelerated BS/MS options were not verified.",
+    "outcomes_sources": [
+      "https://career.uci.edu/faculty-staff/uci-graduate-destinations"
+    ]
+  },
+  "money": {
+    "merit_for_intl": "limited",
+    "merit_zh": "CDS显示52名非居民本科生获校方助学金，平均24,494美元；官方对国际新生的资助资格本次未核实。",
+    "merit_en": "The CDS shows 52 nonresident undergrads got institutional aid averaging $24,494; eligibility rules for new international students were not verified.",
+    "need_aid_for_intl": "limited",
+    "ed_zh": "UC只有一份统一申请，无ED/EA；2027年秋季入学申请窗口为10月1日至11月30日，现已截止。各校可比较录取后的总费用。",
+    "ed_en": "UC uses one application with no ED/EA. The fall 2027 filing window ran Oct 1 to Nov 30, 2026 and has closed. Compare total cost after admission.",
+    "money_sources": [
+      "https://irap.uci.edu/files/2026/05/2025-26-CDS-PDF-Upload.pdf",
+      "https://admission.universityofcalifornia.edu/how-to-apply/applying-as-a-first-year/dates-and-deadlines.html"
+    ]
+  }
+}

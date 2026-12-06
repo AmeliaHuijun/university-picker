@@ -1,0 +1,268 @@
+{
+  "id": "ucla",
+  "updated": "2026-12-05",
+  "pros": [
+    {
+      "area": "living",
+      "zh": "学校为新生提供四年校内住宿保证（转学生两年），可省去洛杉矶找房的压力。",
+      "en": "UCLA offers incoming first-years four years of university-owned housing (two for transfers), sparing you a Los Angeles rental search."
+    },
+    {
+      "area": "academics",
+      "zh": "文理学院申请时不看专业，可先不定方向；统计与数据科学、认知科学、心理学、经济学都以预备专业身份入学。",
+      "en": "Letters and Science does not consider your major at admission, so you can enter undecided; Stats and Data Science, CogSci, Psych and Econ start as pre-majors."
+    },
+    {
+      "area": "outcomes",
+      "zh": "位于洛杉矶，雇主包括谷歌、亚马逊、苹果、微软、SpaceX、迪士尼、NBCUniversal等，媒体和科技实习都方便。",
+      "en": "Los Angeles employers hiring UCLA grads include Google, Amazon, Apple, Microsoft, SpaceX, Disney and NBCUniversal, so tech and media internships are close."
+    },
+    {
+      "area": "location",
+      "zh": "洛杉矶机场（LAX）有直飞上海、北京、广州、香港、厦门、深圳等地的航班，回国选择多。",
+      "en": "LAX has nonstops to Shanghai, Beijing, Guangzhou, Hong Kong, Xiamen and Shenzhen, giving many ways home."
+    },
+    {
+      "area": "campus",
+      "zh": "CAPS全天候电话可用，注册学生可当天做评估，并有免费支付自付费用的代码。",
+      "en": "CAPS counselors are reachable by phone 24 hours, with same-day triage for registered students and codes that cover out-of-pocket costs."
+    }
+  ],
+  "cons": [
+    {
+      "area": "cost",
+      "zh": "2026-27外州/国际新生住校总费用约84,770美元，含外州附加学费39,270美元，在公立大学里很贵。",
+      "en": "2026-27 nonresident on-campus cost is about $84,770, including $39,270 nonresident supplemental tuition, which is very high for a public university."
+    },
+    {
+      "area": "money",
+      "zh": "学校明确不向非美国公民或永久居民的本科生提供奖学金或助学金，要按全额自费准备。",
+      "en": "UCLA states it awards no scholarships or financial aid to undergraduates who are not US citizens or permanent residents. Plan to pay in full."
+    },
+    {
+      "area": "campus",
+      "zh": "生师比20:1，2025年秋约46%的班少于20人，另有334个百人以上大班；安静的学生要主动找老师。",
+      "en": "Student-faculty ratio is 20:1; about 46% of Fall 2025 sections had under 20 students and 334 had 100+. Quiet students must seek out professors."
+    },
+    {
+      "area": "academics",
+      "zh": "传播学不招新生直接入读，在校生须在积累45个学分后申请且竞争很强；心理等预备专业也需另外申请。",
+      "en": "Communication does not admit first-years; enrolled students apply after 45 units and it is very competitive. Psych and CogSci need a separate application."
+    },
+    {
+      "area": "living",
+      "zh": "洛杉矶地域分散，学校周边没有地铁站；Metro D线西木站预计2027年才通车。",
+      "en": "Los Angeles is spread out; the Metro D Line Westwood station is expected only around 2027, so rail does not reach campus yet."
+    }
+  ],
+  "location": {
+    "safety_zh": "UCPD发布年度安全与消防报告；CSO提供天黑到凌晨1点的免费步行护送，另有SafeRide夜间接送。西木区周边较安静，但夜间仍建议结伴。",
+    "safety_en": "UCPD publishes an annual security and fire report. CSOs give free walking escorts from dusk to 1 a.m., plus SafeRide; still go in groups at night.",
+    "safety_sources": [
+      "https://compliance.ucla.edu/clery-act-compliance/annual-security-fire-report",
+      "https://police.ucla.edu/reports-statistics/jeanne-clery-act",
+      "https://www.bso.ucla.edu/campus-safety-resources"
+    ],
+    "jan_avg_low_f": 52,
+    "jul_avg_high_f": 77,
+    "climate_sources": [
+      "https://data.rcc-acis.org/StnData?params=%7b%22sid%22%3a%22USC00049152%22%2c%22sdate%22%3a%222010-01%22%2c%22edate%22%3a%222010-12%22%2c%22elems%22%3a%5b%7b%22name%22%3a%22maxt%22%2c%22interval%22%3a%22mly%22%2c%22duration%22%3a%22mly%22%2c%22reduce%22%3a%22mean%22%2c%22normal%22%3a%221%22%7d%2c%7b%22name%22%3a%22mint%22%2c%22interval%22%3a%22mly%22%2c%22duration%22%3a%22mly%22%2c%22reduce%22%3a%22mean%22%2c%22normal%22%3a%221%22%7d%5d%7d"
+    ],
+    "airport": {
+      "code": "LAX",
+      "name": "Los Angeles International Airport",
+      "drive_minutes": 30
+    },
+    "china_flights": {
+      "nonstop_airport": "LAX",
+      "drive_minutes_to_it": 30,
+      "routes": [
+        "LAX–PVG (China Eastern, Delta, United)",
+        "LAX–PEK",
+        "LAX–CAN",
+        "LAX–HKG (Delta, daily from 2026-06-06)",
+        "LAX–XMN",
+        "LAX–SZX (Air China)"
+      ],
+      "sources": [
+        "https://www.flightconnections.com/flights-from-los-angeles-lax",
+        "https://flightconnections.com/flights-from-pvg-to-lax",
+        "https://www.flightconnections.com/flights-from-lax-to-szx",
+        "https://thriftytraveler.com/news/airlines/delta-to-fly-los-angeles-to-hong-kong-next-year/"
+      ]
+    },
+    "internship_hub": {
+      "metro": "Los Angeles",
+      "drive_minutes": 0
+    },
+    "hub_note_zh": "校园就在洛杉矶西区，LAX约30分钟（估计，视交通）；科技、娱乐、媒体和数据类实习都在本地。",
+    "hub_note_en": "The campus is in west Los Angeles; LAX is about 30 minutes (estimate, traffic varies). Tech, entertainment, media and data internships are local."
+  },
+  "campus": {
+    "student_faculty_ratio": 20,
+    "pct_classes_under_20": 0.462,
+    "cds_year": "2025-26",
+    "cds_source": "https://apb.ucla.edu/file/d1ab04b3-ee89-4cf2-9124-8dc0471b5e5a",
+    "housing_guarantee_years": 4,
+    "first_year_live_on_required": null,
+    "housing_zh": "新生可获四年校内住宿保证（转学生两年）；学校称近100%新生住校，是否强制住校未核实。搬出校内住宿的学年会失去保证。",
+    "housing_en": "First-years get four years of university housing (transfers two); nearly 100% live on campus. Whether it is required wasn't verified. Moving out can forfeit it.",
+    "housing_sources": [
+      "https://housing.ucla.edu/new-students",
+      "https://newsroom.ucla.edu/releases/expanded-housing-guarantee-ucla-undergraduates",
+      "https://abc7.com/ucla-expands-housing-guarantee-university-owned-residences-freshmen-transfer-students/11662462/"
+    ],
+    "intl_pct": 0.078,
+    "china_undergrads": null,
+    "intl_sources": [
+      "https://apb.ucla.edu/file/d1ab04b3-ee89-4cf2-9124-8dc0471b5e5a"
+    ],
+    "mental_health_zh": "须先电话联系CAPS分诊员，可当天分诊；全天候电话危机支持；有自付费用代码使服务免费。2024年秋的信息为每人4次，可能已变。",
+    "mental_health_en": "Call CAPS first for same-day triage; phone support is 24 hours. Codes cover out-of-pocket costs. A Fall 2024 note said 4 sessions each; may have changed.",
+    "mental_health_sources": [
+      "https://counseling.ucla.edu/services/make-an-appointment",
+      "https://counseling.ucla.edu/services/drop-in",
+      "https://counseling.ucla.edu/what-is-new/letter-from-executive-director"
+    ],
+    "intl_support_zh": "Dashew国际学生学者中心负责签证和国际生支持。2025秋国际本科生2,627人（含非学位生），约占7.8%；本科中国人数未公布。",
+    "intl_support_en": "Dashew Center supports internationals. Fall 2025 CDS: 2,627 nonresident undergrads (7.8%, incl. non-degree); China-only undergrad count isn't published.",
+    "vibe_zh": "规模大、节奏快，资源很多但需要主动争取。想被导师注意到，要靠小班研讨、办公时间、科研和社团。",
+    "vibe_en": "Large and fast-paced with many resources that you must reach for. Seminars, office hours, research and clubs are the way to get noticed by faculty."
+  },
+  "living": {
+    "car_needed": "helpful",
+    "transit_zh": "BruinBus免费；交纳费用的本科生可用Bruin U-Pass乘Metro、Big Blue Bus等；夜间有SafeRide和CSO护送。无车可行，去校外实习较慢。",
+    "transit_en": "BruinBus is free; fee-paying undergrads get a Bruin U-Pass for Metro and Big Blue Bus; SafeRide and CSO escorts at night. Off-campus trips are slower.",
+    "night_safe_ride": true,
+    "asian_grocery_zh": "西木区有99 Ranch（2023年底开业，具体距离和步行可达性未核实）。",
+    "asian_grocery_en": "A 99 Ranch opened in Westwood in late 2023; exact distance and walkability were not verified.",
+    "health_insurance_usd": 3885,
+    "health_zh": "官方预算列出学生保险（UCSHIP）2026-27约3,885美元，有同等保险可申请豁免；校内有学生健康中心。",
+    "health_en": "The 2026-27 official budget lists student health insurance at $3,885, waivable with comparable coverage. Student Health is on campus.",
+    "living_sources": [
+      "https://transportation.ucla.edu/getting-to-ucla/public-transit/bruin-u-pass",
+      "https://transportation.ucla.edu/getting-around-campus/bruinbus",
+      "https://transportation.ucla.edu/news/new-transportation-option-ucla-students-extension-metros-d-line",
+      "https://dailybruin.com/2023/11/29/99-ranch-market-officially-opens-doors-for-business-in-westwood",
+      "https://financialaid.ucla.edu/cost"
+    ]
+  },
+  "cost": {
+    "coa_total_usd": 84770,
+    "coa_year": "2026-27",
+    "summer_housing_zh": "校方有夏季住宿项目，国际生是否可住及费用本次未核实。",
+    "summer_housing_en": "UCLA Housing has a summer housing program; eligibility for international students and its price were not verified.",
+    "cost_zh": "官方总额84,770美元（校内住宿）：学费及杂费16,430、外州附加学费39,270、住房12,299、餐费7,568、保险3,885及其他。",
+    "cost_en": "On-campus total $84,770: fees $16,430, nonresident tuition $39,270, housing $12,299, food $7,568, insurance $3,885, plus other. Los Angeles is expensive.",
+    "cost_sources": [
+      "https://financialaid.ucla.edu/cost",
+      "https://admission.ucla.edu/international"
+    ]
+  },
+  "academics": {
+    "majors": {
+      "cs": {
+        "offered": true,
+        "name": "Computer Science (BS, Samueli Engineering)",
+        "stem_opt": true,
+        "entry": "direct-admit",
+        "zh": "在工程学院按专业录取，申请时就要选；入学后转入计算机科学很难，转学生更不能转入。计算机科学属STEM。",
+        "en": "Samueli admits by declared major, so choose CS on the application; switching in later is hard and transfers cannot switch in. Computer science is STEM."
+      },
+      "stats_ds": {
+        "offered": true,
+        "name": "Statistics and Data Science (BS, L&S)",
+        "stem_opt": true,
+        "entry": "gpa-gate",
+        "zh": "以预备专业身份入学，修完先修课后转为正式专业；具体绩点要求未核实。统计与数据科学属STEM。",
+        "en": "Enter as a pre-major and move to the major after the prep courses; the exact GPA requirement was not verified. Statistics and data science are STEM."
+      },
+      "cogsci": {
+        "offered": true,
+        "name": "Cognitive Science (BS, L&S)",
+        "stem_opt": true,
+        "entry": "gpa-gate",
+        "zh": "预备专业，需另行申请；先修课GPA达3.2有保证，2.9–3.19进入竞争池。认知科学标准CIP属STEM，以I-20为准。",
+        "en": "Pre-major with a separate application: prep GPA 3.2+ is guaranteed, 2.9–3.19 enters a competitive pool. Standard CogSci CIP is STEM; confirm on I-20."
+      },
+      "psych": {
+        "offered": true,
+        "name": "Psychology (BA, L&S)",
+        "stem_opt": null,
+        "entry": "gpa-gate",
+        "zh": "预备专业，修完先修课后须在线申请；未公布数字绩点线。STEM取决于I-20上的CIP，未核实。",
+        "en": "Pre-major; after prep courses you apply online and no numeric GPA cutoff is published. STEM status depends on the CIP on your I-20, which I did not verify."
+      },
+      "comm": {
+        "offered": true,
+        "name": "Communication (BA, L&S)",
+        "stem_opt": false,
+        "entry": "competitive",
+        "zh": "不直接招收新生。在校生积累45个字母评分学分并修Comm 10后，6月申请；无最低GPA但竞争很强。CIP 09类非STEM，OPT为1年。",
+        "en": "Not open to first-year admits. Enrolled students apply in June after 45 letter-graded units and Comm 10; no minimum GPA, very competitive. CIP 09 isn't STEM."
+      },
+      "econ": {
+        "offered": true,
+        "name": "Economics (BA, L&S)",
+        "stem_opt": null,
+        "entry": "gpa-gate",
+        "zh": "以预备专业入学；经济系文件列出预备课GPA 2.5、UCLA总GPA 2.0（出自转学生表）。STEM取决于CIP，未核实。",
+        "en": "Enter as a pre-major; a department worksheet lists a 2.5 prep GPA and 2.0 UCLA GPA (transfer sheet). STEM depends on the CIP, which I did not verify."
+      }
+    },
+    "undeclared_ok": true,
+    "declare_by_zh": "因专业而异；传播学在积累45学分后申请",
+    "declare_by_en": "Varies by major; Communication applications open after 45 units",
+    "switch_zh": "文理学院内部转专业取决于预备专业要求；进入工程学院（含计算机）需另行审核且难度大。",
+    "switch_en": "Within L&S, switching depends on pre-major requirements; moving into Engineering, especially CS, needs separate approval and is difficult.",
+    "large_intro_classes_zh": "2025年秋2,565个本科班中，2–19人的有1,185个（约46%），100人以上334个；大班通常配讨论课。",
+    "large_intro_classes_en": "Of 2,565 Fall 2025 undergrad sections, 1,185 had 2–19 students (~46%) and 334 had 100+. Big lectures usually have discussion sections.",
+    "academics_sources": [
+      "https://admission.ucla.edu/apply/majors",
+      "https://admission.ucla.edu/apply/freshman/freshman-requirements/application-review-process",
+      "https://comm.ucla.edu/undergraduate/admissions",
+      "https://www.psych.ucla.edu/undergraduate/psychology-undergraduate-advising/frequently-asked-questions",
+      "https://www.psych.ucla.edu/undergraduate/psychology-undergraduate-advising/majors-minors/cognitive-science-major-application-and-directions",
+      "https://economics.ucla.edu/wp-content/uploads/2025/12/Econ-Major-Worksheet-Transfers-1.pdf",
+      "https://www.seasoasa.ucla.edu/change-of-major/",
+      "https://www.ice.gov/doclib/sevis/pdf/stemList2024.pdf",
+      "https://apb.ucla.edu/file/d1ab04b3-ee89-4cf2-9124-8dc0471b5e5a"
+    ]
+  },
+  "outcomes": {
+    "has_coop": false,
+    "internship_zh": "没有学分制co-op；UCLA职业中心提供辅导和招聘。学校官网列出的雇主包括谷歌、亚马逊、苹果、微软、SpaceX、迪士尼。就业率、薪资未能核实。",
+    "internship_en": "No formal co-op; the Career Center offers counseling and recruiting. UCLA lists employers like Google, Amazon, Apple, SpaceX. Job rate, salary not verified.",
+    "top_employers": [
+      "Google",
+      "Amazon",
+      "Apple",
+      "Microsoft",
+      "SpaceX",
+      "Deloitte",
+      "KPMG",
+      "Walt Disney Company",
+      "NBCUniversal",
+      "Oracle"
+    ],
+    "median_salary_usd": null,
+    "accelerated_masters": null,
+    "grad_school_zh": "雇主名单是学校列出的“部分”雇主，非首份就业调查统计。本硕连读项目本次未核实。",
+    "grad_school_en": "The employer list is a partial list from UCLA admissions, not first-destination survey data. Accelerated BS/MS options were not verified.",
+    "outcomes_sources": [
+      "https://admission.ucla.edu/explore/student-outcomes"
+    ]
+  },
+  "money": {
+    "merit_for_intl": "none",
+    "merit_zh": "UCLA官方明确不向非美国公民或永久居民的本科生提供奖学金或助学金；国际生须证明能承担全部费用，2026年秋最低约80,739美元。",
+    "merit_en": "UCLA says it awards no scholarships or financial aid to undergrads who aren't citizens or permanent residents; show funds of about $80,739 for fall 2026.",
+    "need_aid_for_intl": "none",
+    "ed_zh": "UC只有一份统一申请，无ED/EA；2027年秋季入学申请窗口为10月1日至11月30日，现已截止。各校可比较录取后的总费用。",
+    "ed_en": "UC uses one application with no ED/EA. The fall 2027 filing window ran Oct 1 to Nov 30, 2026 and has closed. Compare total cost after admission.",
+    "money_sources": [
+      "https://admission.ucla.edu/international",
+      "https://admission.universityofcalifornia.edu/how-to-apply/applying-as-a-first-year/dates-and-deadlines.html"
+    ]
+  }
+}

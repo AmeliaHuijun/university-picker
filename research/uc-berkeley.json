@@ -1,0 +1,264 @@
+{
+  "id": "uc-berkeley",
+  "updated": "2026-12-05",
+  "pros": [
+    {
+      "area": "academics",
+      "zh": "数据科学、统计、计算机都在计算机、数据科学与社会学院（CDSS），选了CDSS专业的新生有保证名额，需满足先修课。",
+      "en": "Data science, statistics and CS sit in CDSS; choosing CS or DS on the application gives a guaranteed spot, subject to prerequisites."
+    },
+    {
+      "area": "outcomes",
+      "zh": "湾区实习机会多；国际办公室数据显示，OPT学生雇主前列为加州大学、亚马逊、谷歌、苹果、Meta、麦肯锡、特斯拉。",
+      "en": "Bay Area internships are close. Berkeley's International Office lists UC, Amazon, Google, Apple, Meta, McKinsey and Tesla among top OPT employers (all levels)."
+    },
+    {
+      "area": "location",
+      "zh": "旧金山机场（SFO）有直飞北京、上海、广州、武汉、香港的航班，回国方便。",
+      "en": "SFO has nonstop flights to Beijing, Shanghai, Guangzhou, Wuhan and Hong Kong, so going home is straightforward."
+    },
+    {
+      "area": "living",
+      "zh": "2026年入学的新生起可获两年校内住宿保证（需每年按时申请），入学头两年不用在湾区找房。",
+      "en": "From the fall 2026 class, first-years are guaranteed two years of on-campus housing (apply each year), so no Bay Area rental search for two years."
+    },
+    {
+      "area": "money",
+      "zh": "Regents'和Chancellor's奖学金对国际本科生开放且无需另行申请；Robinson国际学者含需求型奖金，最长四年。",
+      "en": "Admitted internationals are auto-considered for Regents'/Chancellor's Scholarships; Robinson International Scholars adds need-based funds up to 4 years."
+    }
+  ],
+  "cons": [
+    {
+      "area": "cost",
+      "zh": "2026-27外州/国际生住宿舍总费用约93,944美元（官方54,674加外州附加学费39,270推算），不含奖学金。",
+      "en": "2026-27 nonresident/international cost is about $93,944 in a residence hall (official $54,674 plus $39,270 nonresident tuition; sum is my own addition)."
+    },
+    {
+      "area": "money",
+      "zh": "国际本科生不能申请联邦、州或校内需求型助学金，只有少数奖学金；基本要按全额自费准备。",
+      "en": "International undergrads are not eligible for federal, state or regular need-based aid; only a few scholarships exist, so plan on paying nearly full cost."
+    },
+    {
+      "area": "campus",
+      "zh": "本科生约3.3万人，约一半课堂少于20人，其余多为大班；安静的学生要主动去办公时间和小班研讨找老师。",
+      "en": "About 33,000 undergrads; roughly half of class sections have under 20 students and the rest are larger. Quiet students must seek out office hours and seminars."
+    },
+    {
+      "area": "academics",
+      "zh": "2024年秋起入学的学生若想转入CDSS的计算机、数据科学或统计，须经综合审核，不保证成功。",
+      "en": "Fall 2024+ admits who didn't pick CS, Data Science or Statistics must apply to CDSS by comprehensive review; no guarantee."
+    },
+    {
+      "area": "living",
+      "zh": "住宿只保证两年，之后要在湾区租房，房租高。",
+      "en": "Housing is guaranteed for two years only; afterwards you rent in the expensive Bay Area market."
+    }
+  ],
+  "location": {
+    "safety_zh": "校园有UCPD，学校发布年度安全与消防报告；夜间有免费夜班车和护送服务。城市和校园周边财产类犯罪是常见问题，夜间要结伴。",
+    "safety_en": "UCPD patrols campus and an annual security report is published. Free night shuttles and escorts run; property crime nearby is common, so go in groups at night.",
+    "safety_sources": [
+      "https://chancellor.berkeley.edu/sites/default/files/ucb_asfsr.pdf",
+      "https://nightsafety.berkeley.edu/",
+      "https://nightsafety.berkeley.edu/nightsafety/nightshuttles"
+    ],
+    "jan_avg_low_f": 43,
+    "jul_avg_high_f": 74,
+    "climate_sources": [
+      "https://data.rcc-acis.org/StnData?params=%7b%22sid%22%3a%22USC00040693%22%2c%22sdate%22%3a%222010-01%22%2c%22edate%22%3a%222010-12%22%2c%22elems%22%3a%5b%7b%22name%22%3a%22maxt%22%2c%22interval%22%3a%22mly%22%2c%22duration%22%3a%22mly%22%2c%22reduce%22%3a%22mean%22%2c%22normal%22%3a%221%22%7d%2c%7b%22name%22%3a%22mint%22%2c%22interval%22%3a%22mly%22%2c%22duration%22%3a%22mly%22%2c%22reduce%22%3a%22mean%22%2c%22normal%22%3a%221%22%7d%5d%7d"
+    ],
+    "airport": {
+      "code": "OAK",
+      "name": "Oakland International Airport",
+      "drive_minutes": 25
+    },
+    "china_flights": {
+      "nonstop_airport": "SFO",
+      "drive_minutes_to_it": 40,
+      "routes": [
+        "SFO–PEK (Air China, United)",
+        "SFO–PVG (China Eastern, United)",
+        "SFO–CAN",
+        "SFO–WUH (China Southern)",
+        "SFO–HKG (Cathay Pacific, United and others)"
+      ],
+      "sources": [
+        "https://www.flightconnections.com/flights-to-san-francisco-sfo",
+        "https://www.flightconnections.com/flights-from-sfo-to-pek",
+        "https://www.flightconnections.com/flights-from-sfo-to-pvg",
+        "https://www.flightconnections.com/flights-from-sfo-to-wuh"
+      ]
+    },
+    "internship_hub": {
+      "metro": "SF Bay Area",
+      "drive_minutes": 0
+    },
+    "hub_note_zh": "学校本身就在湾区，到旧金山约25–40分钟（估计，视交通和BART）；科技、数据类实习机会集中。",
+    "hub_note_en": "Berkeley is inside the Bay Area; San Francisco is about 25–40 minutes by BART or car (estimate). Tech and data internships are concentrated here."
+  },
+  "campus": {
+    "student_faculty_ratio": 18,
+    "pct_classes_under_20": 0.509,
+    "cds_year": "2025-26",
+    "cds_source": "https://opa.berkeley.edu/campus-data/common-data-set",
+    "housing_guarantee_years": 2,
+    "first_year_live_on_required": null,
+    "housing_zh": "2026年秋起新生可获两年校内住宿保证，需按时申请且第一年春季还要为第二年申请；是否强制新生住校本次未核实。",
+    "housing_en": "From fall 2026 first-years get a two-year guarantee if they apply each year. Whether first-years must live on campus wasn't verified.",
+    "housing_sources": [
+      "https://housing.berkeley.edu/apply/housing-guarantee",
+      "https://news.berkeley.edu/2026/03/23/uc-berkeley-reaches-major-housing-milestone-for-incoming-new-students/"
+    ],
+    "intl_pct": 0.098,
+    "china_undergrads": null,
+    "intl_sources": [
+      "https://opa.berkeley.edu/campus-data/uc-berkeley-quick-facts",
+      "https://internationaloffice.berkeley.edu/sites/default/files/student-stats2025.pdf"
+    ],
+    "mental_health_zh": "CAPS提供当天预约、免费短期咨询，不必买学校保险；24小时危机热线（855）817-5667。需人在加州才能用线上咨询。",
+    "mental_health_en": "CAPS offers same-day appointments and free short-term counseling (no insurance plan needed), plus a 24/7 line at (855) 817-5667.",
+    "mental_health_sources": [
+      "https://uhs.berkeley.edu/mental-health/talk",
+      "https://uhs.berkeley.edu/counseling/faqs",
+      "https://uhs.berkeley.edu/node/390/"
+    ],
+    "intl_support_zh": "有伯克利国际办公室。2025年秋国际本科生约3,200人；中国学生（含研究生）约2,647人，占国际生约三分之一，华人社群大；本科中国人数未单独公布。",
+    "intl_support_en": "International Office supports F-1/J-1. Fall 2025: ~3,200 international undergrads; 2,647 China students at all levels. Undergrad-only China count not published.",
+    "vibe_zh": "规模大、竞争强，资源丰富但要主动争取。想被看见，需要靠小班研讨、办公时间、科研和学生社团。",
+    "vibe_en": "Large and competitive: resources are abundant but you must reach for them. Seminars, office hours, research and clubs are the main ways to be noticed."
+  },
+  "living": {
+    "car_needed": "no",
+    "transit_zh": "校内有免费夜班车和Safewalk护送；AC Transit班车卡让学生无限次乘市公交；BART可去旧金山。不需要车。",
+    "transit_en": "Free night safety shuttles and Safewalk escort; the AC Transit Class Pass gives unlimited bus rides and BART reaches San Francisco. No car needed.",
+    "night_safe_ride": true,
+    "asian_grocery_zh": "本次未核实伯克利附近99 Ranch或H Mart的具体位置；学生服务清单只列出Telegraph大道的Kathmandu市场。",
+    "asian_grocery_en": "I did not verify the nearest 99 Ranch or H Mart; the campus grocery list only mentions Kathmandu Market & Deli on Telegraph Ave.",
+    "health_insurance_usd": 5066,
+    "health_zh": "官方预算列出学生健康保险计划（SHIP）2026-27约5,066美元；校内Tang中心提供门诊。",
+    "health_en": "The 2026-27 official budget lists the Student Health Insurance Plan at $5,066. The Tang Center provides on-campus care.",
+    "living_sources": [
+      "https://nightsafety.berkeley.edu/",
+      "https://housing.berkeley.edu/resources/transit-and-transportation/",
+      "https://financialaid.berkeley.edu/cost-attendance",
+      "https://uhs.berkeley.edu/sites/default/files/sos-affordablegrocerynearcampus.pdf"
+    ]
+  },
+  "cost": {
+    "coa_total_usd": 93944,
+    "coa_year": "2026-27",
+    "summer_housing_zh": "校方有暑期住宿项目，但国际新生是否可住及费用本次未核实。",
+    "summer_housing_en": "Berkeley lists summer housing programs; eligibility for international first-years and the price were not verified.",
+    "cost_zh": "官方宿舍总额54,674美元不含外州附加学费39,270美元，合计约93,944美元（相加为推算）。住宿和餐饮合计约23,640美元。",
+    "cost_en": "Official $54,674 total excludes $39,270 nonresident tuition; the ~$93,944 sum is my addition. Housing plus food is listed at $23,640.",
+    "cost_sources": [
+      "https://financialaid.berkeley.edu/cost-attendance",
+      "https://admissions.berkeley.edu/cost"
+    ]
+  },
+  "academics": {
+    "majors": {
+      "cs": {
+        "offered": true,
+        "name": "Computer Science (BA, CDSS) / EECS (BS, Engineering)",
+        "stem_opt": true,
+        "entry": "competitive",
+        "zh": "申请时选CS可获有条件保证名额；之后转入须经CDSS综合审核。工程学院另有EECS。计算机科学属STEM。",
+        "en": "Picking CS on the application gives a conditional guaranteed spot; later entry needs CDSS review. Engineering has a separate EECS. CS is STEM."
+      },
+      "stats_ds": {
+        "offered": true,
+        "name": "Data Science (BA, CDSS) / Statistics (BA, CDSS)",
+        "stem_opt": true,
+        "entry": "competitive",
+        "zh": "数据科学申请时选择可获保证名额；2024年秋起入学者转入数据科学或统计须综合审核。数据科学、统计均属STEM。",
+        "en": "Picking Data Science on the application gives a guaranteed spot; fall 2024+ later entrants to DS or Statistics need comprehensive review. Both STEM."
+      },
+      "cogsci": {
+        "offered": true,
+        "name": "Cognitive Science (BA, L&S)",
+        "stem_opt": true,
+        "entry": "gpa-gate",
+        "zh": "修完统计思维、微积分、编程先修课（C-以上）后提交申报表。认知科学标准CIP为30.2501，属STEM，以I-20为准。",
+        "en": "Finish stats, calculus and programming prerequisites (C- or better), then submit a declaration. CIP 30.2501 is STEM; confirm your I-20 code."
+      },
+      "psych": {
+        "offered": true,
+        "name": "Psychology (BA, L&S)",
+        "stem_opt": null,
+        "entry": "gpa-gate",
+        "zh": "须修先修课并达到成绩要求，第五学期前申请；官方页面对绩点要求有2.0与3.0两种说法。STEM是否适用取决于I-20 CIP，未核实。",
+        "en": "Prerequisites and a GPA bar apply, apply by semester five; sources conflict (2.0 vs 3.0). STEM depends on the I-20 CIP, which I did not verify."
+      },
+      "comm": {
+        "offered": true,
+        "name": "Media Studies (BA, L&S)",
+        "stem_opt": false,
+        "entry": null,
+        "zh": "媒体研究不再是L&S高需求专业（2024年秋起），但具体申报要求本次未核实。CIP 09类不在STEM清单，OPT为1年。",
+        "en": "Media Studies stopped being L&S high-demand in fall 2024; exact declaration rules not verified. CIP series 09 is not STEM, so OPT is 1 year."
+      },
+      "econ": {
+        "offered": true,
+        "name": "Economics (BA, L&S)",
+        "stem_opt": null,
+        "entry": "gpa-gate",
+        "zh": "凭先修课申请，满足要求者保证录取（各先修课C以上），须在第五学期前申请。STEM取决于CIP（计量经济学在清单上，普通经济学不在），未核实。",
+        "en": "Apply after prerequisites (C or better); meeting them guarantees entry, by semester five. STEM depends on the CIP; unverified."
+      }
+    },
+    "undeclared_ok": true,
+    "declare_by_zh": "多数L&S专业最晚第五学期前（视专业而定）",
+    "declare_by_en": "Generally by the fifth semester (varies by major)",
+    "switch_zh": "L&S内换专业多靠先修课和成绩；转入CDSS的CS、数据科学、统计需综合审核，工程学院另行申请。",
+    "switch_en": "Within L&S, switching mostly needs prerequisites and grades. CS, Data Science, Statistics in CDSS need comprehensive review; Engineering is separate.",
+    "large_intro_classes_zh": "2025-26 CDS约3,006个本科班级中，2–19人的约1,531个（约51%，我据CDS数字计算）；入门课常为大班。",
+    "large_intro_classes_en": "The 2025-26 CDS shows about 3,006 undergrad sections, 1,531 with 2–19 students (~51%, computed by a third party from CDS counts). Intro courses are often large.",
+    "academics_sources": [
+      "https://cdss.berkeley.edu/faqs-undergrads",
+      "https://ls.berkeley.edu/ls-high-demand-majors-first-year-students",
+      "https://econ.berkeley.edu/undergrad/prospective",
+      "https://cogsci.berkeley.edu/major-program/how-declare",
+      "https://psychology.berkeley.edu/students/undergraduate-program/major-requirements",
+      "https://www.ice.gov/doclib/sevis/pdf/stemList2024.pdf",
+      "https://www.cosmic.nyc/blog/uc-berkeley-common-data-set-2025-2026"
+    ]
+  },
+  "outcomes": {
+    "has_coop": false,
+    "internship_zh": "没有学分制co-op；实习靠职业中心和湾区雇主。校内首份工作调查结果本次未能读取，没有就业率数据。",
+    "internship_en": "No formal co-op; internships come via the Career Center and Bay Area employers. First-destination results couldn't be opened, so no employment rate.",
+    "top_employers": [
+      "University of California, Berkeley",
+      "Amazon",
+      "Google",
+      "Apple",
+      "Meta",
+      "McKinsey & Company",
+      "Tesla",
+      "Microsoft"
+    ],
+    "median_salary_usd": null,
+    "accelerated_masters": null,
+    "grad_school_zh": "雇主名单来自国际办公室2025年OPT/STEM OPT学生数据（含研究生）。本硕连读项目本次未核实。",
+    "grad_school_en": "Employers come from the International Office's 2025 OPT/STEM OPT data (all degree levels). Accelerated BS/MS options were not verified.",
+    "outcomes_sources": [
+      "https://internationaloffice.berkeley.edu/sites/default/files/student-stats2025.pdf",
+      "https://career.berkeley.edu/start-exploring/bear-destinations/"
+    ]
+  },
+  "money": {
+    "merit_for_intl": "limited",
+    "merit_zh": "Regents'和Chancellor's奖学金对录取的国际生自动审核，无需另申；Robinson国际学者含需求型资助，最长四年。具体金额官方页未列。",
+    "merit_en": "Admitted internationals are auto-considered for Regents'/Chancellor's Scholarships; Robinson Scholars add need-based funds up to 4 years.",
+    "need_aid_for_intl": "none",
+    "ed_zh": "UC只有一份统一申请，无ED/EA；2027年秋季入学申请窗口为10月1日至11月30日，现已截止。各校可比较录取后的总费用。",
+    "ed_en": "UC uses one application with no ED/EA. The fall 2027 filing window ran Oct 1 to Nov 30, 2026 and has closed. Compare total cost after admission.",
+    "money_sources": [
+      "https://financialaid.berkeley.edu/how-aid-works/international-students/",
+      "https://financialaid.berkeley.edu/types-of-aid-at-berkeley/scholarships/regents-and-chancellors-scholarship/robinson-international-scholars-program/",
+      "https://admission.universityofcalifornia.edu/how-to-apply/applying-as-a-first-year/dates-and-deadlines.html"
+    ]
+  }
+}
