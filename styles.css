@@ -622,3 +622,14 @@ body.drawer-open .toast { bottom: auto; top: 16px; }
 }
 
 @media (max-width: 560px) { .m-hub text { font-size: 10px; } .m-leader { display: none; } }
+
+/* ---------- Drawer mini location map ---------- */
+.mini-map { margin: 14px 0 6px; padding: 10px; border: 1px solid var(--line); border-radius: 12px; background: #F6F9FA; }
+.mini-map svg { display: block; width: 100%; height: auto; max-width: 420px; margin: 0 auto; }
+.mini-map .mm-halo { fill: #fff; opacity: .85; }
+.mini-map .mm-dot { stroke: #fff; stroke-width: 1.5; }
+.mini-map .mm-label { font-size: 11px; font-weight: 700; fill: var(--ink); paint-order: stroke; stroke: #FBFCFA; stroke-width: 3px; stroke-linejoin: round; }
+.mini-map figcaption { display: flex; flex-wrap: wrap; gap: 4px 14px; margin-top: 6px; font-size: 12px; color: var(--ink-3); }
+.mini-map figcaption span { display: inline-flex; align-items: center; gap: 6px; }
+.mini-map .mm-key-dot { width: 9px; height: 9px; border-radius: 50%; background: var(--jade, #1C6B58); display: inline-block; }
+@media print { .mini-map { display: none; } }

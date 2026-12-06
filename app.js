@@ -936,6 +936,7 @@
     h += '<div class="d-summary"><p class="price">' + costHtml(rmbOf(s)) + '</p><div class="tags">' + badges(s) + "</div>" +
       '<p class="d-fit-why">' + esc(isNum(s.acceptance_rate) ? t("d_fit_reason", { rate: pct(s.acceptance_rate) }) : t("d_fit_reason_null")) + ". " + esc(t("fit_guide_title")) + "</p>" +
       '<div class="d-actions">' + compareBtn(s) + (s.website ? '<a class="btn btn-small btn-quiet" href="' + esc(s.website) + '" target="_blank" rel="noopener">' + esc(t("d_website")) + "</a>" : "") + "</div></div>";
+    h += miniMapHtml(s);
     h += detailsHtml(s);
     if (Array.isArray(s.highlights) && s.highlights.length)
       h += section(t("d_highlights"), '<ul class="hl">' + s.highlights.map(function (x) { return "<li>" + show(x) + "</li>"; }).join("") + "</ul>");
@@ -1303,6 +1304,21 @@
     return b;
   })();
   function onUsMap(s) { return s.country === "US" && isNum(s.lat) && isNum(s.lon) && s.state !== "AK" && s.state !== "HI"; }
+  // Small static US map for the detail drawer: the school's dot plus internship hubs.
+  function miniMapHtml(s) {
+    if (!onUsMap(s)) return "";
+    var W = 320, pad = 8, bw = ALB_BOX.x1 - ALB_BOX.x0, bh = ALB_BOX.y1 - ALB_BOX.y0;
+    var sc = (W - pad * 2) / bw, H = Math.round(bh * sc + pad * 2);
+    function P(lat, lon) { var q = ALB(lat, lon); return [pad + (q[0] - ALB_BOX.x0) * sc, pad + (q[1] - ALB_BOX.y0) * sc]; }
+    function path(pts) { return "M" + pts.map(function (p) { var q = P(p[0], p[1]); return q[0].toFixed(1) + " " + q[1].toFixed(1); }).join("L") + "Z"; }
+    var hubs = HUBS.map(function (hb) { var q = P(hb.lat, hb.lon); return '<rect class="m-hubmark" x="' + (q[0] - 2.5).toFixed(1) + '" y="' + (q[1] - 2.5).toFixed(1) + '" width="5" height="5" transform="rotate(45 ' + q[0].toFixed(1) + " " + q[1].toFixed(1) + ')"/>'; }).join("");
+    var p = P(s.lat, s.lon), right = p[0] > W * 0.62, lx = p[0] + (right ? -9 : 9);
+    var label = '<text class="mm-label" x="' + lx.toFixed(1) + '" y="' + (p[1] + 4).toFixed(1) + '" text-anchor="' + (right ? "end" : "start") + '">' + esc(s.city || names(s).primary) + "</text>";
+    var dot = '<circle class="mm-halo" cx="' + p[0].toFixed(1) + '" cy="' + p[1].toFixed(1) + '" r="9"/><circle class="mm-dot" cx="' + p[0].toFixed(1) + '" cy="' + p[1].toFixed(1) + '" r="5" style="fill:' + esc(s.color || "#1C6B58") + '"/>';
+    return '<figure class="mini-map"><svg viewBox="0 0 ' + W + " " + H + '" role="img" aria-label="' + esc(t("mm_aria", { place: place(s) + (s.state ? ", " + s.state : "") })) + '">' +
+      '<path class="m-land" d="' + path(US_OUTLINE) + '"/><path class="m-lake" d="' + path(LAKE_MICHIGAN) + '"/>' + hubs + dot + label + "</svg>" +
+      '<figcaption><span><i class="mm-key-dot"></i>' + esc(names(s).primary) + '</span><span><i class="lg-hub"></i>' + esc(t("map_legend_hub")) + "</span></figcaption></figure>";
+  }
 
   var mapSel = null, mapPtr = "mouse", mapRO = null;
   function mapShell() {
