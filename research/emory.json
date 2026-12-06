@@ -1,0 +1,157 @@
+{
+  "id": "emory",
+  "updated": "2026-12-03",
+
+  "pros": [
+    { "area": "money", "zh": "Woodruff Scholars学术奖学金国际生也能申请，从部分到全额，可以续满8个学期；CDS显示101名国际生拿到校方资助，平均每人62,950美元。", "en": "Woodruff Scholars merit awards (partial to full, renewable for 8 semesters) are open to internationals. Per CDS, 101 internationals got aid averaging $62,950." },
+    { "area": "academics", "zh": "数据科学BS（30.7001）、应用数学与统计BS（27.0503）、经济学BA（45.0603）、心理学与语言学BA（42.2701）都在STEM清单上，可以拿3年OPT。", "en": "Data Science BS (30.7001), Applied Math & Statistics BS (27.0503), Economics BA (45.0603) and Psychology & Linguistics BA (42.2701) are STEM-listed, so they qualify for 3-year OPT." },
+    { "area": "location", "zh": "人在亚特兰大大都市，实习机会多（医疗、咨询、金融科技、众多大公司总部）；Buford Highway一带的亚洲超市和餐馆非常多。", "en": "Located in metro Atlanta with plenty of internships (healthcare, consulting, fintech, big corporate HQs). Buford Highway offers abundant Asian groceries and food." },
+    { "area": "campus", "zh": "可以选择先在Oxford College读两年：那是一个小型的文理学院式校区，教授容易接触，大三再转到亚特兰大主校区。", "en": "Oxford College offers a small liberal-arts start for two years with close faculty contact, then a move to the Atlanta campus in junior year." },
+    { "area": "living", "zh": "冬天温和（1月平均最低温约36°F），校区内每天晚9点到早5点有免费的SafeRide。", "en": "Winters are mild (January average low about 36°F), and free SafeRide runs 9pm-5am every day on the Clifton campus." }
+  ],
+  "cons": [
+    { "area": "money", "zh": "学校建议申请需求援助的国际生走RD，等于ED加援助这条路基本走不通；需求援助只给“少数”国际生。", "en": "Emory tells international need-based aid applicants to apply Regular Decision, so ED plus aid is effectively off the table. Need aid goes to a 'select group'." },
+    { "area": "academics", "zh": "没有独立的认知科学专业，也没有传播学专业；心理学BA/BS的CIP是42.0101，不属STEM。", "en": "No standalone Cognitive Science or Communication major. Psychology BA/BS is CIP 42.0101, which is not STEM." },
+    { "area": "location", "zh": "亚特兰大机场目前没有直飞中国的航班（达美只从西雅图、底特律、洛杉矶飞上海），回国要转机。", "en": "ATL has no China nonstop now (Delta flies Shanghai only from Seattle, Detroit and LA), so trips home need a connection." },
+    { "area": "living", "zh": "亚特兰大城市铺得很开，去超市、实习地点没车不方便；夏天湿热。", "en": "Atlanta sprawls, so groceries and internships are much easier with a car. Summers are hot and humid." }
+  ],
+
+  "location": {
+    "safety_zh": "Emory有自己的警察局，按Clery法案每年发布安全与消防年报，并公开每日犯罪日志。校园所在的Druid Hills是住宅区；进出亚特兰大市区时注意城市安全常识。具体犯罪数字没有核实。",
+    "safety_en": "Emory Police publishes an annual Clery security and fire report and a daily crime log. Campus sits in residential Druid Hills; use urban caution in the city. Specific crime counts were not verified.",
+    "safety_sources": [
+      "http://clery.emory.edu/",
+      "https://police.emory.edu/"
+    ],
+    "jan_avg_low_f": 35.6,
+    "jul_avg_high_f": 90.1,
+    "climate_sources": [
+      "https://data.rcc-acis.org/StnData (NOAA ACIS, station ATLANTA HARTSFIELD-JACKSON INTL AP USW00013874, 1991-2020 normals)"
+    ],
+    "airport": { "code": "ATL", "name": "Hartsfield-Jackson Atlanta International", "drive_minutes": 30 },
+    "china_flights": {
+      "nonstop_airport": "IAD",
+      "drive_minutes_to_it": 570,
+      "routes": ["IAD–PEK (Air China, 2x weekly)"],
+      "sources": [
+        "https://www.flydulles.com/newnonstops2026",
+        "https://news.delta.com/delta-to-increase-pvg-lax-service-frequency-SC"
+      ]
+    },
+    "internship_hub": { "metro": "Atlanta", "drive_minutes": 15 },
+    "hub_note_zh": "学校就在亚特兰大，这里有CDC、大型医院系统、咨询公司、金融科技公司和众多企业总部，学期中也能做实习。",
+    "hub_note_en": "Campus is in Atlanta, home to the CDC, major health systems, consulting, fintech and many corporate HQs, so term-time internships are feasible."
+  },
+
+  "campus": {
+    "student_faculty_ratio": 8.3,
+    "pct_classes_under_20": 0.634,
+    "cds_year": "2025-26",
+    "cds_source": "https://provost.emory.edu/planning-administration/_includes/documents/sections/institutional-data/emory-common-date-set-2025-2026.pdf",
+    "housing_guarantee_years": null,
+    "first_year_live_on_required": null,
+    "housing_zh": "没有在官方页面上核实住校要求和宿舍保证年限；2026-27年平均房费13,222美元、餐费9,184美元。",
+    "housing_en": "The live-on requirement and guarantee years were not verified on an official page. Average 2026-27 housing is $13,222 and food $9,184.",
+    "housing_sources": [
+      "https://studentaid.emory.edu/_includes/documents/sections/undergraduate/apply/cost-of-attendance-worksheet.pdf"
+    ],
+    "intl_pct": 0.153,
+    "china_undergrads": null,
+    "intl_sources": [
+      "https://provost.emory.edu/planning-administration/_includes/documents/sections/institutional-data/emory-common-date-set-2025-2026.pdf"
+    ],
+    "mental_health_zh": "心理咨询中心CAPS对学生免费，提供初筛、危机干预、个人和团体治疗。次数上限和24小时热线的细节没有核实。",
+    "mental_health_en": "CAPS offers free, confidential screening, crisis intervention, and individual and group therapy. Session limits and 24/7 line details were not verified.",
+    "mental_health_sources": [
+      "https://counseling.emory.edu/clinical-services/index.html"
+    ],
+    "intl_support_zh": "国际学生办公室ISSS提供签证、OPT等服务，还有生活指南，比如附近亚洲超市的清单；学校强烈建议中国大陆申请者做InitialView面试。",
+    "intl_support_en": "ISSS supports visas and OPT and publishes living guides such as an Asian grocery list. Emory strongly recommends InitialView interviews for mainland China applicants.",
+    "vibe_zh": "本科约7,200人（含Oxford College）。偏医学预科和商科的学生多，氛围相对温和。Oxford校区规模小，更容易被老师关注；约63%的课程班不到20人。",
+    "vibe_en": "About 7,200 undergrads including Oxford. Pre-health and business heavy with a fairly collegial culture. The small Oxford campus helps students get noticed; about 63% of sections are under 20."
+  },
+
+  "living": {
+    "car_needed": "helpful",
+    "transit_zh": "学校有Emory Shuttle校车；SafeRide每天晚上9点到早上5点免费按需接送，用TripShot叫车或打404-727-7555。MARTA的学生优惠没有核实。",
+    "transit_en": "Emory Shuttles run on campus. SafeRide gives free on-demand rides 9pm-5am daily via TripShot or 404-727-7555. MARTA student discounts were not verified.",
+    "night_safe_ride": true,
+    "asian_grocery_zh": "离Emory最近的H Mart在Doraville（6035 Peachtree Rd）；Buford Highway Farmers Market开车约15分钟，Chamblee还有中国城商场。",
+    "asian_grocery_en": "The closest H Mart is in Doraville (6035 Peachtree Rd). Buford Highway Farmers Market is about 15 minutes by car, and there's a Chinatown Mall in Chamblee.",
+    "health_insurance_usd": 5592,
+    "health_zh": "学生会被自动加入学校保险EUSHIP，有同等美国保险可以申请豁免；2026-27年保费约5,592美元，没有算在COA里。",
+    "health_en": "Students are auto-enrolled in EUSHIP unless they waive with comparable US coverage. The 2026-27 premium is about $5,592 and is not included in the COA.",
+    "living_sources": [
+      "https://transportation.emory.edu/saferide",
+      "https://isss.emory.edu/life_usa/food/index.html",
+      "https://studentaid.emory.edu/_includes/documents/sections/undergraduate/apply/cost-of-attendance-worksheet.pdf"
+    ]
+  },
+
+  "cost": {
+    "coa_total_usd": 97948,
+    "coa_year": "2026-27",
+    "summer_housing_zh": "没有核实暑期住校的政策和价格。",
+    "summer_housing_en": "Summer housing policy and cost not verified.",
+    "cost_zh": "COA包括学费70,300、杂费1,148、住宿13,222、餐费9,184，再加交通、个人开支和书本费，但不含保险。亚特兰大的生活成本低于纽约和波士顿。",
+    "cost_en": "COA covers tuition $70,300, fees $1,148, housing $13,222 and food $9,184 plus travel, personal and books; insurance is excluded. Atlanta costs less than NYC or Boston.",
+    "cost_sources": [
+      "https://studentaid.emory.edu/_includes/documents/sections/undergraduate/apply/cost-of-attendance-worksheet.pdf"
+    ]
+  },
+
+  "academics": {
+    "majors": {
+      "cs": { "offered": true, "name": "Computer Science (BA/BS)", "stem_opt": true, "entry": "open", "zh": "CIP 11.0701，属STEM；另有经济与计算机、数学与计算机等交叉专业。", "en": "CIP 11.0701 (STEM). Joint majors include Economics & CS and Math & CS." },
+      "stats_ds": { "offered": true, "name": "Data Science (BS); Applied Mathematics & Statistics (BS)", "stem_opt": true, "entry": "open", "zh": "数据科学BS的CIP是30.7001，应用数学与统计BS是27.0503，都属STEM。", "en": "Data Science BS is CIP 30.7001 and Applied Math & Statistics BS is 27.0503; both are STEM." },
+      "cogsci": { "offered": false, "name": null, "stem_opt": null, "entry": null, "zh": "没有认知科学专业。最接近的是心理学与语言学BA（42.2701，STEM）和神经科学与行为生物学BS（26.1501，STEM）。", "en": "No Cognitive Science major. The closest are Psychology & Linguistics BA (42.2701, STEM) and Neuroscience & Behavioral Biology BS (26.1501, STEM)." },
+      "psych": { "offered": true, "name": "Psychology (BA/BS)", "stem_opt": false, "entry": "open", "zh": "BA和BS都是CIP 42.0101，非STEM，只有1年OPT。", "en": "Both the BA and BS are CIP 42.0101 (not STEM), so OPT is 1 year." },
+      "comm": { "offered": false, "name": null, "stem_opt": null, "entry": null, "zh": "没有传播学专业，相近的是Film and Media（50.0601，非STEM）。", "en": "No Communication major. The nearest is Film and Media (50.0601, not STEM)." },
+      "econ": { "offered": true, "name": "Economics (BA)", "stem_opt": true, "entry": "open", "zh": "CIP 45.0603，属STEM；有4+1本硕项目。注意经济与人类健康交叉专业不属STEM。", "en": "CIP 45.0603 (STEM) with a 4+1 BA/MS. Note that Economics & Human Health is not STEM." }
+    },
+    "undeclared_ok": true,
+    "declare_by_zh": "未核实",
+    "declare_by_en": "Not verified",
+    "switch_zh": "Emory College内部换专业的规则没有核实；商学院BBA（含商业分析，52.1399）的申请要求也没有核实。",
+    "switch_en": "Rules for changing majors within Emory College were not verified, nor were entry rules for the Goizueta BBA (including Business Analytics, 52.1399).",
+    "large_intro_classes_zh": "约63%的课程班不到20人，30门课超过100人，137门在50到99人之间。",
+    "large_intro_classes_en": "About 63% of sections are under 20 students; 30 sections exceed 100 and 137 have 50-99.",
+    "academics_sources": [
+      "https://provost.emory.edu/planning-administration/_includes/documents/sections/accreditation/Emory-Academic-Program-Cipcodes.pdf",
+      "https://economics.emory.edu/stem/stem.html",
+      "https://www.ice.gov/doclib/sevis/pdf/stemList2024.pdf",
+      "https://provost.emory.edu/planning-administration/_includes/documents/sections/institutional-data/emory-common-date-set-2025-2026.pdf"
+    ]
+  },
+
+  "outcomes": {
+    "has_coop": false,
+    "internship_zh": "没有co-op。职业发展中心（CPD）提供实习资金、行业交流夜和职业探访。毕业去向的数据是动态加载的，没能读到雇主和薪资。",
+    "internship_en": "No co-op. Career & Professional Development offers internship funding, industry nights and site visits. Outcome data loads dynamically, so employers and salary could not be read.",
+    "top_employers": [],
+    "median_salary_usd": null,
+    "accelerated_masters": true,
+    "grad_school_zh": "经济学有4+1 BA/MS项目，也有数据科学硕士；2025届毕业去向数据的知晓率是69%。",
+    "grad_school_en": "Economics offers a 4+1 BA/MS, and an MS in Data Science exists. The Class of 2025 first-destination knowledge rate was 69%.",
+    "outcomes_sources": [
+      "https://careercenter.emory.edu/outcomes",
+      "https://economics.emory.edu/stem/stem.html",
+      "https://provost.emory.edu/planning-administration/_includes/documents/sections/accreditation/Emory-Academic-Program-Cipcodes.pdf"
+    ]
+  },
+
+  "money": {
+    "merit_for_intl": "yes",
+    "merit_zh": "Woodruff Scholars不需要另外提名，只要在申请里勾选；奖学金从部分到全额，可续8个学期。每年约1万人申请，175到200人进入决赛圈；截止日ED I为11月1日，ED II和RD为11月15日。",
+    "merit_en": "Woodruff Scholars needs no nomination; just answer yes on the application. Awards are partial to full and renew for 8 semesters. About 10,000 apply and 175-200 become finalists. Deadlines: Nov 1 (ED I), Nov 15 (ED II/RD).",
+    "need_aid_for_intl": "limited",
+    "ed_zh": "ED I和ED II有约束力。需要需求援助的国际生，学校明确要求走RD；而且只有大一就申请并拿到援助的学生，以后才有资格继续获得援助。",
+    "ed_en": "ED I and ED II are binding. Emory tells internationals seeking need-based aid to apply RD, and only students aided in their first year stay eligible later.",
+    "money_sources": [
+      "https://apply.emory.edu/financial-aid/scholar-program",
+      "https://studentaid.emory.edu/undergraduate/apply/new-students/international.html",
+      "https://apply.emory.edu/apply/international",
+      "https://provost.emory.edu/planning-administration/_includes/documents/sections/institutional-data/emory-common-date-set-2025-2026.pdf"
+    ]
+  }
+}

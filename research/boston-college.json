@@ -1,0 +1,236 @@
+{
+  "id": "boston-college",
+  "updated": "2026-12-03",
+  "pros": [
+    {
+      "area": "location",
+      "zh": "位于波士顿郊区栗山，绿线地铁Boston College站在校门口，洛根机场有直飞香港和北京的航班。",
+      "en": "Chestnut Hill campus with its own Green Line stop (Boston College station); Logan has nonstops to Hong Kong and Beijing."
+    },
+    {
+      "area": "campus",
+      "zh": "学校保证新生3或4年校内住房，约90%的大四学生住校，住宿社区稳定。",
+      "en": "Incoming first-years are guaranteed 3 or 4 years of campus housing, and about 90% of seniors live on campus."
+    },
+    {
+      "area": "academics",
+      "zh": "经济学以45.0603（计量与定量经济学）上报，可3年OPT；计算机和神经科学也是STEM。",
+      "en": "Economics is reported under 45.0603 (STEM, 3-year OPT); Computer Science and Neuroscience are STEM too."
+    },
+    {
+      "area": "academics",
+      "zh": "有传播学（Communication）专业，规模较大（2024-25年202人毕业）。",
+      "en": "Offers a sizable Communication major (202 graduates in 2024-25)."
+    }
+  ],
+  "cons": [
+    {
+      "area": "money",
+      "zh": "不向国际生提供需求助学金，必须证明能付全额；唯一的学术奖学金（总统奖学金）每年仅18人。",
+      "en": "No need-based aid for internationals, who must prove full funding; the only academic merit award (Presidential Scholarship) goes to 18 students a year."
+    },
+    {
+      "area": "academics",
+      "zh": "没有统计、数据科学或认知科学本科专业；心理学和传播学的CIP代码不在STEM名单上，只有1年OPT。",
+      "en": "No statistics, data science or cognitive science major; Psychology and Communication use non-STEM CIP codes, so only 1-year OPT."
+    },
+    {
+      "area": "academics",
+      "zh": "核心课程要求15门，包括2门哲学和2门神学，选课自由度低于其他学校。",
+      "en": "A 15-course Core including two philosophy and two theology courses leaves less elective freedom."
+    },
+    {
+      "area": "campus",
+      "zh": "师生比11:1，只有约48%的课程班级少于20人，在同类学校中偏大；国际生仅约7%。",
+      "en": "11:1 ratio and only ~48% of sections under 20, larger than peers; internationals are only ~7% of undergrads."
+    },
+    {
+      "area": "campus",
+      "zh": "三年住房保证的学生大三必须搬到校外，波士顿房租高。",
+      "en": "Students with a three-year guarantee must live off campus junior year, in a high-rent area."
+    }
+  ],
+  "location": {
+    "safety_zh": "BC警察局在校内和停车场设有100多个蓝灯紧急电话；Eagle Escort安全车为2.5英里范围内的学生提供接送。栗山为郊区住宅区。具体犯罪数据见年度安全报告。",
+    "safety_en": "BC Police keep 100+ blue-light call boxes; Eagle Escort van gives safety rides within 2.5 miles. Chestnut Hill is suburban; see the security report.",
+    "safety_sources": [
+      "https://www.bc.edu/content/bc-web/sites/campus-safety/Boston-College-Police-Department/Services.html",
+      "https://www.bc.edu/content/bc-web/sites/campus-safety/documents/annual-campus-security-fire-safety-report.html"
+    ],
+    "jan_avg_low_f": 23,
+    "jul_avg_high_f": 82,
+    "climate_sources": [
+      "https://data.rcc-acis.org/StnData?params={\"sid\":\"BOS\",\"sdate\":\"2021-01\",\"edate\":\"2021-12\",\"elems\":[{\"name\":\"mint\",\"interval\":\"mly\",\"duration\":\"mly\",\"reduce\":\"mean\",\"normal\":\"1\"},{\"name\":\"maxt\",\"interval\":\"mly\",\"duration\":\"mly\",\"reduce\":\"mean\",\"normal\":\"1\"}]}"
+    ],
+    "airport": {
+      "code": "BOS",
+      "name": "Boston Logan International Airport",
+      "drive_minutes": 23
+    },
+    "china_flights": {
+      "nonstop_airport": "BOS",
+      "drive_minutes_to_it": 23,
+      "routes": [
+        "BOS–HKG (Cathay Pacific)",
+        "BOS–PEK (Hainan Airlines, 3x weekly)"
+      ],
+      "sources": [
+        "https://roame.travel/flightmap/BOS/HKG",
+        "https://www.aeroroutes.com/eng/260721-huoct26bos"
+      ]
+    },
+    "internship_hub": {
+      "metro": "Boston",
+      "drive_minutes": 18
+    },
+    "hub_note_zh": "乘绿线可达波士顿市区，金融、咨询、科技和媒体实习机会多，学期中实习可行。",
+    "hub_note_en": "The Green Line reaches downtown Boston, with many finance, consulting, tech and media internships; term-time internships are feasible."
+  },
+  "campus": {
+    "student_faculty_ratio": 11,
+    "pct_classes_under_20": 0.48,
+    "cds_year": "2025-26",
+    "cds_source": "https://www.bc.edu/content/dam/bc1/offices/irp/ir/cds/CDS_2025-2026-PDF_FINAL.pdf",
+    "housing_guarantee_years": 3,
+    "first_year_live_on_required": false,
+    "housing_zh": "新生入学即保证3年或4年校内住房；3年保证者大三须住校外。学校不强制住校，但新生集中住在Upper Campus或Newton校区（有班车）。",
+    "housing_en": "First-years get 3 or 4 years; 3-year students live off campus junior year. Not mandatory, but first-years live on Upper or Newton Campus.",
+    "housing_sources": [
+      "https://www.bc.edu/content/bc-web/offices/studentaffairs/sites/residential-life/living-in-bc-housing/housing-eligibility-and-appeals.html",
+      "https://www.bc.edu/content/bc-web/offices/studentaffairs/sites/residential-life/living-in-bc-housing/first-year-student-housing.html",
+      "https://www.bc.edu/content/bc-web/offices/student-affairs/sites/residential-life.html"
+    ],
+    "intl_pct": 0.073,
+    "china_undergrads": null,
+    "intl_sources": [
+      "https://www.bc.edu/content/dam/bc1/offices/irp/ir/cds/CDS_2025-2026-PDF_FINAL.pdf"
+    ],
+    "mental_health_zh": "本次未能从官方页面核实大学心理咨询服务的费用、当天预约和24小时热线情况。",
+    "mental_health_en": "Counseling cost, same-day access and 24/7 line could not be verified from official pages in this pass.",
+    "mental_health_sources": [],
+    "intl_support_zh": "国际生须提交托福/雅思/多邻国成绩（推荐托福100、雅思7.5、多邻国130）并证明全额经费后才发I-20；其他国际生服务本次未核实。",
+    "intl_support_en": "Internationals submit TOEFL/IELTS/Duolingo and verify full funding before the I-20 is issued; other support services were not verified.",
+    "vibe_zh": "约9,700名本科生，耶稣会天主教传统，强调核心课和反思；学生社团和体育氛围浓，国际生比例低，需主动融入。",
+    "vibe_en": "About 9,700 undergrads, Jesuit Catholic tradition, strong Core and sports/social life; with few internationals, students must reach out."
+  },
+  "living": {
+    "car_needed": "no",
+    "transit_zh": "绿线Boston College站在校园旁（单程2.40美元）；Newton新生校区有每天运行的班车；Eagle Escort安全车提供夜间安全接送。",
+    "transit_en": "Green Line Boston College station beside campus ($2.40 fare); a daily shuttle links Newton Campus; Eagle Escort van offers safety rides.",
+    "night_safe_ride": true,
+    "asian_grocery_zh": "大波士顿地区有多家亚洲超市，可乘公共交通前往；本次未能从官方来源确认离校最近的门店。",
+    "asian_grocery_en": "Greater Boston has many Asian supermarkets reachable by transit; the nearest store could not be confirmed from an official source in this pass.",
+    "health_insurance_usd": null,
+    "health_zh": "本次未核实学校健康保险年费和健康中心详情。",
+    "health_en": "Student health insurance cost and health service details were not verified in this pass.",
+    "living_sources": [
+      "https://www.mbta.com/stops/place-lake",
+      "https://www.bc.edu/content/bc-web/offices/studentaffairs/sites/residential-life/living-in-bc-housing/first-year-student-housing.html",
+      "https://www.bc.edu/content/bc-web/sites/campus-safety/Boston-College-Police-Department/Services.html"
+    ]
+  },
+  "cost": {
+    "coa_total_usd": 99228,
+    "coa_year": "2026-27",
+    "summer_housing_zh": "参加校内暑期课程的本科生可住校，每晚35美元（有空调）或23美元（无空调）；部分校内雇主也为学生员工安排住宿，实习者需单独咨询。",
+    "summer_housing_en": "Undergrads in Summer Session can live on campus at $35/night (AC) or $23 (no AC); some BC employers house student workers.",
+    "cost_zh": "学费75,070 + 住宿11,270 + 餐饮7,564 + 费用1,354 + 新生一次性费用720美元，另加书本杂费约3,250美元；保险另计。波士顿生活成本很高。",
+    "cost_en": "Tuition $75,070 + housing $11,270 + food $7,564 + fees $1,354 + first-year fees $720 + ~$3,250 books; insurance extra. High Boston costs.",
+    "cost_sources": [
+      "https://www.bc.edu/content/bc-web/admission/financial-aid.html",
+      "https://www.bc.edu/content/bc-web/admission/apply/international.html",
+      "https://www.bc.edu/content/bc-web/offices/studentaffairs/sites/residential-life/summer-housing.html"
+    ]
+  },
+  "academics": {
+    "majors": {
+      "cs": {
+        "offered": true,
+        "name": "Computer Science",
+        "stem_opt": true,
+        "entry": "open",
+        "zh": "2024-25年授予150个学士学位，CIP 11.0701为STEM。",
+        "en": "150 bachelor's degrees in 2024-25 under STEM CIP 11.0701."
+      },
+      "stats_ds": {
+        "offered": false,
+        "name": null,
+        "stem_opt": null,
+        "entry": null,
+        "zh": "文理学院专业列表中没有统计或数据科学本科专业，2024-25年联邦数据中也无相关学士学位。",
+        "en": "No statistics or data science major on the Arts & Sciences list, and none in 2024-25 federal completions data."
+      },
+      "cogsci": {
+        "offered": false,
+        "name": null,
+        "stem_opt": null,
+        "entry": null,
+        "zh": "没有认知科学专业；最接近的是神经科学（CIP 26.1501，STEM，2024-25年106人毕业）。",
+        "en": "No cognitive science major; closest is Neuroscience (CIP 26.1501, STEM, 106 graduates in 2024-25)."
+      },
+      "psych": {
+        "offered": true,
+        "name": "Psychology; Applied Psychology and Human Development",
+        "stem_opt": false,
+        "entry": "open",
+        "zh": "心理学以42.0101（普通心理学）上报，应用心理学也不在STEM名单上，只有1年OPT。",
+        "en": "Psychology is reported as 42.0101 (Psychology, General) and Applied Psychology is also non-STEM, so 1-year OPT."
+      },
+      "comm": {
+        "offered": true,
+        "name": "Communication",
+        "stem_opt": false,
+        "entry": "open",
+        "zh": "以09.0101（言语传播与修辞）上报，不在STEM名单上。",
+        "en": "Reported as 09.0101 (Speech Communication and Rhetoric), not on the STEM list."
+      },
+      "econ": {
+        "offered": true,
+        "name": "Economics",
+        "stem_opt": true,
+        "entry": "open",
+        "zh": "经济学以45.0603上报（2024-25年338人，为热门专业之一），在STEM名单上。",
+        "en": "Economics is reported under 45.0603 (338 graduates in 2024-25, one of the largest majors), which is on the STEM list."
+      }
+    },
+    "undeclared_ok": null,
+    "declare_by_zh": "未从官方页面核实",
+    "declare_by_en": "Not verified from official pages",
+    "switch_zh": "学院内换专业及跨学院（如转入卡罗尔管理学院）的规则本次未核实。所有文理学院学生须完成15门核心课。",
+    "switch_en": "Rules for switching majors or schools (e.g., into Carroll School of Management) were not verified. All Arts & Sciences students complete a 15-course Core.",
+    "large_intro_classes_zh": "约2%的课程班级超过100人，但20-49人的中型班较多。",
+    "large_intro_classes_en": "About 2% of sections exceed 100 students, but many sections have 20-49.",
+    "academics_sources": [
+      "https://nces.ed.gov/collegenavigator/?id=164924",
+      "https://ice.gov/doclib/sevis/pdf/stemList2024.pdf",
+      "https://www.bc.edu/content/bc-web/schools/morrissey/undergraduate/majors.html",
+      "https://www.bc.edu/content/bc-web/schools/morrissey/undergraduate/core-curriculum/core-requirements.html",
+      "https://www.bc.edu/content/dam/bc1/offices/irp/ir/cds/CDS_2025-2026-PDF_FINAL.pdf"
+    ]
+  },
+  "outcomes": {
+    "has_coop": false,
+    "internship_zh": "本次未读取到BC就业中心的毕业去向报告；地处波士顿，金融和咨询实习机会多。",
+    "internship_en": "BC's first-destination report was not retrieved in this pass; the Boston location offers many finance and consulting internships.",
+    "top_employers": [],
+    "median_salary_usd": null,
+    "accelerated_masters": null,
+    "grad_school_zh": "本次未核实本硕连读项目。",
+    "grad_school_en": "Accelerated master's options were not verified in this pass.",
+    "outcomes_sources": []
+  },
+  "money": {
+    "merit_for_intl": "limited",
+    "merit_zh": "唯一学术奖学金为总统奖学金（全额学费，每年18人，11月1日前提交申请即被考虑），页面未说明国际生是否有资格；CDS显示2025-26年26名国际本科生获校方非需求资助，平均40,681美元。",
+    "merit_en": "Only merit award: Presidential Scholarship (full tuition, 18/yr); intl eligibility not stated. CDS: 26 nonresidents got non-need aid avg $40,681.",
+    "need_aid_for_intl": "none",
+    "ed_zh": "ED I（11月1日）和ED II（1月4日）均有约束力；没有EA。国际生无需求助学金，ED主要影响录取机会而非资助比较。",
+    "ed_en": "ED I (Nov 1) and ED II (Jan 4) are both binding; no EA. Since internationals get no need aid, ED mainly affects admission odds rather than aid comparison.",
+    "money_sources": [
+      "https://www.bc.edu/content/bc-web/admission/financial-aid.html",
+      "https://www.bc.edu/content/bc-web/admission/apply/international.html",
+      "https://www.bc.edu/content/bc-web/admission/apply/early-decision.html",
+      "https://www.bc.edu/content/dam/bc1/offices/irp/ir/cds/CDS_2025-2026-PDF_FINAL.pdf"
+    ]
+  }
+}

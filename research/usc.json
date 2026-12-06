@@ -1,0 +1,259 @@
+{
+  "id": "usc",
+  "updated": "2026-12-03",
+  "pros": [
+    {
+      "area": "outcomes",
+      "zh": "身在洛杉矶，娱乐、科技、媒体、咨询实习机会多；校友网络（Trojan Network）以活跃著称。",
+      "en": "Located in Los Angeles with media, tech and consulting internships nearby; known for an active alumni network."
+    },
+    {
+      "area": "academics",
+      "zh": "认知科学（BA）和经济学的IPEDS专业代码均在STEM名单上，可申请3年OPT；数据科学也有跨院项目。",
+      "en": "Cognitive Science BA and Economics are reported under CIP codes on the DHS STEM list (3-year OPT); a joint Data Science major also exists."
+    },
+    {
+      "area": "money",
+      "zh": "国际生可获得择优奖学金（Trustee全额学费、Presidential半额、Dean's四分之一），无需另外申请，ED/EA申请者均被考虑。",
+      "en": "Internationals are eligible for merit awards (Trustee full tuition, Presidential half, Dean's quarter); no separate application, ED/EA applicants considered."
+    },
+    {
+      "area": "location",
+      "zh": "气候温和：市中心（USC校园站）1月平均最低约49°F，7月平均最高约82°F；LAX有多条直飞中国内地和香港航线。",
+      "en": "Mild climate (Jan avg low ~49°F, Jul avg high ~82°F at the USC-campus station); LAX has many nonstops to mainland China and Hong Kong."
+    },
+    {
+      "area": "campus",
+      "zh": "师生比9:1，约60%的本科课程班级少于20人；国际本科生约占15%，华人社区大。",
+      "en": "9:1 student-faculty ratio, ~60% of undergrad class sections under 20; internationals are ~15% of undergrads."
+    }
+  ],
+  "cons": [
+    {
+      "area": "cost",
+      "zh": "2026-27官方总费用约$103,162/年，未含学生医保；洛杉矶房租和生活费高。",
+      "en": "Official 2026-27 cost of attendance is $103,162 before student health insurance; LA rent and living costs are high."
+    },
+    {
+      "area": "academics",
+      "zh": "几乎不能以'未定专业'入学，录取时通常进入具体专业；转入Viterbi计算机等热门专业不保证。",
+      "en": "Applicants are almost always admitted to a specific major (can't apply 'Undecided' first choice); moving into Viterbi CS is not guaranteed."
+    },
+    {
+      "area": "location",
+      "zh": "校园位于南洛杉矶，周边财产类犯罪较多，学校依赖DPS巡逻、夜间免费Lyft等措施；夜间出行需谨慎。",
+      "en": "Campus sits in South LA where off-campus property crime is a concern; USC relies on DPS patrols and free night Lyft rides."
+    },
+    {
+      "area": "living",
+      "zh": "宿舍只保证大一，大二仅享有续住优先权，约65%本科生住校外，需自己找房。",
+      "en": "Housing is guaranteed only for first-years (sophomores get renewal priority); about 65% of undergrads live in non-university housing."
+    },
+    {
+      "area": "outcomes",
+      "zh": "全校级就业去向数据只在交互式网页展示，未找到可核实的全校中位薪资和雇主名单。",
+      "en": "University-wide first-destination data is only in an interactive dashboard; no verifiable overall median salary or employer list was found."
+    }
+  ],
+  "location": {
+    "safety_zh": "USC公共安全部（DPS）在校内外巡逻，周边社区有安全巡视员；每栋宿舍24小时安保、刷卡和生物识别进出；LiveSafe应用可一键联系DPS。校园周边夜间独行需谨慎，详细犯罪统计见年度安全报告（Clery）。",
+    "safety_en": "DPS patrols on and off campus; dorms have 24/7 security and ID/biometric entry; LiveSafe app. Off-campus caution at night. Crime data: Annual Security Report.",
+    "safety_sources": [
+      "https://www.usc.edu/campus-safety/",
+      "https://dps.usc.edu/alerts/annual-report/",
+      "https://dps.usc.edu/wp-content/uploads/2025/09/USC-ASR-2025.pdf"
+    ],
+    "jan_avg_low_f": 49,
+    "jul_avg_high_f": 82,
+    "climate_sources": [
+      "https://www.weather.gov/media/lox/statements/pns_20210505_newnormals.pdf"
+    ],
+    "airport": {
+      "code": "LAX",
+      "name": "Los Angeles International Airport",
+      "drive_minutes": 35
+    },
+    "china_flights": {
+      "nonstop_airport": "LAX",
+      "drive_minutes_to_it": 35,
+      "routes": [
+        "LAX–PEK (Air China, United)",
+        "LAX–PVG (China Eastern, United, Delta)",
+        "LAX–CAN (China Southern)",
+        "LAX–SZX (Air China)",
+        "LAX–XMN (Xiamen Air)",
+        "LAX–TFU (Sichuan Airlines)",
+        "LAX–HKG (Cathay Pacific, United, Delta)"
+      ],
+      "sources": [
+        "https://www.passrider.com/lax-international-nonstop-flights/"
+      ]
+    },
+    "internship_hub": {
+      "metro": "Los Angeles",
+      "drive_minutes": 0
+    },
+    "hub_note_zh": "学校就在洛杉矶市内，媒体、娱乐、游戏、科技与咨询公司集中；但洛杉矶城市分散，去不少实习地点需开车或长时间坐地铁。",
+    "hub_note_en": "USC is inside LA, with media, entertainment, gaming, tech and consulting employers, but the metro is spread out; many internship sites mean long commutes."
+  },
+  "campus": {
+    "student_faculty_ratio": 9,
+    "pct_classes_under_20": 0.6,
+    "cds_year": "2025-26",
+    "cds_source": "https://oir.usc.edu/wp-content/uploads/sites/3/2026/10/CDS_2025-26_FINAL.pdf",
+    "housing_guarantee_years": 1,
+    "first_year_live_on_required": false,
+    "housing_zh": "5月1日前申请的大一新生保证有宿舍（不保证楼栋）；大一住校的学生在大二续住时享有优先权，但非保证。约7,000张本科床位，约65%本科生住非学校住房。大一不强制住校。",
+    "housing_en": "First-years applying by May 1 are guaranteed housing; sophomores get renewal priority, not a guarantee. ~65% of undergrads live in non-university housing.",
+    "housing_sources": [
+      "https://housing.usc.edu/index.php/assignments/",
+      "https://housing.usc.edu/?p=889",
+      "https://www.admissionblog.usc.edu/p/student-perspectives-first-year-housing"
+    ],
+    "intl_pct": 0.15,
+    "china_undergrads": null,
+    "intl_sources": [
+      "https://oir.usc.edu/wp-content/uploads/sites/3/2026/10/CDS_2025-26_FINAL.pdf",
+      "https://ois.usc.edu/students/internationalenrollment"
+    ],
+    "mental_health_zh": "心理咨询（个人、团体、危机干预、精神科）由学生健康费覆盖，无需额外付费；24小时电话(213) 740-9355；另有外部平台UWill，48小时内可匹配治疗师。未找到官方等待时间数据。",
+    "mental_health_en": "Counseling, groups, crisis care and psychiatry covered by the Student Health Fee; 24/7 line (213) 740-9355; UWill therapists within 48 hours. No wait-time data.",
+    "mental_health_sources": [
+      "https://sites.usc.edu/counselingandmentalhealth/",
+      "https://studenthealth.usc.edu/fees/"
+    ],
+    "intl_support_zh": "国际学生办公室（OIS）负责签证、OPT/CPT与入学指导；国际生人数多，华人学生社团和资源丰富。",
+    "intl_support_en": "The Office of International Services handles visas, OPT/CPT and orientation; the large international community means many Chinese student groups.",
+    "vibe_zh": "约2万名本科生的大型私立大学，学院氛围和社交（体育、希腊社团）很强；小班比例不错，但想获得导师关注需要主动参加研究和答疑。",
+    "vibe_en": "Large private university (~20,600 undergrads) with big school spirit and Greek life; small classes are common, but mentoring goes to those who seek it."
+  },
+  "living": {
+    "car_needed": "helpful",
+    "transit_zh": "地铁E线（Expo）Expo Park/USC站紧邻校园，可到市中心和西洛杉矶；夜间（约晚7点至凌晨2点）在校园周边划定范围内可免费乘USC Lyft；LiveSafe有Safewalk功能。洛杉矶整体较依赖汽车。",
+    "transit_en": "Metro E Line stop at Expo Park/USC next to campus; free USC Lyft rides within a set zone around 7pm–2am; LiveSafe Safewalk. LA overall is car-oriented.",
+    "night_safe_ride": true,
+    "asian_grocery_zh": "韩国城的H Mart（Madang，621 S. Western Ave）距校园约几英里，可乘地铁或公交前往；小东京、中国城可乘地铁到达，大型华人超市多在圣盖博谷，需开车。",
+    "asian_grocery_en": "H Mart in Koreatown (621 S. Western Ave) is a few miles away by Metro/bus; Little Tokyo/Chinatown by rail; San Gabriel Valley markets need a car.",
+    "health_insurance_usd": null,
+    "health_zh": "国际生自动加入学校Aetna学生医保（可申请豁免），具体保费在官网未能读取到；校内学生健康中心就诊由学生健康费覆盖，医保共付额$20。",
+    "health_en": "Internationals are auto-enrolled in the Aetna SHIP (waivable); premium not readable on USC's site. Campus clinic visits are covered by the Student Health Fee.",
+    "living_sources": [
+      "https://www.usc.edu/campus-safety/",
+      "https://www.admissionblog.usc.edu/p/making-my-way-downtown-navigating",
+      "https://www.timeout.com/los-angeles/shopping/h-mart",
+      "https://studenthealth.usc.edu/fees/",
+      "https://studenthealth.usc.edu/fees-deadlines/"
+    ]
+  },
+  "cost": {
+    "coa_total_usd": 103162,
+    "coa_year": "2026-27",
+    "summer_housing_zh": "USC有暑期住宿（分四个合同期），在读学生可申请；官网未列出价格。",
+    "summer_housing_en": "Summer housing runs in four contract periods and current students may apply; rates were not listed on the page reviewed.",
+    "cost_zh": "官方预算：学费$75,384、杂费$1,952、住宿$13,510、餐饮$8,442等，合计$103,162（不含医保和往返机票），新生首学期另收$450。洛杉矶生活成本属全美较高水平。",
+    "cost_en": "Tuition $75,384, fees $1,952, housing $13,510, food $8,442 + other = $103,162, excluding insurance and flights; $450 new-student fee. LA costs are high.",
+    "cost_sources": [
+      "https://financialaid.usc.edu/cost/",
+      "https://admission.usc.edu/form/financial-statement",
+      "https://housing.usc.edu/index.php/summer-housing/"
+    ]
+  },
+  "academics": {
+    "majors": {
+      "cs": {
+        "offered": true,
+        "name": "Computer Science (BS), Viterbi",
+        "stem_opt": true,
+        "entry": "competitive",
+        "zh": "Viterbi工学院计算机科学，IPEDS代码为计算机科学（STEM）。从其他学院转入需通过Viterbi顾问审核，不保证；从工程专业不能转入CS类专业。",
+        "en": "Viterbi CS (CIP Computer Science, STEM). Moving in from another school goes via Viterbi advisors, not guaranteed; engineering entrants can't switch to CS."
+      },
+      "stats_ds": {
+        "offered": true,
+        "name": "Data Science (BA, adjunct major)",
+        "stem_opt": null,
+        "entry": "gpa-gate",
+        "zh": "数据科学BA由Dornsife与Viterbi合办，为'附加专业'，须搭配另一个Dornsife文科学士专业，入门课需B以上。OPT资格取决于所授学位的CIP代码，未能核实。",
+        "en": "Data Science BA (Dornsife + Viterbi) is an adjunct major paired with another Dornsife BA; requires a B or better in an intro course. CIP/STEM status unverified."
+      },
+      "cogsci": {
+        "offered": true,
+        "name": "Cognitive Science (BA)",
+        "stem_opt": true,
+        "entry": "open",
+        "zh": "Dornsife认知科学BA，IPEDS代码为30.2501（在STEM名单上），可3年OPT；每年约90名毕业生。",
+        "en": "Dornsife Cognitive Science BA, reported under CIP 30.2501 (on the DHS STEM list); about 90 graduates a year."
+      },
+      "psych": {
+        "offered": true,
+        "name": "Psychology (BA)",
+        "stem_opt": false,
+        "entry": "open",
+        "zh": "心理学BA，IPEDS代码为普通心理学（不在STEM名单），仅1年OPT。若看重OPT，可考虑认知科学。",
+        "en": "Psychology BA under CIP Psychology, General (not STEM), so 1-year OPT; Cognitive Science is the STEM-eligible alternative."
+      },
+      "comm": {
+        "offered": true,
+        "name": "Communication (BA), Annenberg",
+        "stem_opt": false,
+        "entry": null,
+        "zh": "Annenberg传播学院实力强，与洛杉矶媒体业联系紧密；代码不在STEM名单。校内转入Annenberg的具体要求未核实。",
+        "en": "Annenberg is strong and tied to LA media; CIP is not on the STEM list. Internal transfer requirements into Annenberg were not verified."
+      },
+      "econ": {
+        "offered": true,
+        "name": "Economics (BA)",
+        "stem_opt": true,
+        "entry": "open",
+        "zh": "USC经济学学士在IPEDS中按'计量与数量经济学'（45.0603，STEM）上报，可3年OPT；入学前建议向国际学生办公室确认I-20上的CIP代码。",
+        "en": "USC reports its economics bachelor's under CIP 45.0603 Econometrics (STEM). Confirm the I-20 CIP code with OIS."
+      }
+    },
+    "undeclared_ok": false,
+    "declare_by_zh": "大二结束前（64学分前）",
+    "declare_by_en": "End of sophomore year (before 64 units)",
+    "switch_zh": "入学后转专业或加双专业很常见；Dornsife内部专业较易转，转入Viterbi、Annenberg等需审核。'未定专业'只能作为第二志愿，几乎所有人以具体专业录取。",
+    "switch_en": "Changing majors or adding a second is common; moves within Dornsife are easy, entering Viterbi or Annenberg is reviewed. 'Undecided' is only a 2nd choice.",
+    "large_intro_classes_zh": "约60%的课程不足20人，但有约108个100人以上的课段，入门课（如经济、心理、编程）常为大课加讨论课。",
+    "large_intro_classes_en": "About 60% of sections have under 20 students, but 108 sections have 100+; intro courses are often large lectures with discussion sections.",
+    "academics_sources": [
+      "https://www.admissionblog.usc.edu/p/making-a-major-decision-how-to-choose",
+      "https://academicprograms.usc.edu/offices-and-units/academic-exploration-advising/connect-with-an-aea-advisor/declared-advising/",
+      "https://viterbiadmission.usc.edu/transfer/",
+      "https://www.cs.usc.edu/academic-programs/undergrad/computer-science/",
+      "https://www.admissionblog.usc.edu/p/major-mondays-data-science",
+      "https://nces.ed.gov/collegenavigator/?id=123961",
+      "https://www.ice.gov/doclib/sevis/pdf/stemList2024.pdf"
+    ]
+  },
+  "outcomes": {
+    "has_coop": false,
+    "internship_zh": "全校职业中心提供实习招聘与咨询；Viterbi学士毕业生（2025届）中位起薪$101,000（自愿调查）。全校层面中位薪资和主要雇主未能从官方交互页面读取。",
+    "internship_en": "Career Center supports internships; Viterbi Class of 2025 bachelor's median starting salary $101,000 (voluntary survey). No readable university-wide data.",
+    "top_employers": [],
+    "median_salary_usd": null,
+    "accelerated_masters": true,
+    "grad_school_zh": "有'Progressive Degree'本硕连读：修满64学分、GPA≥3.0（Viterbi要求3.2）后可申请，无需GRE。",
+    "grad_school_en": "Progressive Degree Programs let students start a master's after 64 units with a 3.0 GPA (3.2 in Viterbi), no GRE needed.",
+    "outcomes_sources": [
+      "https://careers.usc.edu/outcomes/",
+      "https://viterbicareers.usc.edu/firstdestination/",
+      "https://academicprograms.usc.edu/services/curriculum/progressive-degree-programs/",
+      "https://viterbigradadmission.usc.edu/progressive-degree-program/"
+    ]
+  },
+  "money": {
+    "merit_for_intl": "yes",
+    "merit_zh": "国际生可获择优奖学金：Trustee（全额学费）、Presidential（半额）、Dean's（四分之一），可续8学期。需11月1日（ED/EA）前申请。最新CDS：931名国际本科生获校方资助，平均$27,577。",
+    "merit_en": "Trustee (full tuition), Presidential (half), Dean's (quarter), open to internationals, renewable; apply by Nov 1. CDS: 931 intl undergrads avg $27,577.",
+    "need_aid_for_intl": "none",
+    "ed_zh": "11月1日有ED（有约束力，录取必须就读）和EA（无约束）。ED与EA申请者都会被考虑奖学金；不需要绑定，建议选EA以便比较其他学校的奖学金。国际生无需求助学金。",
+    "ed_en": "Nov 1 ED (binding) and EA (non-binding); both are considered for merit. EA keeps the option to compare offers. No need-based aid for internationals.",
+    "money_sources": [
+      "https://admission.usc.edu/prospective-students/how-to-apply/first-year-students/",
+      "https://admission.usc.edu/scholarship-guide/",
+      "https://www.admissionblog.usc.edu/p/glossary-of-international-applicant",
+      "https://oir.usc.edu/wp-content/uploads/sites/3/2026/10/CDS_2025-26_FINAL.pdf"
+    ]
+  }
+}

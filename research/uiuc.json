@@ -1,0 +1,247 @@
+{
+  "id": "uiuc",
+  "updated": "2026-12-03",
+  "pros": [
+    {
+      "area": "cost",
+      "zh": "2026-27国际生总费用约62,146–72,976美元（视专业）。",
+      "en": "2026-27 international cost is about $62,146–72,976 depending on major, the cheapest of these publics."
+    },
+    {
+      "area": "academics",
+      "zh": "心理学（42.2799）和脑与认知科学（认知科学30.2501）在IPEDS中均为STEM编码，统计也是STEM，适合想要3年OPT的数据/认知方向。",
+      "en": "Psychology (42.2799) and Brain & Cognitive Science (30.2501) carry STEM codes in IPEDS, as does Statistics, which suits data/cognition paths wanting 3-year OPT."
+    },
+    {
+      "area": "outcomes",
+      "zh": "2024-25届本科93%获得去向，起薪中位数79,000美元；主要雇主有Amazon、Deloitte、Epic、EY、KPMG、PwC。",
+      "en": "93% of 2024-25 bachelor's grads had a first destination, with a $79,000 median salary; top employers include Amazon, Deloitte, Epic, EY, KPMG, PwC."
+    },
+    {
+      "area": "campus",
+      "zh": "国际本科生约占14%，中国学生社群大；保证所有新生住校，暑期也可住校。",
+      "en": "About 14% of undergrads are international, with a large Chinese community; all first-years are guaranteed housing and summer housing is offered."
+    },
+    {
+      "area": "living",
+      "zh": "凭i-Card免费乘坐全部MTD公交，校园和城区不需要车。",
+      "en": "All students ride MTD buses fare-free with an i-Card, so no car is needed around campus and town."
+    }
+  ],
+  "cons": [
+    {
+      "area": "academics",
+      "zh": "入学时就要选具体专业或进入“探索学部”。Grainger计算机专业不接受校内转入；CS+X需作品集申请，GPA 3.5以上且不保证录取。",
+      "en": "You apply to a specific major or to Exploratory Studies. Grainger CS is closed to internal transfer; CS+X needs a portfolio, 3.5+ GPA and isn't guaranteed."
+    },
+    {
+      "area": "campus",
+      "zh": "师生比20:1，只有约37%的本科班少于20人，大课多，安静学生需要主动寻找导师。",
+      "en": "20:1 student-faculty ratio and only about 37% of sections under 20; lots of big classes, so quieter students must seek out mentors."
+    },
+    {
+      "area": "location",
+      "zh": "香槟市处于玉米带，冬冷夏热（1月平均最低约18°F）；无中国大陆直飞，芝加哥奥黑尔只有国泰飞香港，开车约2.5小时。",
+      "en": "Small Midwest city with cold winters (Jan avg low ~18°F). No mainland China nonstops; O'Hare has Cathay to Hong Kong only, about 2.5 hours' drive."
+    },
+    {
+      "area": "money",
+      "zh": "国际生几乎没有奖助：CDS显示2025-26仅45名非美籍本科生获校内资助，平均5,176美元，且无需求助学金。",
+      "en": "Almost no aid for internationals: per the CDS only 45 nonresident undergrads got institutional aid (avg $5,176), and there's no need-based aid."
+    }
+  ],
+  "location": {
+    "safety_zh": "香槟-厄巴纳是大学城；学校按Clery法案发布年度安全报告（本次未打开查看数据）。校车网络覆盖晚间，但本次未核实专门的夜间安全接送服务。",
+    "safety_en": "Champaign-Urbana is a college town. The university publishes a Clery Annual Security Report (not reviewed here); a late-night safe-ride service wasn't verified.",
+    "safety_sources": [
+      "https://mtd.org/"
+    ],
+    "jan_avg_low_f": 18,
+    "jul_avg_high_f": 85,
+    "climate_sources": [
+      "https://stateclimatologist.web.illinois.edu/wp-content/uploads/2025/12/weather-almanac-2026_Jan.pdf",
+      "https://stateclimatologist.web.illinois.edu/wp-content/uploads/2025/12/weather-almanac-2026_Jul.pdf"
+    ],
+    "airport": {
+      "code": "CMI",
+      "name": "University of Illinois Willard Airport",
+      "drive_minutes": 15
+    },
+    "china_flights": {
+      "nonstop_airport": "ORD",
+      "drive_minutes_to_it": 150,
+      "routes": [
+        "ORD–HKG (Cathay Pacific)"
+      ],
+      "sources": [
+        "https://www.flychicago.com/SiteCollectionDocuments/O'Hare/ArchivedPDFs/MyFlight/INTLnonstops.pdf"
+      ]
+    },
+    "internship_hub": {
+      "metro": "Chicago",
+      "drive_minutes": 150
+    },
+    "hub_note_zh": "芝加哥约2.5小时车程；2024-25届毕业生去向以伊利诺伊州为主（3,511人），其次是加州、纽约。",
+    "hub_note_en": "Chicago is about 2.5 hours away; most 2024-25 grads stayed in Illinois (3,511), followed by California and New York."
+  },
+  "campus": {
+    "student_faculty_ratio": 20,
+    "pct_classes_under_20": 0.37,
+    "cds_year": "2025-26",
+    "cds_source": "https://uofi.box.com/shared/static/orx4vnmzkt2drmgoiksxpfs39pr42uor.xlsx",
+    "housing_guarantee_years": 1,
+    "first_year_live_on_required": true,
+    "housing_zh": "学生守则要求所有新生住在学校认证的宿舍，学校保证所有新生有房。之后年级通过返校签约申请，可能需排候补。",
+    "housing_en": "The Student Code requires first-years to live in certified housing, and all first-years are guaranteed housing. Later years re-apply and may be waitlisted.",
+    "housing_sources": [
+      "https://housing.illinois.edu/Apply/New-Resident/FAQ",
+      "https://housing.illinois.edu/"
+    ],
+    "intl_pct": 0.144,
+    "china_undergrads": null,
+    "intl_sources": [
+      "https://uofi.box.com/shared/static/orx4vnmzkt2drmgoiksxpfs39pr42uor.xlsx",
+      "https://dair.illinois.edu/access-data/common-data-set/"
+    ],
+    "mental_health_zh": "咨询中心工作日8–17点开放，有紧急预约；下班后可打Rosecrance危机热线或拨988。另有Telus多语种线上支持。收费情况本次未核实。",
+    "mental_health_en": "Counseling Center open weekdays 8–5 with urgent appointments; after hours use the Rosecrance crisis line or 988. Telus offers multilingual online support.",
+    "mental_health_sources": [
+      "https://counselingcenter.illinois.edu/",
+      "https://counselingcenter.illinois.edu/crisis"
+    ],
+    "intl_support_zh": "2025年秋本科学位生中非美籍学生5,401人，约占14%，国际学生办公室规模大、活动多；中国学生人数未从CDS单独公布。",
+    "intl_support_en": "Fall 2025 had 5,401 nonresident degree-seeking undergrads (about 14%), so international services are large; the China count isn't in the CDS.",
+    "vibe_zh": "超大型公立研究型大学，工科和商科氛围强。资源丰富但个人关注较少；安静学生可借助小型住宿社区、科研项目和顾问主动建立联系。",
+    "vibe_en": "Very large research public with strong engineering/business culture. Rich resources, less individual attention; quiet students should use LLCs and research."
+  },
+  "living": {
+    "car_needed": "no",
+    "transit_zh": "所有伊大学生出示i-Card免费乘坐MTD公交，覆盖校园及香槟、厄巴纳城区。夜间安全接送服务本次未核实。",
+    "transit_en": "All Illinois students ride MTD buses fare-free with an i-Card across campus and Champaign-Urbana. A night safe-ride service wasn't verified.",
+    "night_safe_ride": null,
+    "asian_grocery_zh": "本次未能从官方来源核实香槟-厄巴纳的亚洲超市；鉴于国际生多，当地应有一些亚洲超市，请入学前确认。",
+    "asian_grocery_en": "Asian groceries in Champaign-Urbana couldn't be verified from an official source; with many international students some likely exist. Check before arriving.",
+    "health_insurance_usd": null,
+    "health_zh": "McKinley健康中心在校内；学生保险（SHIP）由学生保险办公室管理，2026-27费用和国际生是否自动收费本次未查到。",
+    "health_en": "McKinley Health Center is on campus; insurance (SHIP) is run by the Student Insurance office. The 2026-27 premium and international billing rules weren't found.",
+    "living_sources": [
+      "https://mtd.org/",
+      "https://www.mckinley.illinois.edu/",
+      "https://si.illinois.edu/"
+    ]
+  },
+  "cost": {
+    "coa_total_usd": 62146,
+    "coa_year": "2026-27",
+    "summer_housing_zh": "有学号的学生均可申请暑期住宿（2026年在Daniels Hall，5月17日至8月9日），每晚40–46美元，至少住7晚。",
+    "summer_housing_en": "Any student with a UIN can get summer housing (2026: Daniels Hall, May 17–Aug 9) at $40–46 per night, 7-night minimum.",
+    "cost_zh": "国际生学杂费42,248–53,078美元，食宿15,858，书本1,200，其他2,840；工程、商科、经济等专业学费更高。香槟生活成本低于大城市。",
+    "cost_en": "International tuition+fees $42,248–53,078, food & housing $15,858, books $1,200, other $2,840; Engineering, Business, Econ etc. cost more. Low living costs.",
+    "cost_sources": [
+      "https://admissions.illinois.edu/Invest/tuition",
+      "https://registrar.illinois.edu/ug-tuition-rates-2627/",
+      "https://housing.illinois.edu/MyHousing/Break-Housing-Options"
+    ]
+  },
+  "academics": {
+    "majors": {
+      "cs": {
+        "offered": true,
+        "name": "Computer Science (BS, Grainger) / CS+X majors",
+        "stem_opt": true,
+        "entry": "direct-admit",
+        "zh": "Grainger计算机只能在申请时直接录取，校内转专业不开放。CS+X（如CS+经济、统计+CS）需作品集申请，GPA一般3.5以上，结果不可申诉。",
+        "en": "Grainger CS is admit-at-application only and closed to internal transfer. CS+X needs a portfolio application (usually 3.5+ GPA); decisions are final."
+      },
+      "stats_ds": {
+        "offered": true,
+        "name": "Statistics / Statistics & Computer Science",
+        "stem_opt": true,
+        "entry": "gpa-gate",
+        "zh": "统计须修到MATH 241，且STAT 400等之一达B-以上；统计+CS还要求累计GPA 3.67。另有多个“X+数据科学”专业。",
+        "en": "Statistics needs calculus through MATH 241 and a B- in STAT 400 or similar; Stats & CS also requires a 3.67 GPA. Several 'X + Data Science' majors exist."
+      },
+      "cogsci": {
+        "offered": true,
+        "name": "Brain and Cognitive Science (BSLAS)",
+        "stem_opt": true,
+        "entry": "gpa-gate",
+        "zh": "须修BCOG 100、BCOG 200和一门生物/认知心理课，LAS专业GPA至少2.0。IPEDS有认知科学（30.2501，STEM），推定对应此专业。",
+        "en": "Requires BCOG 100, BCOG 200 and one bio/cognitive psych course (LAS 2.0 major GPA). IPEDS lists Cognitive Science (30.2501, STEM), presumed this major."
+      },
+      "psych": {
+        "offered": true,
+        "name": "Psychology (BSLAS)",
+        "stem_opt": true,
+        "entry": "gpa-gate",
+        "zh": "须修PSYC 100及两门指定领域课程（2027年秋起改为分组要求）。IPEDS编码为实验心理学-其他（42.2799），属STEM。",
+        "en": "Requires PSYC 100 plus two area courses (breadth groups from Fall 2027). IPEDS codes it Research & Experimental Psychology, Other (42.2799), STEM."
+      },
+      "comm": {
+        "offered": true,
+        "name": "Communication (BALAS)",
+        "stem_opt": false,
+        "entry": "gpa-gate",
+        "zh": "属LAS，转入一般需至少一门专业课且专业GPA 2.0；具体要求本次未查到。IPEDS为传播学一般（09.0101），非STEM。",
+        "en": "In LAS; internal transfer generally needs one major course and a 2.0 major GPA (specifics not found). IPEDS: Communication, General (09.0101), not STEM."
+      },
+      "econ": {
+        "offered": true,
+        "name": "Economics (BALAS)",
+        "stem_opt": null,
+        "entry": "gpa-gate",
+        "zh": "须ECON 102、103、202和MATH 220均C以上。IPEDS同时列有经济学一般（非STEM）和计量经济学（STEM），哪个学位对应STEM需确认。",
+        "en": "Needs C or better in ECON 102, 103, 202 and MATH 220. IPEDS lists both Economics, General (not STEM) and Econometrics (STEM); confirm which applies."
+      }
+    },
+    "undeclared_ok": true,
+    "declare_by_zh": "大三开始前；探索学部新生须在第5学期第10天前转入专业",
+    "declare_by_en": "By start of junior year; Exploratory Studies freshmen must transfer by day 10 of semester 5",
+    "switch_zh": "通过校内转院（ICT）换专业，多数LAS专业有课程和GPA门槛；Grainger计算机不可转入，转学生不能申请Gies商学院和Grainger工程学院。",
+    "switch_en": "Switching uses intercollegiate transfer (ICT) with course/GPA criteria; Grainger CS is closed, and transfer students can't apply to Gies or Grainger.",
+    "large_intro_classes_zh": "2025年秋有373个本科班超过100人，约37%的班少于20人。",
+    "large_intro_classes_en": "In Fall 2025, 373 undergrad sections had 100+ students and about 37% had under 20.",
+    "academics_sources": [
+      "https://explore.illinois.edu/how-to-declare/",
+      "https://las.illinois.edu/academics/programs/declaring",
+      "https://las.illinois.edu/admissions/intercollegiate",
+      "https://explore.illinois.edu/major-handbook/",
+      "https://nces.ed.gov/collegenavigator/?id=145637#programs",
+      "https://www.ice.gov/doclib/sevis/pdf/stemList2024.pdf",
+      "https://uofi.box.com/shared/static/orx4vnmzkt2drmgoiksxpfs39pr42uor.xlsx"
+    ]
+  },
+  "outcomes": {
+    "has_coop": false,
+    "internship_zh": "2024-25届本科生（已知去向率65%）93%就业或升学，58%就业、34%读研；LAS中位起薪73,250美元，Grainger为90,000美元。",
+    "internship_en": "2024-25 bachelor's grads (65% knowledge rate): 93% placed, 58% employed, 34% in grad school. Median salary $73,250 in LAS and $90,000 in Grainger.",
+    "top_employers": [
+      "Amazon",
+      "Deloitte",
+      "Epic Systems",
+      "EY",
+      "KPMG",
+      "PwC",
+      "University of Illinois Urbana-Champaign"
+    ],
+    "median_salary_usd": 79000,
+    "accelerated_masters": null,
+    "grad_school_zh": "约三分之一毕业生直接读研；本硕连读项目本次未核实。",
+    "grad_school_en": "About a third of grads go straight to grad school; accelerated bachelor's/master's options weren't verified.",
+    "outcomes_sources": [
+      "https://illinisuccess.illinois.edu/24-25-annual-report"
+    ]
+  },
+  "money": {
+    "merit_for_intl": "limited",
+    "merit_zh": "CDS显示学校只提供不看需求的奖学金给非美籍学生：2025-26共45人，平均5,176美元。官网列出的大部分新生奖学金未说明国际生是否可申请，PAP限伊州居民。",
+    "merit_en": "Per the CDS only non-need aid goes to nonresidents: 45 students, avg $5,176. Most freshman awards don't state international eligibility; PAP is Illinois-only.",
+    "need_aid_for_intl": "none",
+    "ed_zh": "申请轮次本次未核实。国际生基本无资助，比较各校主要看总费用和专业录取方式。",
+    "ed_en": "Application rounds weren't verified. With essentially no aid for internationals, compare on total cost and how each major admits students.",
+    "money_sources": [
+      "https://uofi.box.com/shared/static/orx4vnmzkt2drmgoiksxpfs39pr42uor.xlsx",
+      "https://osfa.illinois.edu/types-of-aid/scholarships/merit-based-scholarships/"
+    ]
+  }
+}

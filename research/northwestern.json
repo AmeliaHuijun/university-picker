@@ -1,0 +1,165 @@
+{
+  "id": "northwestern",
+  "updated": "2026-12-03",
+
+  "pros": [
+    { "area": "academics", "zh": "认知科学、统计、数据科学、心理、经济、计算机都在Weinberg文理学院，可以以“未定专业”入学，大二结束前再申报。", "en": "Cognitive science, statistics, data science, psychology, economics and CS (BA) all sit in Weinberg; you can enter undecided and declare by end of sophomore year." },
+    { "area": "academics", "zh": "学校自己报的师生比是6:1，约77%的本科课程班级不到20人（CDS 2025-26），在大学里算偏小班。", "en": "Student-faculty ratio is 6:1 and about 77% of undergrad class sections have under 20 students (CDS 2025-26), small for a research university." },
+    { "area": "outcomes", "zh": "传播学院是全美知名的传播学院；位于芝加哥旁，2025届73%的毕业生有过实习，去咨询、金融、科技的人多。", "en": "Has a nationally known School of Communication. Being next to Chicago helps: 73% of the Class of 2025 interned, and many went into consulting, finance or tech." },
+    { "area": "academics", "zh": "经济学BA和认知科学BA的CIP代码都在STEM清单上，可以拿3年OPT，这在文理类专业里少见。", "en": "Both the Economics BA and Cognitive Science BA carry STEM-list CIP codes (45.0603 and 42.2701), so they qualify for 3-year OPT. That is rare for these majors." },
+    { "area": "location", "zh": "埃文斯顿是一个安全的湖滨郊区，坐紫线地铁能到芝加哥市区；奥黑尔机场有国泰直飞香港。", "en": "Evanston is a safe lakeside suburb, and the CTA Purple Line reaches downtown Chicago. O'Hare has a Cathay Pacific nonstop to Hong Kong." }
+  ],
+  "cons": [
+    { "area": "money", "zh": "没有面向本科生的学术奖学金，国际生的需求援助名额少，而且申请援助会影响录取（need-aware）。", "en": "There are no academic merit scholarships. Need-based aid for internationals is limited, and asking for it can affect admission (need-aware)." },
+    { "area": "cost", "zh": "2026-27年预估总费用约99,375美元，还要另加约6,000美元的强制学校保险。", "en": "Estimated 2026-27 cost is $99,375, plus a mandatory ~$6,000 school health insurance premium for internationals." },
+    { "area": "location", "zh": "冬天很冷：1月平均最低温约19°F（-7°C），湖风很大，冬季也长。", "en": "Winters are harsh: the January average low is about 19°F (-7°C), with lake wind and a long winter." },
+    { "area": "academics", "zh": "学期是quarter制，节奏快，每10周就有期中和期末；要读传播学必须先进入传播学院，换学院要走校内转院流程。", "en": "The quarter system is fast, with midterms and finals every 10 weeks. Communication Studies requires being in the School of Communication; getting in later means an inter-school transfer." },
+    { "area": "location", "zh": "奥黑尔机场目前没有直飞中国大陆的航班（截至2026年11月只有香港），回国大多要转机。", "en": "O'Hare has no nonstop to mainland China (only Hong Kong as of Nov 2026), so most trips home need a connection." }
+  ],
+
+  "location": {
+    "safety_zh": "学校有自己的24小时警队（Northwestern Police）。2026年安全年报的埃文斯顿校区数据里，暴力犯罪很少，主要是入室盗窃、偷车，以及酒精和毒品违纪。晚上可以叫免费的Safe Ride。",
+    "safety_en": "The campus has its own 24-hour police department. The 2026 security report's Evanston data shows few violent crimes; most incidents are burglary, vehicle theft and alcohol/drug referrals. Free Safe Ride covers night travel.",
+    "safety_sources": [
+      "https://www.northwestern.edu/compliance/docs/annual-security-report-evanston-chicago.pdf",
+      "https://www.northwestern.edu/up/your-safety/clery-act-safety-reports.html",
+      "https://www.northwestern.edu/saferide/faqs/"
+    ],
+    "jan_avg_low_f": 18.8,
+    "jul_avg_high_f": 84.5,
+    "climate_sources": [
+      "https://www.weather.gov/lot/ord_rfd_monthly_yearly_normals",
+      "https://data.rcc-acis.org/StnData (NOAA ACIS, station CHICAGO OHARE INTL AP USW00094846, 1991-2020 normals)"
+    ],
+    "airport": { "code": "ORD", "name": "Chicago O'Hare International", "drive_minutes": 30 },
+    "china_flights": {
+      "nonstop_airport": "ORD",
+      "drive_minutes_to_it": 30,
+      "routes": ["ORD–HKG (Cathay Pacific)"],
+      "sources": ["https://www.flychicago.com/SiteCollectionDocuments/O'Hare/ArchivedPDFs/MyFlight/INTLnonstops.pdf"]
+    },
+    "internship_hub": { "metro": "Chicago", "drive_minutes": 30 },
+    "hub_note_zh": "学校就在芝加哥都市区，金融、咨询、营销和数据岗位都很多，学期中也能坐紫线或Metra去市区实习。",
+    "hub_note_en": "Campus is inside the Chicago metro, with many finance, consulting, marketing and data roles. Students can reach downtown internships by Purple Line or Metra during the term."
+  },
+
+  "campus": {
+    "student_faculty_ratio": 6,
+    "pct_classes_under_20": 0.768,
+    "cds_year": "2025-26",
+    "cds_source": "https://www.enrollment.northwestern.edu/data/2025-2026.pdf",
+    "housing_guarantee_years": null,
+    "first_year_live_on_required": true,
+    "housing_zh": "所有新生必须在校内住满前两年。官网没写明三四年级是否保证有宿舍，高年级多数搬到校外或住兄弟会/姐妹会的房子。",
+    "housing_en": "All entering first-years must live on campus for their first two years. The site does not state whether housing is guaranteed in years 3-4; many upperclassmen move off campus or into Greek houses.",
+    "housing_sources": [
+      "https://www.northwestern.edu/living/incoming-undergraduates/residency-requirement",
+      "https://www.enrollment.northwestern.edu/data/2025-2026.pdf"
+    ],
+    "intl_pct": 0.123,
+    "china_undergrads": 206,
+    "intl_sources": [
+      "https://www.enrollment.northwestern.edu/data/2025-2026.pdf",
+      "https://www.northwestern.edu/international/docs/statistical-report-2024-2025-final.pdf"
+    ],
+    "mental_health_zh": "心理咨询中心（CAPS）对学生免费，工作日埃文斯顿校区有当天就能见的Same Day Access；拨打847-491-2151后按0，全年24小时都有咨询师接听；TimelyCare提供24/7免费线上咨询。",
+    "mental_health_en": "CAPS is free. Evanston offers walk-in Same Day Access on weekdays, a 24/7 counselor line (847-491-2151, press 0), and free 24/7 TimelyCare TalkNow.",
+    "mental_health_sources": [
+      "https://www.northwestern.edu/counseling/clinical-services/how-to-access-our-services/evanston-campus-access.html",
+      "https://www.northwestern.edu/timelycare/frequently-asked-questions.html"
+    ],
+    "intl_support_zh": "国际学生办公室OISS为本科新生办International Wildcat Welcome迎新，每人分配一位学长学姐当同伴顾问，开学前还提供奥黑尔机场到校的接驳车。",
+    "intl_support_en": "OISS runs International Wildcat Welcome, assigns each undergrad an International Peer Advisor, and runs an O'Hare-to-campus shuttle before move-in.",
+    "vibe_zh": "本科约9,000人，规模中等。社团和课业都很卷，季度制节奏快。小班多，但要找到导师得自己主动去办公时间、找研究机会；2025届66%做过科研。",
+    "vibe_en": "About 9,000 undergrads. Busy, pre-professional culture on a fast quarter calendar. Small classes help, but mentors come from going to office hours; 66% of 2025 grads did research."
+  },
+
+  "living": {
+    "car_needed": "no",
+    "transit_zh": "校内校车免费（工作日有埃文斯顿和芝加哥校区之间的班车）；CTA紫线到Howard站换红线可以去芝加哥市区，学生没有票价优惠；晚间有免费的Safe Ride（Via）。",
+    "transit_en": "Free campus shuttles, including a weekday intercampus run to Chicago. The CTA Purple Line connects to the Red Line at Howard (no student discount). Safe Ride (Via) is free at night.",
+    "night_safe_ride": true,
+    "asian_grocery_zh": "最近的大型亚洲超市是Niles的H Mart（801 Civic Center Dr），离校约20分钟车程；芝加哥市区的华人城坐红线可以到。",
+    "asian_grocery_en": "The nearest large store is H Mart in Niles (801 Civic Center Dr), about 20 minutes by car. Chicago's Chinatown is reachable on the CTA Red Line.",
+    "health_insurance_usd": 5996,
+    "health_zh": "国际生必须买学校保险NU-SHIP，不能用其他保险替代，2026-27年保费5,996美元；校内有Searle健康中心。",
+    "health_en": "Internationals must take NU-SHIP and cannot waive it ($5,996 for 2026-27). Searle Health Service is on campus.",
+    "living_sources": [
+      "https://news.northwestern.edu/stories/2024/september/tips-for-using-northwestern-transportation",
+      "https://www.northwestern.edu/saferide/about-us/",
+      "https://www.northwestern.edu/student-insurance/plan-info-reqs/nu-ship-information/premiums-open-enrollment-periods.html",
+      "https://www.northwestern.edu/student-insurance/students/international-students.html",
+      "https://www.mapquest.com/us/illinois/h-mart-niles-303757491"
+    ]
+  },
+
+  "cost": {
+    "coa_total_usd": 99375,
+    "coa_year": "2026-27",
+    "summer_housing_zh": "暑假可以申请住校，但必须在修暑期课或跟教授做研究，名额有限，按周收费；官网没有公布本科生的暑期住宿价格。",
+    "summer_housing_en": "Summer housing requires summer courses or faculty-sponsored research. Space is limited and billing is weekly; no undergrad summer rate is published.",
+    "cost_zh": "总费用不含交通和NU-SHIP保险。埃文斯顿和芝加哥的房租、物价属于中西部偏高，但比纽约、旧金山低。",
+    "cost_en": "The total excludes travel and NU-SHIP. Evanston and Chicago living costs are high for the Midwest but below NYC or the Bay Area.",
+    "cost_sources": [
+      "https://undergradaid.northwestern.edu/aid-basics-eligibility/cost-of-attendance/index.html",
+      "https://news.northwestern.edu/stories/2026/05/northwestern-sets-tuition-and-fees-for-2026-2027-academic-year",
+      "https://www.northwestern.edu/living/current/summer-housing.html"
+    ]
+  },
+
+  "academics": {
+    "majors": {
+      "cs": { "offered": true, "name": "Computer Science (BS, McCormick; BA, Weinberg)", "stem_opt": true, "entry": "open", "zh": "工学院McCormick有BS，文理学院Weinberg有BA，CIP 11.0701，属STEM；不过学校表格把Weinberg BA列在11.0401。", "en": "BS via McCormick and BA via Weinberg. The CIP code is 11.0701 (STEM), though NU's table lists the Weinberg BA under 11.0401." },
+      "stats_ds": { "offered": true, "name": "Statistics (BA); Data Science (BA)", "stem_opt": true, "entry": "open", "zh": "统计BA的CIP是27.0501（STEM）；数据科学专业比较新，学校公布的表格里还没有它的CIP。有BA/MS五年联读。", "en": "Statistics BA is CIP 27.0501 (STEM). Data Science is newer and NU's list does not show its CIP yet. A 5-year BA/MS in statistics is offered." },
+      "cogsci": { "offered": true, "name": "Cognitive Science (BA)", "stem_opt": true, "entry": "open", "zh": "Weinberg开设的跨学科BA，CIP 42.2701，学校表格标注可以申请STEM OPT。", "en": "Interdisciplinary Weinberg BA, CIP 42.2701, which NU's table marks as STEM OPT eligible." },
+      "psych": { "offered": true, "name": "Psychology (BA)", "stem_opt": false, "entry": "open", "zh": "CIP 42.0101，不在STEM清单上，只有1年OPT；想要3年OPT可以考虑认知科学。", "en": "CIP 42.0101 is not on the STEM list, so OPT is 1 year. Cognitive Science is the STEM-eligible alternative." },
+      "comm": { "offered": true, "name": "Communication Studies (BSC, School of Communication)", "stem_opt": false, "entry": "direct-admit", "zh": "必须申请时就进传播学院，入学后再进要走校内转院。CIP 09.0101，非STEM。", "en": "Requires admission to the School of Communication at application or a later inter-school transfer. CIP 09.0101, not STEM." },
+      "econ": { "offered": true, "name": "Economics (BA)", "stem_opt": true, "entry": "open", "zh": "学校表格把经济学BA列为45.0603（计量与数量经济学），可以申请STEM OPT。", "en": "NU's table lists the Economics BA as CIP 45.0603 (Econometrics & Quantitative Economics), which is STEM OPT eligible." }
+    },
+    "undeclared_ok": true,
+    "declare_by_zh": "大二结束前",
+    "declare_by_en": "End of sophomore year",
+    "switch_zh": "Weinberg内部换专业比较自由；跨学院（比如转去传播学院或工学院）要走校内转院流程，一般要求GPA在2.0以上、目标专业有空位，可能会延迟毕业。",
+    "switch_en": "Switching majors within Weinberg is easy. Moving between schools uses an Inter-School Transfer, which generally needs a GPA of 2.0+ and space in the major, and may add time.",
+    "large_intro_classes_zh": "大约77%的课程班不到20人，但也有42门课超过100人，主要是经济、心理、计算机的入门大课。",
+    "large_intro_classes_en": "About 77% of sections are under 20 students, but 42 sections exceed 100. Big lectures are typical in intro econ, psych and CS.",
+    "academics_sources": [
+      "https://admissions.northwestern.edu/apply/advice/academic-path.html",
+      "https://weinberg.northwestern.edu/explore-by-interest/department-program-directory.html",
+      "https://www.northwestern.edu/international/docs/programs-list_cip-codes_stem-designated.pdf",
+      "https://www.ice.gov/doclib/sevis/pdf/stemList2024.pdf",
+      "https://www.registrar.northwestern.edu/registration-graduation/transfer-and-test-credit/interschool-transfer.html",
+      "https://statistics.northwestern.edu/undergraduate",
+      "https://www.enrollment.northwestern.edu/data/2025-2026.pdf"
+    ]
+  },
+
+  "outcomes": {
+    "has_coop": false,
+    "internship_zh": "没有学校统一的co-op，但工学院有选修的合作教育项目，新闻学院有Journalism Residency。2025届73%做过实习，60%以上在伊利诺伊州或中西部工作。",
+    "internship_en": "No universal co-op, but McCormick offers an optional co-op and Medill has a Journalism Residency. 73% of the Class of 2025 interned; most employed grads work in Illinois or the Midwest.",
+    "top_employers": [],
+    "median_salary_usd": null,
+    "accelerated_masters": true,
+    "grad_school_zh": "2025届24%毕业后读研或做fellowship；统计等专业有本硕联读项目。",
+    "grad_school_en": "24% of the Class of 2025 went to grad or professional school or a fellowship. Combined BA/MS options exist, e.g. statistics.",
+    "outcomes_sources": [
+      "https://admit.northwestern.edu/docs/beyond-northwestern-2026.pdf",
+      "https://statistics.northwestern.edu/undergraduate"
+    ]
+  },
+
+  "money": {
+    "merit_for_intl": "none",
+    "merit_zh": "学校明确说不按学术成绩发奖学金（音乐学院按试音发的除外），只给需求援助。",
+    "merit_en": "Northwestern says it does not award scholarships based on academic merit (except audition-based Bienen music awards). Aid is need-based only.",
+    "need_aid_for_intl": "need-aware",
+    "ed_zh": "ED有约束力，被录取就必须入学，所以没法比较各校的援助。国际生要申请援助只能在入学申请时提出，以后不能再补申请；学校能满足获助者的全部需求，而且不含贷款。",
+    "ed_en": "ED is binding, so you cannot compare aid offers. Internationals must request aid when applying (no later requests); recipients get 100% of need without loans.",
+    "money_sources": [
+      "https://undergradaid.northwestern.edu/help-support/international-students/",
+      "https://admissions.northwestern.edu/tuition-aid/index.html",
+      "https://www.enrollment.northwestern.edu/data/2025-2026.pdf"
+    ]
+  }
+}

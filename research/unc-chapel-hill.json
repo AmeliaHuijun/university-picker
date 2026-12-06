@@ -1,0 +1,238 @@
+{
+  "id": "unc-chapel-hill",
+  "updated": "2026-12-03",
+  "pros": [
+    {
+      "area": "cost",
+      "zh": "2027-28外州/国际生住校总费用约76,894美元，在顶尖公立大学中相对较低。",
+      "en": "2027-28 out-of-state/international on-campus cost is about $76,894, lower than many top publics."
+    },
+    {
+      "area": "campus",
+      "zh": "CAPS工作日可不预约直接首诊，并有24小时心理热线；新生必须住校，便于融入。",
+      "en": "CAPS takes walk-in first visits on weekdays and runs a 24/7 phone line; all first-years live on campus, which helps you settle in."
+    },
+    {
+      "area": "academics",
+      "zh": "数据方向选择多：统计与分析、数据科学、应用数学等本科专业均属STEM编码。",
+      "en": "Several data paths (statistics and analytics, data science, applied math) carry STEM CIP codes."
+    },
+    {
+      "area": "location",
+      "zh": "位于研究三角区，附近有大量科技、制药和研究机构；RDU机场约半小时车程。",
+      "en": "In the Research Triangle with many tech, pharma and research employers; RDU airport is about 30 minutes away."
+    },
+    {
+      "area": "living",
+      "zh": "暑期可住校（需选修暑期课）；校园和小镇有公交及按需接送P2P服务。",
+      "en": "Summer housing is available if you take summer classes; Chapel Hill Transit and on-demand P2P serve campus."
+    }
+  ],
+  "cons": [
+    {
+      "area": "money",
+      "zh": "招生办明确：非美国公民/绿卡持有者没有需求助学金，应准备支付全额外州费用；CDS显示学校不给国际生任何奖助学金。",
+      "en": "Admissions: non-citizens/non-PRs get no need-based aid and should plan to pay full non-resident cost; the CDS lists no institutional aid for internationals."
+    },
+    {
+      "area": "cost",
+      "zh": "外州学费涨得快：2025-26为43,152，2026-27为47,472，2027-28为52,218美元。",
+      "en": "Out-of-state tuition is rising fast: $43,152 (2025-26), $47,472 (2026-27), $52,218 (2027-28)."
+    },
+    {
+      "area": "academics",
+      "zh": "计算机BS/BA都需入学后申请，需求远超容量，可能录不上；没有认知科学本科专业。",
+      "en": "Both CS degrees require an application after enrolling, and demand exceeds capacity. There's no cognitive science major."
+    },
+    {
+      "area": "location",
+      "zh": "附近机场没有直飞中国，最近的是华盛顿杜勒斯（国航北京，每周两班），开车约4.5小时。",
+      "en": "No China nonstops nearby; the closest is Washington Dulles (Air China to Beijing, twice weekly), about 4.5 hours' drive."
+    },
+    {
+      "area": "campus",
+      "zh": "国际本科生约占5.6%，比例低；本科班少于20人的只占约38%。",
+      "en": "International students are only about 5.6% of undergrads, and only about 38% of sections have under 20 students."
+    }
+  ],
+  "location": {
+    "safety_zh": "教堂山是典型大学小镇，整体平静。学校按Clery法案发布年度安全报告（本次未打开查看具体数据）；夜间可用P2P按需接送。",
+    "safety_en": "Classic, generally calm college town. UNC publishes a Clery Annual Security Report (figures not reviewed here); P2P on-demand rides help at night.",
+    "safety_sources": [
+      "https://move.unc.edu/transit/"
+    ],
+    "jan_avg_low_f": 29,
+    "jul_avg_high_f": 90,
+    "climate_sources": [
+      "https://data.rcc-acis.org/StnData?params=%7b%22sid%22%3a%22USC00311677%22%2c%22sdate%22%3a%222010-01%22%2c%22edate%22%3a%222010-12%22%2c%22elems%22%3a%5b%7b%22name%22%3a%22maxt%22%2c%22interval%22%3a%22mly%22%2c%22duration%22%3a%22mly%22%2c%22reduce%22%3a%22mean%22%2c%22normal%22%3a%221%22%7d%2c%7b%22name%22%3a%22mint%22%2c%22interval%22%3a%22mly%22%2c%22duration%22%3a%22mly%22%2c%22reduce%22%3a%22mean%22%2c%22normal%22%3a%221%22%7d%5d%7d",
+      "https://www.weather.gov/media/rah/climate/RDU_DailyClimateNormals.pdf"
+    ],
+    "airport": {
+      "code": "RDU",
+      "name": "Raleigh-Durham International Airport",
+      "drive_minutes": 30
+    },
+    "china_flights": {
+      "nonstop_airport": "IAD",
+      "drive_minutes_to_it": 270,
+      "routes": [
+        "IAD–PEK (Air China, 2x weekly)"
+      ],
+      "sources": [
+        "https://www.flydulles.com/newnonstops2026"
+      ]
+    },
+    "internship_hub": {
+      "metro": "Washington DC",
+      "drive_minutes": 270
+    },
+    "hub_note_zh": "九个主要实习中心都较远（华盛顿约4.5小时），但本地研究三角区（罗利-达勒姆）有科技、制药、医疗和研究机构，数据类实习不少。",
+    "hub_note_en": "All nine major hubs are far (DC ~4.5 hours), but the local Research Triangle (Raleigh-Durham) has tech, pharma, health and research employers with data roles."
+  },
+  "campus": {
+    "student_faculty_ratio": 14,
+    "pct_classes_under_20": 0.38,
+    "cds_year": "2025-26",
+    "cds_source": "https://oira.unc.edu/wp-content/uploads/sites/297/2026/06/CDS_UNCCH_2025-26_20260615.pdf",
+    "housing_guarantee_years": 1,
+    "first_year_live_on_required": true,
+    "housing_zh": "所有新生必须住校内或Granville Towers；之后通过返校生选房流程申请，本次未核实是否保证有房。",
+    "housing_en": "All first-years must live on campus or at Granville Towers. Later years go through returning-student selection; whether housing is guaranteed wasn't verified.",
+    "housing_sources": [
+      "https://housing.unc.edu/apply/first-year-students/",
+      "https://housing.unc.edu/apply/"
+    ],
+    "intl_pct": 0.056,
+    "china_undergrads": null,
+    "intl_sources": [
+      "https://oira.unc.edu/wp-content/uploads/sites/297/2026/06/CDS_UNCCH_2025-26_20260615.pdf"
+    ],
+    "mental_health_zh": "CAPS工作日9–12点、13–16点可不预约首诊，8–17点处理紧急情况；24小时热线919-966-3658，也可拨打或发短信988。",
+    "mental_health_en": "CAPS takes walk-in initial visits weekdays 9–12 and 1–4, handles urgent needs 8–5, and has a 24/7 line (919-966-3658); 988 is also available.",
+    "mental_health_sources": [
+      "https://caps.unc.edu/"
+    ],
+    "intl_support_zh": "国际学生与学者服务处（ISSS）负责签证和资金证明。2025年秋本科学位生中非美籍学生1,188人；中国学生人数未公布。",
+    "intl_support_en": "ISSS handles visas and financial documents. Fall 2025 had 1,188 nonresident degree-seeking undergrads; China count isn't published.",
+    "vibe_zh": "大型公立大学，校园氛围热情、体育文化浓厚。国际生较少，安静学生需要主动通过小研讨课、办公时间和社团建立联系。",
+    "vibe_en": "Large public with a warm, sports-heavy campus culture. Few internationals, so quieter students should use seminars, office hours and clubs to connect."
+  },
+  "living": {
+    "car_needed": "helpful",
+    "transit_zh": "校园由Chapel Hill Transit公交和P2P（按需及固定线路）覆盖；去机场、超市和三角区其他城市有车更方便。",
+    "transit_en": "Chapel Hill Transit and P2P (on-demand and fixed-route) serve campus; a car helps for the airport, groceries and other Triangle cities.",
+    "night_safe_ride": true,
+    "asian_grocery_zh": "本次未能从官方来源核实教堂山附近的亚洲超市；三角区较大城市（达勒姆、罗利、卡里）选择可能更多。",
+    "asian_grocery_en": "Asian grocery options near Chapel Hill couldn't be verified from an official source; larger Triangle cities (Durham, Raleigh, Cary) likely have more.",
+    "health_insurance_usd": null,
+    "health_zh": "强制保险：每学期自动计费Student Blue保险，可用合格保险豁免。2026-27国际生豁免规则有变，J-1学生不能参加该计划。保费本次未查到。",
+    "health_en": "Student Blue is billed each semester unless waived with creditable coverage. 2026-27 international rules changed; J-1s can't enroll. Premium not found.",
+    "living_sources": [
+      "https://move.unc.edu/transit/",
+      "https://campuscare.unc.edu/charges-insurance/mandatory-student-health-insurance-hard-waiver-process/",
+      "https://studentaid.unc.edu/incoming/costs/"
+    ]
+  },
+  "cost": {
+    "coa_total_usd": 76894,
+    "coa_year": "2027-28",
+    "summer_housing_zh": "暑期宿舍只开放给每个暑期学期选修至少3学分的学生，先到先得（2026年开放Cobb和Lower Quad等）；价格见住宿费率页。",
+    "summer_housing_en": "Summer housing is open to students taking 3+ credits per summer session, first-come first-served (2026: Cobb, Lower Quad, etc.); see Rates page.",
+    "cost_zh": "2027-28外州预算：学费52,218、杂费2,160、住宿9,660、餐饮7,226、路费2,528等。保险不含在内。教堂山生活成本中等，低于东西海岸大城市。",
+    "cost_en": "2027-28 out-of-state budget: $52,218 tuition, $2,160 fees, $9,660 housing, $7,226 food, $2,528 travel, etc. Insurance not included. Moderate local costs.",
+    "cost_sources": [
+      "https://studentaid.unc.edu/incoming/costs/",
+      "https://housing.unc.edu/apply/summer-housing/"
+    ]
+  },
+  "academics": {
+    "majors": {
+      "cs": {
+        "offered": true,
+        "name": "Computer Science (BS/BA)",
+        "stem_opt": true,
+        "entry": "competitive",
+        "zh": "因需求远超容量，BS和BA都需入学后申请（每学期一次），未录取需准备转换方向；CS辅修无需申请。",
+        "en": "Demand exceeds capacity, so both BS and BA require a post-enrollment application (each semester). Be ready to pivot; the CS minor needs no application."
+      },
+      "stats_ds": {
+        "offered": true,
+        "name": "Statistics and Analytics / Data Science (BS)",
+        "stem_opt": true,
+        "entry": null,
+        "zh": "IPEDS列有应用数学和数据科学（30.7001）本科，均属STEM。数据科学专业较新（2024-25仅2人毕业）。申报要求本次未核实。",
+        "en": "IPEDS lists Applied Math and Data Science (30.7001) bachelor's programs, both STEM. Data Science is new (2 grads in 2024-25). Entry rules weren't verified."
+      },
+      "cogsci": {
+        "offered": false,
+        "name": null,
+        "stem_opt": null,
+        "entry": null,
+        "zh": "IPEDS本科专业列表中没有认知科学；可考虑心理学与神经科学或语言学等相关方向。",
+        "en": "No cognitive science bachelor's appears in IPEDS; psychology & neuroscience or related fields are the closest options."
+      },
+      "psych": {
+        "offered": true,
+        "name": "Psychology and Neuroscience (BA/BS)",
+        "stem_opt": null,
+        "entry": null,
+        "zh": "IPEDS心理学类无本科条目，可能以“行为科学”（30.1701，属STEM）编码，但未能确认对应关系，请向学校核实I-20上的CIP。",
+        "en": "IPEDS shows no bachelor's under Psychology; it may be coded as Behavioral Sciences (30.1701, STEM), but that wasn't confirmed. Check the CIP with UNC."
+      },
+      "comm": {
+        "offered": true,
+        "name": "Communication Studies (BA) / Media and Journalism (BA)",
+        "stem_opt": false,
+        "entry": null,
+        "zh": "IPEDS列为言语传播（09.0101）和大众传播/媒体研究（09.0102），均不在STEM清单。申报要求本次未核实。",
+        "en": "IPEDS lists Speech Communication (09.0101) and Mass Communication/Media Studies (09.0102), neither STEM. Entry rules weren't verified."
+      },
+      "econ": {
+        "offered": true,
+        "name": "Economics (BA/BS)",
+        "stem_opt": null,
+        "entry": null,
+        "zh": "IPEDS同时列有经济学一般（45.0601，非STEM）和计量与数量经济学（45.0603，STEM），具体哪个学位对应STEM需向学校确认。",
+        "en": "IPEDS lists both Economics, General (45.0601, not STEM) and Econometrics (45.0603, STEM); confirm which degree carries the STEM code."
+      }
+    },
+    "undeclared_ok": true,
+    "declare_by_zh": "具体截止时间本次未核实；准备好后与指定顾问约见申报",
+    "declare_by_en": "Deadline not verified; declare with your assigned advisor when ready",
+    "switch_zh": "多数文理专业找顾问即可申报；计算机等容量受限专业须申请，不保证录取。",
+    "switch_en": "Most arts and sciences majors are declared through your advisor; capacity-limited majors like CS require an application with no guarantee.",
+    "large_intro_classes_zh": "2025年秋有199个本科班超过100人，约38%的班少于20人。",
+    "large_intro_classes_en": "In Fall 2025, 199 undergrad sections had 100+ students and about 38% had under 20.",
+    "academics_sources": [
+      "https://cs.unc.edu/undergraduate/",
+      "https://advising.unc.edu/majors-minors/",
+      "https://nces.ed.gov/collegenavigator/?id=199120#programs",
+      "https://www.ice.gov/doclib/sevis/pdf/stemList2024.pdf",
+      "https://oira.unc.edu/wp-content/uploads/sites/297/2026/06/CDS_UNCCH_2025-26_20260615.pdf"
+    ]
+  },
+  "outcomes": {
+    "has_coop": false,
+    "internship_zh": "本次未找到职业中心公开的毕业去向报告，无法核实就业率、雇主和薪资。研究三角区本地实习机会较多。",
+    "internship_en": "No public first-destination report was found this time, so placement, employers and salaries are unverified. The Research Triangle offers local internships.",
+    "top_employers": [],
+    "median_salary_usd": null,
+    "accelerated_masters": null,
+    "grad_school_zh": "研究型大学，本科科研机会多；本硕连读项目本次未核实。",
+    "grad_school_en": "Research university with undergrad research options; accelerated bachelor's/master's programs weren't verified.",
+    "outcomes_sources": []
+  },
+  "money": {
+    "merit_for_intl": "limited",
+    "merit_zh": "少量不看需求的奖学金对所有申请者自动评审，无需另行申请，但数量很少。Morehead-Cain（全额）对国际生开放，需单独申请，名额极少。",
+    "merit_en": "A few non-need scholarships are considered automatically. Morehead-Cain (full cost) reportedly accepts internationals via a separate process; very few spots.",
+    "need_aid_for_intl": "none",
+    "ed_zh": "提前批为Early Action（2026年截止10月15日，Morehead-Cain非提名申请者须走此轮）；本次未核实是否另有ED。国际生无需求助学金，比较时主要看总费用。",
+    "ed_en": "Early round is Early Action (Oct 15 in 2026; required for non-nominated Morehead-Cain applicants). A binding ED wasn't verified. Compare on total cost.",
+    "money_sources": [
+      "https://admissions.unc.edu/faqs/are-scholarships-and-financial-aid-available/",
+      "https://oira.unc.edu/wp-content/uploads/sites/297/2026/06/CDS_UNCCH_2025-26_20260615.pdf",
+      "https://www.moreheadcain.org/application-eligibility/"
+    ]
+  }
+}

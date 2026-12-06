@@ -1,0 +1,245 @@
+{
+  "id": "penn-state",
+  "updated": "2026-12-05",
+  "pros": [
+    {
+      "area": "cost",
+      "zh": "大一大二非本州学费44,574美元/年；按官方预算项目加总，第一年约67,000美元（未含学生费），低于私立名校。",
+      "en": "Nonresident lower-division tuition is $44,574/yr; summing official budget items gives roughly $67,000 for year one (before the student fee)."
+    },
+    {
+      "area": "academics",
+      "zh": "可通过本科学部（DUS）以未定专业入学，第一年后最多再留两个学期，期间有专职顾问帮助探索。",
+      "en": "Students can enter undecided through the Division of Undergraduate Studies (DUS) and stay up to two semesters after the first year, with dedicated advisers."
+    },
+    {
+      "area": "living",
+      "zh": "新生保证住校且必须住校；CATA的Blue Loop、White Loop、Red Link校园线路免费，校园紧凑，基本不需要车。",
+      "en": "First-years are guaranteed and required to live on campus; CATA's Blue Loop, White Loop and Red Link are fare-free and the campus is walkable."
+    },
+    {
+      "area": "campus",
+      "zh": "24/7危机热线1-877-229-6400及短信“LIONS”至741741；警方的Safe Walk学生辅警全年黄昏到黎明提供陪同步行。",
+      "en": "24/7 Penn State Crisis Line (1-877-229-6400) and text line; police-run Safe Walk escorts are available dusk to dawn, 365 days a year."
+    },
+    {
+      "area": "location",
+      "zh": "典型大学城，校园生活、社团和体育氛围浓厚，适合想要传统美国大学体验的学生。",
+      "en": "Classic college town with a big campus life, clubs and athletics, suited to students who want a traditional US college experience."
+    }
+  ],
+  "cons": [
+    {
+      "area": "money",
+      "zh": "奖学金评审以提交FAFSA为前提，招生奖学金只面向宾州居民或美国本土学生；国际生基本没有入学奖学金，也不能谈判。",
+      "en": "Scholarship review requires the FAFSA and admissions awards target PA/domestic students; internationals have essentially no entry merit aid."
+    },
+    {
+      "area": "location",
+      "zh": "地处宾州中部，较偏远；最近的中国直飞在华盛顿杜勒斯（仅国航每周2班），纽约JFK航线多但车程约4小时。",
+      "en": "Rural central PA; the nearest China nonstop is Washington Dulles (Air China, ~2x weekly); JFK has more routes but is ~4 hours away."
+    },
+    {
+      "area": "cost",
+      "zh": "大三大四学费按专业上涨：理科/IST/经济49,616美元，工程/商科52,656美元（非本州），计算机等专业后两年更贵。",
+      "en": "Upper-division nonresident tuition rises by major: $49,616 for Science/IST/Economics, $52,656 for Engineering/Business."
+    },
+    {
+      "area": "academics",
+      "zh": "热门专业有入专业（ETM）要求，部分专业名额有限；国际申请者也可能被安排到其他分校或夏季入学。",
+      "en": "Majors have entrance-to-major requirements and some have limited enrollment; applicants may be offered an alternate campus or summer start."
+    },
+    {
+      "area": "campus",
+      "zh": "规模非常大（全校超过8.3万学生），本次无法打开最新CDS核实师生比和小班比例，内向学生需主动寻求导师。",
+      "en": "Very large system (83,000+ students); we could not open the latest CDS for ratio/class-size data. Quieter students must seek out mentors."
+    }
+  ],
+  "location": {
+    "safety_zh": "学校警察（UPPS）每年发布大学园区Clery年度安全报告；提供Safe Walk陪同步行和夜间巡逻请求。本次未摘录具体犯罪数字。",
+    "safety_en": "University Police (UPPS) publish an annual Clery report for University Park and run Safe Walk escorts and night patrol requests. Crime counts not extracted.",
+    "safety_sources": [
+      "https://police.psu.edu/annual-security-reports",
+      "https://police.psu.edu/sites/police/files/2026-10/penn-state-university-park-2026a.pdf",
+      "https://police.psu.edu/safe-walk"
+    ],
+    "jan_avg_low_f": 21,
+    "jul_avg_high_f": 81,
+    "climate_sources": [
+      "https://data.rcc-acis.org/StnData?params={\"sid\":\"368449\",\"sdate\":\"2020-01\",\"edate\":\"2020-12\",\"elems\":[{\"name\":\"maxt\",\"interval\":\"mly\",\"duration\":\"mly\",\"reduce\":\"mean\",\"normal\":\"91\"},{\"name\":\"mint\",\"interval\":\"mly\",\"duration\":\"mly\",\"reduce\":\"mean\",\"normal\":\"91\"}]}"
+    ],
+    "airport": {
+      "code": "SCE",
+      "name": "State College Regional Airport",
+      "drive_minutes": 15
+    },
+    "china_flights": {
+      "nonstop_airport": "IAD",
+      "drive_minutes_to_it": 195,
+      "routes": [
+        "IAD–PEK (Air China, ~2x weekly)"
+      ],
+      "sources": [
+        "https://www.flightconnections.com/flights-from-iad-to-pek",
+        "https://www.flightconnections.com/flights-from-iad-to-hkg",
+        "https://www.flightconnections.com/flights-from-new-york-jfk"
+      ]
+    },
+    "internship_hub": {
+      "metro": "Washington DC",
+      "drive_minutes": 210
+    },
+    "hub_note_zh": "State College本地以大学为主，大型实习机会多在华盛顿、费城、匹兹堡、纽约，需要异地实习；校友网络庞大，有大型Career Days招聘会。",
+    "hub_note_en": "State College is mainly a university town; internships usually mean summers in DC, Philadelphia, Pittsburgh or NYC. Large alumni network and Career Days fairs."
+  },
+  "campus": {
+    "student_faculty_ratio": null,
+    "pct_classes_under_20": null,
+    "cds_year": null,
+    "cds_source": "https://opair.psu.edu/project/common-data-set/",
+    "housing_guarantee_years": 1,
+    "first_year_live_on_required": true,
+    "housing_zh": "被大学园区录取的新生必须住校且保证有宿舍，住宿合同随录取一起发放；高年级可申请宿舍或公寓，但未说明保证。",
+    "housing_en": "First-years admitted to University Park are required to live on campus and guaranteed housing; upper-class students may apply but no guarantee is stated.",
+    "housing_sources": [
+      "https://liveon.psu.edu/university-park/first-year-students",
+      "https://liveon.psu.edu/university-park/undergraduate-housing"
+    ],
+    "intl_pct": null,
+    "china_undergrads": null,
+    "intl_sources": [
+      "https://www.psu.edu/this-is-penn-state/facts-and-rankings"
+    ],
+    "mental_health_zh": "CAPS先电话筛查（814-863-0395），之后提供短期咨询或转介；24/7危机热线1-877-229-6400，短信“LIONS”至741741。官网未说明收费和等待时间。",
+    "mental_health_en": "CAPS starts with a phone screening (814-863-0395), then short-term care or referral; 24/7 crisis line 1-877-229-6400. Fees and wait times not stated.",
+    "mental_health_sources": [
+      "https://studentaffairs.psu.edu/counseling"
+    ],
+    "intl_support_zh": "Penn State Global负责国际学生新生说明会、签证身份维护和OPT/STEM OPT咨询（按I-20上的CIP代码判断资格）。",
+    "intl_support_en": "Penn State Global runs International Student Orientation, immigration-status advising and OPT/STEM OPT guidance (eligibility by the I-20 CIP code).",
+    "vibe_zh": "超大型公立大学，传统大学城氛围、体育文化强；资源多但容易“淹没”，需要主动利用顾问、小型学习社区和社团。",
+    "vibe_en": "Very large public university with strong college-town and sports culture; plenty of resources but easy to get lost without using advisers and small communities."
+  },
+  "living": {
+    "car_needed": "no",
+    "transit_zh": "CATA公交的Blue Loop、White Loop、Red Link为免费线路；夜间可呼叫Safe Walk（814-865-9255）陪同步行，非接送车。",
+    "transit_en": "CATA's Blue Loop, White Loop and Red Link are fare-free; Safe Walk (814-865-9255) provides night walking escorts, not rides.",
+    "night_safe_ride": false,
+    "asian_grocery_zh": "本次未能从打开的来源核实State College亚洲超市的名称和位置，建议入学前向中国学生学者联合会等确认。",
+    "asian_grocery_en": "We could not verify specific Asian grocery stores in State College from a source we opened; check with student groups before arrival.",
+    "health_insurance_usd": 4365,
+    "health_zh": "国际生须有合格保险，未在9月1日前豁免将自动加入学校SHIP；2026-27本科生本人年费4,365美元（比上年涨747美元）。",
+    "health_en": "International students without an approved waiver by Sept 1 are auto-enrolled in SHIP; the 2026-27 undergraduate rate is $4,365 (up $747).",
+    "living_sources": [
+      "https://www.catabus.com/",
+      "https://police.psu.edu/safe-walk",
+      "https://www.psu.edu/news/student-affairs/story/rates-announced-2026-27-student-health-insurance-plan"
+    ]
+  },
+  "cost": {
+    "coa_total_usd": 67076,
+    "coa_year": "2026-27",
+    "summer_housing_zh": "住宿部有夏季住宿合同（例如夏季入学学生会有单独的夏季合同），寒暑假留宿需额外付费；本次未核实具体价格。",
+    "summer_housing_en": "LiveOn offers summer housing contracts (summer admits get a separate one) and paid break housing; we did not verify summer rates.",
+    "cost_zh": "第一年预算按官方数字加总：学费44,574+餐费6,580+住宿9,276+教材1,290+交通2,244+杂项3,112美元，另加学生费和保险。大学城生活成本较低。",
+    "cost_en": "Sum of official items: tuition $44,574, food $6,580, housing $9,276, books $1,290, transport $2,244, misc $3,112; add student fee and insurance.",
+    "cost_sources": [
+      "https://tuition.psu.edu/rates-effective-2026-fall-semester",
+      "https://www.psu.edu/costs-aid/costs-of-attendance",
+      "https://liveon.psu.edu/university-park/first-year-students"
+    ]
+  },
+  "academics": {
+    "majors": {
+      "cs": {
+        "offered": true,
+        "name": "Computer Science (BS)",
+        "stem_opt": true,
+        "entry": "gpa-gate",
+        "zh": "属工程学院，入专业（ETM）需修满29-55个PSU学分且累计GPA≥3.20；大三大四按工程学费52,656美元/年。计算机类CIP 11.07在STEM名单，PSU代码以I-20为准。",
+        "en": "College of Engineering; entrance-to-major needs 29-55 PSU credits and 3.20 cumulative GPA; upper-division tuition $52,656/yr. CIP 11.07 is STEM-listed; confirm on I-20."
+      },
+      "stats_ds": {
+        "offered": true,
+        "name": "Statistics (BS); Data Sciences (BS)",
+        "stem_opt": null,
+        "entry": null,
+        "zh": "有统计学和数据科学本科；统计（27.05）和数据科学（30.70）类CIP在STEM名单上，但本次无法打开学校目录核实具体代码和入专业要求。",
+        "en": "Statistics and Data Sciences BS exist; statistics/data science CIPs are STEM-listed, but we could not open the Bulletin to confirm codes or ETM rules."
+      },
+      "cogsci": {
+        "offered": false,
+        "name": null,
+        "stem_opt": null,
+        "entry": null,
+        "zh": "我们没有找到大学园区的认知科学本科专业（未能打开学校目录全面核实）；可考虑心理学加统计/数据科学。",
+        "en": "We found no cognitive science bachelor's at University Park (Bulletin could not be opened to fully confirm); psychology plus stats/data is an alternative."
+      },
+      "psych": {
+        "offered": true,
+        "name": "Psychology (BA/BS)",
+        "stem_opt": null,
+        "entry": null,
+        "zh": "文理学院心理学。STEM OPT取决于CIP：一般心理学42.0101不在名单上，本次未核实Penn State的代码。",
+        "en": "Liberal Arts psychology. STEM OPT depends on CIP: general psychology (42.0101) is not STEM-listed; Penn State's code was not verified."
+      },
+      "comm": {
+        "offered": true,
+        "name": "Communication programs (Bellisario College of Communications)",
+        "stem_opt": false,
+        "entry": null,
+        "zh": "传播学院开设多个传播类专业；传播类CIP（09.01/09.04）不在STEM名单，只有12个月OPT。入专业要求未核实。",
+        "en": "Bellisario College offers several communication majors; communication CIPs (09.01/09.04) are not STEM-listed. Entry rules not verified."
+      },
+      "econ": {
+        "offered": true,
+        "name": "Economics (BS)",
+        "stem_opt": null,
+        "entry": null,
+        "zh": "经济学大三大四按理科档学费（49,616美元）。一般经济学45.0601不在STEM名单，本次未核实Penn State的代码。",
+        "en": "Upper-division Economics is charged the Science tier ($49,616). General economics (45.0601) is not STEM-listed; PSU's code not verified."
+      }
+    },
+    "undeclared_ok": true,
+    "declare_by_zh": "DUS学生在第一年后最多再留两个学期（约大二结束）",
+    "declare_by_en": "DUS students may stay up to two semesters after the first year (about end of sophomore year)",
+    "switch_zh": "转专业前须与顾问面谈，并在What-If报告中核对目标专业的入专业要求；部分专业名额有限，有单独申请日期。",
+    "switch_en": "Students meet an adviser and check the target major's entrance requirements in a What-If report; some programs have limited enrollment.",
+    "large_intro_classes_zh": "作为超大型大学，入门课常为大讲座；本次未能取得CDS班级规模数据。",
+    "large_intro_classes_en": "As a very large university, intro courses are often big lectures; we could not obtain CDS class-size data.",
+    "academics_sources": [
+      "https://dus.psu.edu/frequently-asked-questions",
+      "https://dus.psu.edu/change-major-dus",
+      "https://tuition.psu.edu/rates-effective-2026-fall-semester",
+      "https://global.psu.edu/landing/stem-extension-opt",
+      "https://www.ice.gov/doclib/sevis/pdf/stemList2024.pdf",
+      "https://advising.engr.psu.edu/advising/entrance-to-major/new-reenrolling-summer-2020-or-later.aspx"
+    ]
+  },
+  "outcomes": {
+    "has_coop": false,
+    "internship_zh": "职业服务中心提供职业咨询、简历辅导、秋季Career Days和春季招聘日等大型招聘会。本次未找到学校公开的首去向报告。",
+    "internship_en": "Career Services offers counseling, résumé help and large fairs such as Fall Career Days and Spring Career Day. We found no published first-destination report.",
+    "top_employers": [],
+    "median_salary_usd": null,
+    "accelerated_masters": null,
+    "grad_school_zh": "职业服务中心有读研规划资源；本次未核实本硕连读项目。",
+    "grad_school_en": "Career Services has graduate-school planning resources; accelerated bachelor's/master's options were not verified.",
+    "outcomes_sources": [
+      "https://studentaffairs.psu.edu/career"
+    ]
+  },
+  "money": {
+    "merit_for_intl": "none",
+    "merit_zh": "学校奖学金评审以提交FAFSA为前提（国际生不能提交），招生办奖学金面向宾州居民或美国本土学生；一般奖学金每年1,500–5,000美元。",
+    "merit_en": "Scholarship review requires the FAFSA (unavailable to internationals) and admissions awards target PA/domestic students; typical awards are $1,500–5,000/yr.",
+    "need_aid_for_intl": "none",
+    "ed_zh": "没有ED，只有不绑定的EA（11月1日），之后滚动录取；大学园区越晚越难进，可能被安排到其他分校或夏季入学。",
+    "ed_en": "No Early Decision; non-binding Early Action (Nov 1), then rolling review. University Park gets harder later; alternate campus or summer start may be offered.",
+    "money_sources": [
+      "https://www.psu.edu/costs-aid/types-of-aid/scholarships",
+      "https://www.psu.edu/resources/international-students/deadlines",
+      "https://www.psu.edu/resources/international-students/steps-to-apply"
+    ]
+  }
+}

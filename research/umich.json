@@ -1,0 +1,260 @@
+{
+  "id": "umich",
+  "updated": "2026-12-03",
+  "pros": [
+    {
+      "area": "academics",
+      "zh": "认知科学、统计、数据科学、心理学（实验心理CIP，属STEM）都在LSA内，可先不定专业，入学后再申报。",
+      "en": "Cognitive science, statistics, data science and psychology all sit in LSA and can be declared after enrolling; psych is coded as a STEM CIP."
+    },
+    {
+      "area": "outcomes",
+      "zh": "LSA毕业生雇主包括Amazon、Meta、Google、Microsoft、摩根大通、Capital One等；LSA机会中心2021–25年发放超440万美元实习奖学金。",
+      "en": "LSA grads go to Amazon, Meta, Google, Microsoft, JPMorgan, Capital One etc.; the LSA Opportunity Hub gave $4.4M+ in internship scholarships (2021–25)."
+    },
+    {
+      "area": "location",
+      "zh": "底特律机场（DTW）有达美每日直飞上海浦东，回国方便。",
+      "en": "Detroit (DTW) has a daily Delta nonstop to Shanghai Pudong, so trips home are easy."
+    },
+    {
+      "area": "living",
+      "zh": "校车免费，持MCard可免费坐市公交TheRide；有夜间Lyft补贴和校内夜班车，不需要车。",
+      "en": "Free campus buses, free city buses (TheRide) with an MCard, plus late-night Lyft discounts and night buses; no car needed."
+    },
+    {
+      "area": "campus",
+      "zh": "心理咨询等大部分校医服务对学生免费，工作日有当天值班咨询师。",
+      "en": "Most health and counseling services are free to students, and a counselor on duty is available on weekdays."
+    }
+  ],
+  "cons": [
+    {
+      "area": "cost",
+      "zh": "2026-27外州/国际生LSA低年级总费用约88,394美元，高年级约93,096美元，在公立大学里很贵。",
+      "en": "2026-27 out-of-state/international LSA cost is about $88,394 (lower division) and $93,096 (upper division), very high for a public."
+    },
+    {
+      "area": "money",
+      "zh": "国际本科生基本拿不到助学金或奖学金，官方说可用资金“非常有限”，要按全额自费准备。",
+      "en": "International undergrads get almost no aid; U-M says scholarship funding is 'limited'. Plan to pay the full cost."
+    },
+    {
+      "area": "academics",
+      "zh": "计算机专业2023年起有选拔：须在申请时获“提前选拔”或入学后以Enrolled Discoverer身份申请，不能保证转入。",
+      "en": "CS is selective since Fall 2023: you need advance selection at application or must apply later as an 'Enrolled Discoverer'. No guarantee."
+    },
+    {
+      "area": "campus",
+      "zh": "本科生约3.5万人，很多入门课是百人以上大课，不主动找教授和助教很难被“看见”。",
+      "en": "About 35,000 undergrads and many 100+ intro lectures; quiet students must actively seek out professors and GSIs."
+    },
+    {
+      "area": "location",
+      "zh": "冬天冷，1月平均最低温约16°F（约-9°C）；大二起校内住宿不保证。",
+      "en": "Cold winters (January average low about 16°F) and no guaranteed on-campus housing after first year."
+    }
+  ],
+  "location": {
+    "safety_zh": "安娜堡是大学城，整体相对安全；学校按Clery法案发布年度安全与消防报告（2026版9月30日发布）。夜间可用校内夜班车和Lyft夜间补贴。",
+    "safety_en": "Ann Arbor is a generally safe college town. U-M publishes a Clery security report (2026 edition out Sept 30); night buses and Lyft discounts help after dark.",
+    "safety_sources": [
+      "https://dpss.umich.edu/reports-and-data/annual-security-and-fire-safety-report/",
+      "https://api2.dpss.umich.edu/news-and-alerts/news/annual-security-and-fire-safety-report-available",
+      "https://ltp.umich.edu/transportation-alternatives/night-owl-rides-by-lyft/"
+    ],
+    "jan_avg_low_f": 16,
+    "jul_avg_high_f": 84,
+    "climate_sources": [
+      "https://data.rcc-acis.org/StnData?params=%7b%22sid%22%3a%22USC00200230%22%2c%22sdate%22%3a%222010-01%22%2c%22edate%22%3a%222010-12%22%2c%22elems%22%3a%5b%7b%22name%22%3a%22maxt%22%2c%22interval%22%3a%22mly%22%2c%22duration%22%3a%22mly%22%2c%22reduce%22%3a%22mean%22%2c%22normal%22%3a%221%22%7d%2c%7b%22name%22%3a%22mint%22%2c%22interval%22%3a%22mly%22%2c%22duration%22%3a%22mly%22%2c%22reduce%22%3a%22mean%22%2c%22normal%22%3a%221%22%7d%5d%7d"
+    ],
+    "airport": {
+      "code": "DTW",
+      "name": "Detroit Metropolitan Wayne County Airport",
+      "drive_minutes": 30
+    },
+    "china_flights": {
+      "nonstop_airport": "DTW",
+      "drive_minutes_to_it": 30,
+      "routes": [
+        "DTW–PVG (Delta, daily)"
+      ],
+      "sources": [
+        "https://news.delta.com/delta-to-optimize-china-us-services-to-deliver-more-premium-and-convenient-travel-experience-SC.md"
+      ]
+    },
+    "internship_hub": {
+      "metro": "Chicago",
+      "drive_minutes": 240
+    },
+    "hub_note_zh": "离芝加哥约4小时车程；底特律本地有福特、Ally等雇主。LSA毕业生最多去纽约、安娜堡、芝加哥、底特律和旧金山。",
+    "hub_note_en": "About 4 hours' drive to Chicago; Detroit has employers like Ford and Ally. LSA grads cluster in NYC, Ann Arbor, Chicago, Detroit and San Francisco."
+  },
+  "campus": {
+    "student_faculty_ratio": 15,
+    "pct_classes_under_20": 0.51,
+    "cds_year": "2025-26",
+    "cds_source": "https://obp.umich.edu/wp-content/uploads/pubdata/cds/cds_2025-26_umaa.pdf",
+    "housing_guarantee_years": 1,
+    "first_year_live_on_required": false,
+    "housing_zh": "不强制住校，但约97%新生住校内；学校优先为新生留房。大二起需参加“返校住户”抽签，不保证有房，很多人搬到校外。",
+    "housing_en": "Not required, but ~97% of first-years live on campus and they get priority. Later years use a returning-resident process with no guarantee.",
+    "housing_sources": [
+      "https://kb.housing.umich.edu/hc/en-us/articles/360018569872-Are-students-required-to-live-on-campus",
+      "https://kb.housing.umich.edu/hc/en-us/articles/23871438501133-Returning-Resident-Housing-FAQ"
+    ],
+    "intl_pct": 0.071,
+    "china_undergrads": null,
+    "intl_sources": [
+      "https://obp.umich.edu/wp-content/uploads/pubdata/cds/cds_2025-26_umaa.pdf",
+      "https://internationalcenter.umich.edu/sites/default/files/info/2026_Annual_Report.pdf"
+    ],
+    "mental_health_zh": "校医院与CAPS合并为UHC，大部分服务免费、不走保险；工作日有当天值班咨询师。紧急情况可拨988或U-M精神科急诊。",
+    "mental_health_en": "UHC (health service + CAPS) is mostly free and not billed to insurance. Weekday counselor-on-duty for same-day needs; 988 and U-M psych ER for crises.",
+    "mental_health_sources": [
+      "https://uhc.umich.edu/"
+    ],
+    "intl_support_zh": "国际中心负责签证和保险；2026年全校来自中国的学生（含研究生）共3,336人，中国学生社群很大。本科生中国人数未单独公布。",
+    "intl_support_en": "The International Center handles visas and insurance. In 2026 there were 3,336 students from China (all levels); undergrad-only China count isn't published.",
+    "vibe_zh": "规模很大、氛围活跃，资源多但要自己争取。安静的学生可通过小班研讨、Michigan Learning Communities和办公时间获得关注。",
+    "vibe_en": "Huge and energetic: many resources, but you must reach for them. Quiet students can find attention via seminars, learning communities, office hours."
+  },
+  "living": {
+    "car_needed": "no",
+    "transit_zh": "蓝色校车免费；持MCard免费乘坐TheRide市公交；Night Owl Lyft夜间（晚8点至早7点）每次减4美元。",
+    "transit_en": "Free Blue Buses; free AAATA TheRide with an MCard; Night Owl Rides by Lyft give $4 off rides 8pm–7am in the campus area.",
+    "night_safe_ride": true,
+    "asian_grocery_zh": "市中心有小型亚洲超市Kanbu Asian Mart（步行可达）；较大的华兴（Hua Xing）中国超市可坐4路公交约20–30分钟。附近没有H Mart。",
+    "asian_grocery_en": "Kanbu Asian Mart is walkable downtown; the larger Hua Xing Chinese market is a 20–30 min ride on bus Route 4. No H Mart in Ann Arbor.",
+    "health_insurance_usd": 3705,
+    "health_zh": "国际生必须买学校国际学生保险（BCN），2026-27每月308.72美元，约合每年3,705美元；有可比保险可申请豁免。UHC在校内，多数服务免费。",
+    "health_en": "International students must buy the U-M international plan (BCN): $308.72/month for 2026-27, about $3,705/year, unless waived. UHC is on campus and mostly free.",
+    "living_sources": [
+      "https://ltp.umich.edu/transportation-alternatives/night-owl-rides-by-lyft/",
+      "https://ltp.umich.edu/transit/after-hours",
+      "https://mbc.studentlife.umich.edu/2026/03/26/grocery-shopping-in-ann-arbor-without-a-car/",
+      "https://internationalcenter.umich.edu/resources/healthins/coverage-and-rates",
+      "https://uhc.umich.edu/"
+    ]
+  },
+  "cost": {
+    "coa_total_usd": 88394,
+    "coa_year": "2026-27",
+    "summer_housing_zh": "官方有春夏学期（5–8月）预算，生活费约8,610美元；校内暑期住宿是否开放给国际生本次未核实。",
+    "summer_housing_en": "The official May–Aug budget lists $8,610 for living costs; whether on-campus summer housing is open to international students wasn't verified.",
+    "cost_zh": "总费用以LSA为准，高年级（55学分以上）学费更高，总额约93,096美元。安娜堡租房偏贵，但比纽约、波士顿便宜。2025-26 CDS另列国际生必交费约1,000美元。",
+    "cost_en": "LSA-based budget; upper division (55+ credits) is ~$93,096. Ann Arbor rent is high for the Midwest. The 2025-26 CDS lists an extra ~$1,000 international fee.",
+    "cost_sources": [
+      "https://finaid.umich.edu/getting-started/estimating-costs",
+      "https://obp.umich.edu/wp-content/uploads/pubdata/cds/cds_2025-26_umaa.pdf"
+    ]
+  },
+  "academics": {
+    "majors": {
+      "cs": {
+        "offered": true,
+        "name": "Computer Science (BS in LSA; BSE in Engineering)",
+        "stem_opt": true,
+        "entry": "competitive",
+        "zh": "实力很强。2023年起有名额限制：须申请时获提前选拔，或入学后申请；仍需满足学院申报要求。",
+        "en": "Very strong. Capped since Fall 2023: get advance selection when applying or apply later as an enrolled student; college requirements still apply."
+      },
+      "stats_ds": {
+        "offered": true,
+        "name": "Statistics (BS) / Data Science (BS, LSA)",
+        "stem_opt": true,
+        "entry": "open",
+        "zh": "统计和数据科学均由统计系在LSA管理，无单独申请，修完先修课（编程、微积分等）即可申报。",
+        "en": "Both run by LSA Statistics; no separate application. Declare after the prerequisites (programming, calculus, etc.)."
+      },
+      "cogsci": {
+        "offered": true,
+        "name": "Cognitive Science (Weinberg Institute, LSA)",
+        "stem_opt": true,
+        "entry": "open",
+        "zh": "有四个方向可选；修完入门课COGSCI 200后找认知科学顾问申报。CIP为认知科学30.2501，属STEM。",
+        "en": "Four tracks. Take the gateway COGSCI 200, then declare with a CogSci advisor. CIP 30.2501 (STEM)."
+      },
+      "psych": {
+        "offered": true,
+        "name": "Psychology / Biopsychology, Cognition & Neuroscience",
+        "stem_opt": true,
+        "entry": "open",
+        "zh": "IPEDS把心理学列为实验心理学（42.2704）、BCN为行为神经科学，均在STEM清单上。按你I-20上的CIP为准。",
+        "en": "IPEDS lists psychology as Experimental Psychology (42.2704) and BCN as Behavioral Neuroscience, both on the STEM list. Your I-20 CIP is what counts."
+      },
+      "comm": {
+        "offered": true,
+        "name": "Communication and Media (BA)",
+        "stem_opt": false,
+        "entry": "open",
+        "zh": "参加信息说明会并修完COMM 101/102后申报。CIP为09.0199，不在STEM清单，OPT只有1年。",
+        "en": "Attend an info session and finish COMM 101/102 to declare. CIP 09.0199 is not STEM, so OPT is 1 year."
+      },
+      "econ": {
+        "offered": true,
+        "name": "Economics (BA)",
+        "stem_opt": false,
+        "entry": "gpa-gate",
+        "zh": "须修完先修课并达到成绩要求，且已修经济课GPA不低于2.0。IPEDS列为经济学一般（45.0601），非STEM。",
+        "en": "Prereqs with required grades and a 2.0+ GPA in economics courses. IPEDS lists Economics, General (45.0601), not STEM."
+      }
+    },
+    "undeclared_ok": true,
+    "declare_by_zh": "通常大二下学期；招生材料称最晚可到大三",
+    "declare_by_en": "Normally second term of sophomore year; admissions says up to junior year",
+    "switch_zh": "LSA内部换专业相对容易（满足先修课即可），计算机除外。转到工程、商学院等其他学院需另行申请。",
+    "switch_en": "Switching within LSA is fairly easy once prereqs are done (except CS). Moving to Engineering, Ross, etc. requires an internal application.",
+    "large_intro_classes_zh": "2025年秋本科课程中349个班超过100人，约51%的班少于20人；大课配有小组讨论课。",
+    "large_intro_classes_en": "In Fall 2025, 349 undergrad sections had 100+ students and about 51% had under 20; big lectures have discussion sections.",
+    "academics_sources": [
+      "https://cse.engin.umich.edu/academics/undergraduate/admissions/cs-for-current-u-m-students",
+      "https://prod.lsa.umich.edu/content/dam/stats-assets/StatsPDF/Data%20Science%20Program%20Guide%20(Effective%20for%20declarations%20WN%2024%27or%20later)1.pdf",
+      "https://prod.lsa.umich.edu/weinberginstitute/undergraduates/prospective-students.html",
+      "https://prod.lsa.umich.edu/comm/undergraduates/major/major-declaration.html",
+      "https://prod.lsa.umich.edu/econ/undergraduates/requirements-for-the-major-and-minor.html",
+      "https://prod.lsa.umich.edu/lsa/academics/lsa-requirements/majors.html",
+      "https://nces.ed.gov/collegenavigator/?id=170976#programs",
+      "https://www.ice.gov/doclib/sevis/pdf/stemList2024.pdf",
+      "https://obp.umich.edu/wp-content/uploads/pubdata/cds/cds_2025-26_umaa.pdf"
+    ]
+  },
+  "outcomes": {
+    "has_coop": false,
+    "internship_zh": "LSA机会中心提供实习辅导和带薪实习奖学金，还有实习小组项目。2025届LSA毕业生78%以上已就业或读研，主要行业为金融、医疗、科技、咨询。",
+    "internship_en": "LSA Opportunity Hub: coaching, internship scholarships, Intern Cohort. 78%+ of 2025 LSA grads employed or in grad school; finance, health, tech lead.",
+    "top_employers": [
+      "Michigan Medicine",
+      "University of Michigan",
+      "Amazon/AWS",
+      "Epic",
+      "EY",
+      "JPMorgan Chase",
+      "Meta",
+      "Capital One",
+      "Bank of America",
+      "Microsoft",
+      "Google",
+      "Deloitte"
+    ],
+    "median_salary_usd": null,
+    "accelerated_masters": null,
+    "grad_school_zh": "研究型大学，本科生参与科研机会多。本次未核实本硕连读（SUGS）的具体项目和条件；薪资中位数未在LSA报告中公布。",
+    "grad_school_en": "Major research university with many undergrad research options. Accelerated BS/MS details weren't verified this time; the LSA report gives no median salary.",
+    "outcomes_sources": [
+      "https://prod.lsa.umich.edu/opportunityhub/about-us/Defining-Our-Impact/hub-impact-report.html"
+    ]
+  },
+  "money": {
+    "merit_for_intl": "limited",
+    "merit_zh": "官方：国际生没有联邦资助、奖学金“有限”，各学院给国际本科生的经费“非常有限”。奖学金审核无需另行申请。按全额自费准备。",
+    "merit_en": "Official: no federal aid and 'limited' scholarships for internationals; units have 'very limited' funds for international undergrads. No extra application.",
+    "need_aid_for_intl": "limited",
+    "ed_zh": "本次未核实申请轮次。由于国际生几乎拿不到资助，各校资助对比意义不大，主要比较总费用。",
+    "ed_en": "Application rounds weren't verified this time. Because international aid is minimal, compare schools mainly on total cost rather than aid offers.",
+    "money_sources": [
+      "https://finaid.umich.edu/apply-aid/international-students",
+      "https://obp.umich.edu/wp-content/uploads/pubdata/cds/cds_2025-26_umaa.pdf"
+    ]
+  }
+}

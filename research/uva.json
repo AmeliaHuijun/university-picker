@@ -1,0 +1,241 @@
+{
+  "id": "uva",
+  "updated": "2026-12-03",
+  "pros": [
+    {
+      "area": "academics",
+      "zh": "经济学在IPEDS中按“计量与数量经济学”（45.0603）编码，属STEM，可获3年OPT，这在经济学专业中少见。",
+      "en": "Economics is coded as Econometrics & Quantitative Economics (45.0603) in IPEDS, a STEM CIP with 3-year OPT. That's unusual for econ."
+    },
+    {
+      "area": "campus",
+      "zh": "所有新生必须住校；约44%的本科班少于20人，比很多大型公立大学更容易被老师认识。",
+      "en": "All first-years live on Grounds, and about 44% of undergrad sections have under 20 students, more personal than many big publics."
+    },
+    {
+      "area": "academics",
+      "zh": "数据科学学院有STEM认证的数据科学本科（BSDS），适合想做数据方向的学生；但需大一春季申请。",
+      "en": "The School of Data Science offers a STEM-designated BS in Data Science, a good fit for data interests, though you apply in spring of first year."
+    },
+    {
+      "area": "location",
+      "zh": "距华盛顿特区约2.5小时车程，政府、咨询、金融和科技实习机会多；杜勒斯机场有国航直飞北京。",
+      "en": "About 2.5 hours from Washington DC (government, consulting, finance and tech internships); Dulles has an Air China nonstop to Beijing."
+    },
+    {
+      "area": "campus",
+      "zh": "心理咨询资源充足：CAPS 2025年约2万人次，并有TimelyCare 24小时免费线上咨询。",
+      "en": "Strong mental health access: about 20,000 CAPS visits in 2025, plus free 24/7 TimelyCare virtual counseling."
+    }
+  ],
+  "cons": [
+    {
+      "area": "money",
+      "zh": "招生办明确：外国学生没有奖学金或贷款（联合世界书院学生除外）。唯一现实的奖学金是需学校提名的Jefferson奖学金。",
+      "en": "Admissions says no scholarships or loans for foreign nationals (UWC grads excepted). The realistic merit route is the nomination-only Jefferson Scholarship."
+    },
+    {
+      "area": "cost",
+      "zh": "2026-27文理学院非弗州新生总费用约83,286–84,976美元，大三大四更高；工程和数据科学学院高年级可达9.5万–9.9万美元。",
+      "en": "2026-27 Arts & Sciences first-year non-Virginian cost is ~$83,286–84,976 and rises later; Engineering and upper-level Data Science run ~$95–99k."
+    },
+    {
+      "area": "location",
+      "zh": "夏洛茨维尔是小城，生活设施和亚洲超市有限（本次未核实具体店铺）；最近的中国直飞要开车约2小时去杜勒斯，且每周仅两班。",
+      "en": "Small city with limited amenities; Asian grocery options unverified. Nearest China nonstop is ~2 hours away at Dulles, only twice weekly."
+    },
+    {
+      "area": "campus",
+      "zh": "国际本科生仅约5%，比例低；大二起校内住宿不保证，很多学生搬到校外。",
+      "en": "International students are only about 5% of undergrads, and on-Grounds housing isn't guaranteed after first year."
+    }
+  ],
+  "location": {
+    "safety_zh": "夏洛茨维尔是大学城，整体相对平静。学校按Clery法案发布年度安全报告；夜间有UTS夜间线路Night Pilot和免费按需接送UVA Ride，校内有蓝灯紧急电话。",
+    "safety_en": "Fairly calm college town. UVA publishes a Clery Annual Security Report; at night there's the Night Pilot route, free on-demand UVA Ride and blue-light phones.",
+    "safety_sources": [
+      "https://admission.virginia.edu/admission/deadlines-instructions",
+      "https://parking.virginia.edu/uvaride"
+    ],
+    "jan_avg_low_f": 28,
+    "jul_avg_high_f": 87,
+    "climate_sources": [
+      "https://data.rcc-acis.org/StnData?params=%7b%22sid%22%3a%22USC00441593%22%2c%22sdate%22%3a%222010-01%22%2c%22edate%22%3a%222010-12%22%2c%22elems%22%3a%5b%7b%22name%22%3a%22maxt%22%2c%22interval%22%3a%22mly%22%2c%22duration%22%3a%22mly%22%2c%22reduce%22%3a%22mean%22%2c%22normal%22%3a%221%22%7d%2c%7b%22name%22%3a%22mint%22%2c%22interval%22%3a%22mly%22%2c%22duration%22%3a%22mly%22%2c%22reduce%22%3a%22mean%22%2c%22normal%22%3a%221%22%7d%5d%7d"
+    ],
+    "airport": {
+      "code": "CHO",
+      "name": "Charlottesville-Albemarle Airport",
+      "drive_minutes": 15
+    },
+    "china_flights": {
+      "nonstop_airport": "IAD",
+      "drive_minutes_to_it": 120,
+      "routes": [
+        "IAD–PEK (Air China, 2x weekly)"
+      ],
+      "sources": [
+        "https://www.flydulles.com/newnonstops2026"
+      ]
+    },
+    "internship_hub": {
+      "metro": "Washington DC",
+      "drive_minutes": 150
+    },
+    "hub_note_zh": "华盛顿特区约2.5小时车程，适合政策、咨询、数据分析类实习；北弗吉尼亚有大量科技公司。",
+    "hub_note_en": "DC is about 2.5 hours away, good for policy, consulting and data-analytics internships; Northern Virginia has a large tech sector."
+  },
+  "campus": {
+    "student_faculty_ratio": 14,
+    "pct_classes_under_20": 0.44,
+    "cds_year": "2025-26",
+    "cds_source": "https://ira.virginia.edu/common-data-set/common-data-set-2025-2026",
+    "housing_guarantee_years": 1,
+    "first_year_live_on_required": true,
+    "housing_zh": "所有新生必须住校内（Grounds），宿舍随机分配，可选住宿学院等社区。高年级住宿不保证，按截止日期申请通常能拿到。",
+    "housing_en": "All first-years must live on Grounds (random assignment). Upperclass housing isn't guaranteed but is generally available by the priority deadline.",
+    "housing_sources": [
+      "https://housing.virginia.edu/first-year-faq",
+      "https://housing.virginia.edu/upperclass-faq"
+    ],
+    "intl_pct": 0.05,
+    "china_undergrads": null,
+    "intl_sources": [
+      "https://ira.virginia.edu/common-data-set/common-data-set-2025-2026",
+      "https://qlksnpn-apprd01.eservices.virginia.edu/extensions/CDS_SectionB/CDS_SectionB.html",
+      "https://admission.virginia.edu/i-am/international"
+    ],
+    "mental_health_zh": "CAPS提供个体和团体治疗、部分学院驻点咨询师和精神科；有现场紧急接待和24小时电话。TimelyCare提供24/7免费线上咨询。",
+    "mental_health_en": "CAPS offers individual/group therapy, embedded counselors and psychiatry, with walk-in crisis care and 24/7 phone help. TimelyCare adds free 24/7 video care.",
+    "mental_health_sources": [
+      "https://mentalhealthservices.studenthealth.virginia.edu/"
+    ],
+    "intl_support_zh": "国际学生与学者项目（ISSP）处理签证和I-20。2025年秋本科学位生中非美籍学生872人；中国学生人数未公布。",
+    "intl_support_en": "International Studies & Scholars Program (ISSP) handles visas and I-20s. Fall 2025 had 872 nonresident degree-seeking undergrads; China count isn't published.",
+    "vibe_zh": "中大型公立名校，荣誉制度和学生自治传统浓厚。小班比例较高，但国际生少，需主动融入；安静学生可通过住宿学院和小研讨课获得关注。",
+    "vibe_en": "Mid-to-large public with strong honor-code and self-governance traditions. Decent share of small classes, but few internationals; you'll need to reach out."
+  },
+  "living": {
+    "car_needed": "helpful",
+    "transit_zh": "大学UTS校车覆盖校园；深夜有Night Pilot线路和免费按需班车UVA Ride（50多个站点，用TransLoc预约）。去购物和机场有车更方便。",
+    "transit_en": "UTS buses cover Grounds; late at night there's the Night Pilot route and free on-demand UVA Ride (50+ stops via TransLoc). A car helps for errands and airports.",
+    "night_safe_ride": true,
+    "asian_grocery_zh": "本次未能从官方来源核实夏洛茨维尔的亚洲超市；城市较小，大型中国/韩国超市选择可能有限。",
+    "asian_grocery_en": "Asian grocery options in Charlottesville couldn't be verified from an official source; as a small city, large Chinese/Korean supermarkets may be limited.",
+    "health_insurance_usd": 4220,
+    "health_zh": "交综合费的学生必须有不低于学校计划的保险，否则自动参保；2026-27学校学生保险年费4,220美元（不含在上面的总费用里）。",
+    "health_en": "Students must have insurance comparable to the UVA plan or are auto-enrolled; the 2026-27 plan is $4,220/year (not included in the COA above).",
+    "living_sources": [
+      "https://parking.virginia.edu/uvaride",
+      "https://sfs.virginia.edu/financial-aid-new-applicants/financial-aid-basics/estimated-undergraduate-cost-attendance-2026-2027"
+    ]
+  },
+  "cost": {
+    "coa_total_usd": 84976,
+    "coa_year": "2026-27",
+    "summer_housing_zh": "暑期有少量宿舍开放给修暑期课程的学生；费用本次未核实。",
+    "summer_housing_en": "A small number of residence halls stay open for students in Summer Session classes; cost wasn't verified.",
+    "cost_zh": "文理学院非弗州新生：学费57,432+杂费4,622+住宿、餐饮、书本、个人及路费（路费按地区550–2,240）。大三起学费升至60,656。当地生活成本中等。",
+    "cost_en": "Arts & Sciences first-year non-Virginian: $57,432 tuition + $4,622 fees + living costs (travel $550–2,240 by region). Tuition rises to $60,656 in years 3–4.",
+    "cost_sources": [
+      "https://sfs.virginia.edu/financial-aid-new-applicants/financial-aid-basics/estimated-undergraduate-cost-attendance-2026-2027",
+      "https://housing.virginia.edu/summer-resident-advisors"
+    ]
+  },
+  "academics": {
+    "majors": {
+      "cs": {
+        "offered": true,
+        "name": "Computer Science (BA in College; BS in Engineering)",
+        "stem_opt": true,
+        "entry": "open",
+        "zh": "文理学院的计算机BA据系里说明无名额上限，修完先修课填表申报；BS需在工程学院。CIP 11.0101，属STEM。",
+        "en": "The College's CS BA reportedly has no caps; declare by form after prereqs. The BS is in Engineering. CIP 11.0101 (STEM)."
+      },
+      "stats_ds": {
+        "offered": true,
+        "name": "Statistics (BA) / Data Science (BS, School of Data Science)",
+        "stem_opt": true,
+        "entry": null,
+        "zh": "统计BA为STEM（27.0501），申报要求本次未核实。数据科学BS须大一春季申请，整体评审，有拒绝和候补，属STEM。",
+        "en": "Statistics BA is STEM (27.0501); declaration rules not verified. Data Science BS needs a holistic spring-of-first-year application and is STEM."
+      },
+      "cogsci": {
+        "offered": true,
+        "name": "Cognitive Science (BA)",
+        "stem_opt": false,
+        "entry": "gpa-gate",
+        "zh": "须两门不同领域的COGS课成绩C+以上，专业内GPA至少2.0。IPEDS列为“跨学科-其他”（30.9999），不在STEM清单。",
+        "en": "Two approved COGS courses (C+ or better) from different areas and a 2.0 in-major GPA. IPEDS codes it 30.9999, not on the STEM list."
+      },
+      "psych": {
+        "offered": true,
+        "name": "Psychology (BA)",
+        "stem_opt": false,
+        "entry": null,
+        "zh": "IPEDS列为心理学一般（42.0101），不在STEM清单；另有行为神经科学专业。申报要求本次未核实。",
+        "en": "IPEDS codes it Psychology, General (42.0101), not STEM; a separate Behavioral Neuroscience major exists. Declaration rules weren't verified."
+      },
+      "comm": {
+        "offered": true,
+        "name": "Media Studies (BA)",
+        "stem_opt": false,
+        "entry": "gpa-gate",
+        "zh": "无传播学，最接近的是媒体研究：须修完MDST 2000等课程且成绩C+以上、总GPA 2.0以上，在第5学期前的8月15日前申报。",
+        "en": "No Communication major; Media Studies is closest. Needs MDST 2000 plus one more course at C+ or better and a 2.0 GPA; declare by Aug 15 before semester 5."
+      },
+      "econ": {
+        "offered": true,
+        "name": "Economics (BA)",
+        "stem_opt": true,
+        "entry": "gpa-gate",
+        "zh": "中级微观须C+以上，在UVA修的经济课GPA须达2.3。IPEDS编码45.0603，属STEM。",
+        "en": "Need C+ or better in Intermediate Micro and a 2.3+ GPA in UVA econ courses. IPEDS code 45.0603 is STEM."
+      }
+    },
+    "undeclared_ok": true,
+    "declare_by_zh": "多数专业在大二结束前（如媒体研究须在第5学期前）",
+    "declare_by_en": "Generally by end of second year (e.g., Media Studies before semester 5)",
+    "switch_zh": "学生先被录取到学院而非专业，文理学院内换专业较灵活；数据科学、商学院（McIntire）等需内部申请，工程学位在工程学院。",
+    "switch_en": "Students are admitted to a school, not a major, so switching within Arts & Sciences is flexible; Data Science and McIntire require internal applications.",
+    "large_intro_classes_zh": "约44%本科班少于20人；入门课仍有大课。",
+    "large_intro_classes_en": "About 44% of undergrad sections have under 20 students; intro courses can still be large lectures.",
+    "academics_sources": [
+      "https://engineering.virginia.edu/departments/computer-science/cs-undergraduate-admissions",
+      "https://datascience.virginia.edu/degrees/bsds/faq",
+      "https://cogsci.as.virginia.edu/node/264",
+      "https://mediastudies.as.virginia.edu/declaring-major-media-studies",
+      "https://economics.virginia.edu/prerequisites-requirements",
+      "https://nces.ed.gov/collegenavigator/?id=234076#programs",
+      "https://www.ice.gov/doclib/sevis/pdf/stemList2024.pdf",
+      "https://qlksnpn-apprd01.eservices.virginia.edu/extensions/CDS_SectionI/CDS_SectionI.html"
+    ]
+  },
+  "outcomes": {
+    "has_coop": false,
+    "internship_zh": "职业中心的毕业去向数据需UVA账号登录，本次无法核实具体就业率、雇主和薪资。华盛顿地区实习机会多。",
+    "internship_en": "The Career Center's outcomes dashboard needs a UVA login, so placement rates, employers and salaries are unverified. DC offers many internships.",
+    "top_employers": [],
+    "median_salary_usd": null,
+    "accelerated_masters": true,
+    "grad_school_zh": "部分系有4+1本硕连读，例如媒体研究的硕士衔接项目；其他专业的连读选项本次未逐一核实。",
+    "grad_school_en": "Some departments offer 4+1 programs, e.g. Media Studies' master's promotion program; other majors' options weren't checked one by one.",
+    "outcomes_sources": [
+      "https://career.virginia.edu/outcomes/",
+      "https://mediastudies.as.virginia.edu/masters-promotion-41-program"
+    ]
+  },
+  "money": {
+    "merit_for_intl": "limited",
+    "merit_zh": "学校本身不给外国学生奖学金。Jefferson奖学金对国际生开放，但须所在高中提名（12月1日截止），覆盖全部费用，名额极少。CDS显示2025-26有99名非美籍本科生获校内资助，平均28,419美元。",
+    "merit_en": "UVA has no scholarships for foreign nationals. Jefferson Scholarship (full cost) takes internationals via school nomination (Dec 1). CDS: 99 nonresidents aided.",
+    "need_aid_for_intl": "limited",
+    "ed_zh": "有ED（有约束力，11月1日）、EA（无约束，11月1日）和RD（1月5日）。国际生几乎没有资助，ED的约束对比较资助影响不大，但会锁定选择。",
+    "ed_en": "Binding Early Decision (Nov 1), non-binding Early Action (Nov 1) and Regular (Jan 5). With almost no aid for internationals, ED mostly just locks you in.",
+    "money_sources": [
+      "https://admission.virginia.edu/i-am/international",
+      "https://admission.virginia.edu/admission/deadlines-instructions",
+      "https://www.jeffersonscholars.org/overview-jefferson-and-walentas-scholarships",
+      "https://qlksnpn-apprd01.eservices.virginia.edu/extensions/CDS_SectionH/CDS_SectionH.html"
+    ]
+  }
+}

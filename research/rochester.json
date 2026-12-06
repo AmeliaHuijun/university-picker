@@ -1,0 +1,243 @@
+{
+  "id": "rochester",
+  "updated": "2026-12-03",
+  "pros": [
+    {
+      "area": "academics",
+      "zh": "脑与认知科学（BCS）实力强；心理学、经济学（45.0603）、统计、计算机、数字媒体研究（09.0702）在联邦数据中均使用STEM代码。",
+      "en": "Strong Brain & Cognitive Sciences; psychology, economics (45.0603), statistics, CS and Digital Media Studies (09.0702) are all reported under STEM CIP codes."
+    },
+    {
+      "area": "academics",
+      "zh": "没有统一核心课，主修加其他学科的“课程组”(cluster)，入学不需定专业，通常大二结束时申报。",
+      "en": "No fixed core: a major plus clusters in other divisions; students enter undeclared and typically declare at the end of sophomore year."
+    },
+    {
+      "area": "money",
+      "zh": "所有申请者都被考虑Meliora奖学金（每年1万-3.5万美元，平均约2万，可续）；2025-26年有510名国际本科生获校方资助，平均40,057美元。",
+      "en": "All applicants are considered for Meliora ($10k–$35k/yr, avg ~$20k, renewable); 510 internationals got institutional aid averaging $40,057."
+    },
+    {
+      "area": "campus",
+      "zh": "师生比9.7:1，约70%课程班级少于20人；每位新生配一名学院导师直到毕业。",
+      "en": "9.7:1 student-faculty ratio, ~70% of sections under 20, and every first-year keeps the same College advisor through graduation."
+    },
+    {
+      "area": "campus",
+      "zh": "国际本科生约占20%，国际生社区大，归属感较好。",
+      "en": "About 20% of undergrads are international, a large community for support."
+    }
+  ],
+  "cons": [
+    {
+      "area": "location",
+      "zh": "罗切斯特冬季漫长寒冷多雪，1月平均最低约19°F（-7°C）。",
+      "en": "Long, cold, snowy winters: January average low about 19°F (-7°C)."
+    },
+    {
+      "area": "location",
+      "zh": "本地机场无直飞中国航班，最近的纽约JFK约7小时车程，回国几乎都要转机。",
+      "en": "No nonstop China flights locally; JFK is about 7 hours' drive, so trips home almost always connect."
+    },
+    {
+      "area": "outcomes",
+      "zh": "离大型实习中心较远（纽约约7小时），数据/科技实习多需远程或暑期异地。",
+      "en": "Far from major internship hubs (NYC ~7 hours); data/tech internships often mean remote or summer relocation."
+    },
+    {
+      "area": "campus",
+      "zh": "官方只要求并保障大一大二住校，未找到大三大四的住房保证说明。",
+      "en": "On-campus living is required for the first two years; no published guarantee for juniors/seniors was found."
+    }
+  ],
+  "location": {
+    "safety_zh": "公共安全部门负责校园巡逻与学生护送，校园内有200多部蓝灯紧急电话直连指挥中心；夜间有免费Safe Ride接送。校园位于市区边缘，夜间仍建议结伴。",
+    "safety_en": "Public Safety patrols and escorts students; 200+ blue-light phones reach dispatch, and free Safe Ride runs late at night. Use rides after dark.",
+    "safety_sources": [
+      "https://adminfinance.rochester.edu/departments/public-safety/",
+      "https://adminfinance.rochester.edu/resources/dps-statistics-and-reports/",
+      "https://adminfinance.rochester.edu/departments/transportation/"
+    ],
+    "jan_avg_low_f": 19,
+    "jul_avg_high_f": 83,
+    "climate_sources": [
+      "https://www.weather.gov/buf/newnormals",
+      "https://data.rcc-acis.org/StnData?params={\"sid\":\"ROC\",\"sdate\":\"2021-01\",\"edate\":\"2021-12\",\"elems\":[{\"name\":\"mint\",\"interval\":\"mly\",\"duration\":\"mly\",\"reduce\":\"mean\",\"normal\":\"1\"},{\"name\":\"maxt\",\"interval\":\"mly\",\"duration\":\"mly\",\"reduce\":\"mean\",\"normal\":\"1\"}]}"
+    ],
+    "airport": {
+      "code": "ROC",
+      "name": "Frederick Douglass Greater Rochester International Airport",
+      "drive_minutes": 8
+    },
+    "china_flights": {
+      "nonstop_airport": "JFK",
+      "drive_minutes_to_it": 434,
+      "routes": [
+        "JFK–PEK (Air China)",
+        "JFK–PVG (China Eastern)",
+        "JFK–HKG (Cathay Pacific)"
+      ],
+      "sources": [
+        "https://roame.travel/flightmap/JFK/PEK",
+        "https://roame.travel/flightmap/JFK/PVG",
+        "https://roame.travel/flightmap/JFK/HKG"
+      ]
+    },
+    "internship_hub": {
+      "metro": "New York",
+      "drive_minutes": 408
+    },
+    "hub_note_zh": "罗切斯特本地有医疗系统、光学和制造企业，但大型科技/金融/数据实习集中在纽约（约7小时车程）。多伦多更近但需加拿大签证。",
+    "hub_note_en": "Local employers include healthcare, optics and manufacturing; big tech/finance/data internships are in NYC (~7 hours). Toronto needs a Canadian visa."
+  },
+  "campus": {
+    "student_faculty_ratio": 9.7,
+    "pct_classes_under_20": 0.7,
+    "cds_year": "2025-26",
+    "cds_source": "https://www.rochester.edu/provost/wp-content/uploads/2026/06/CDS-2025-26-completed-for-web.pdf",
+    "housing_guarantee_years": 2,
+    "first_year_live_on_required": true,
+    "housing_zh": "大一大二必须住校，新生签的是两年住宿合同；官方页面未说明大三大四是否保证住房。",
+    "housing_en": "First-years and sophomores must live on campus under a two-year contract; official pages do not state a junior/senior guarantee.",
+    "housing_sources": [
+      "https://www.rochester.edu/reslife/first-year/contract.html"
+    ],
+    "intl_pct": 0.199,
+    "china_undergrads": null,
+    "intl_sources": [
+      "https://www.rochester.edu/provost/wp-content/uploads/2026/06/CDS-2025-26-completed-for-web.pdf",
+      "https://www.rochester.edu/iso/"
+    ],
+    "mental_health_zh": "大学咨询中心（UCC）工作日开放，交健康费的全日制学生可用Zoom远程咨询；下班后拨打同一号码可联系值班咨询师（24/7）。费用和次数上限页面未说明。",
+    "mental_health_en": "Counseling Center: weekday hours, Zoom telehealth for students paying the health fee, 24/7 on-call counselor. Cost/session limits not stated.",
+    "mental_health_sources": [
+      "https://www.rochester.edu/ucc/"
+    ],
+    "intl_support_zh": "国际学生办公室（ISO）提供新生入学清单、签证报到、欢迎活动与导师项目、身份与工作咨询，以及英语语言支持和文化适应资源。",
+    "intl_support_en": "ISO: new-student checklist, immigration check-in, welcome events, mentorship program, status/employment advising and English support.",
+    "vibe_zh": "约6,100名本科生，研究型但规模适中；每人有固定学院导师，课程灵活，适合想慢慢探索、需要被关注的学生。",
+    "vibe_en": "About 6,100 undergrads at a mid-sized research university; a dedicated College advisor and flexible curriculum suit students who want to explore and be known."
+  },
+  "living": {
+    "car_needed": "helpful",
+    "transit_zh": "学校班车连接主校区、医学中心和学生住宅区（晚上9:30左右停运）；班车停运后学生可免费使用Safe Ride。城市公交覆盖有限，购物常需拼车或打车。",
+    "transit_en": "University shuttles link campus, Medical Center and residential areas until about 9:30 pm, then free Safe Ride. City transit is limited.",
+    "night_safe_ride": true,
+    "asian_grocery_zh": "本次未能从官方来源确认离校最近的亚洲超市及交通方式，建议向国际学生办公室或中国学生会了解。",
+    "asian_grocery_en": "The nearest Asian grocery and how to reach it could not be confirmed from an official source in this pass; ask ISO or Chinese student groups.",
+    "health_insurance_usd": null,
+    "health_zh": "大学健康服务（UHS）在校内；本次未核实学校保险年费。",
+    "health_en": "University Health Service is on campus; the student insurance premium was not verified in this pass.",
+    "living_sources": [
+      "https://adminfinance.rochester.edu/departments/transportation/",
+      "https://adminfinance.rochester.edu/departments/parking"
+    ]
+  },
+  "cost": {
+    "coa_total_usd": 96022,
+    "coa_year": "2026-27",
+    "summer_housing_zh": "留在罗切斯特的学生可申请暑期住宿（Genesee、Crosby等楼），5月1日优先截止；费用见暑期住宿说明，页面未直接列价。",
+    "summer_housing_en": "Students staying in Rochester can apply for summer housing (Genesee, Crosby, etc.), priority deadline May 1; rates are in a separate fact sheet.",
+    "cost_zh": "学费71,750 + 费用1,622 + 住宿12,822 + 餐饮8,506 + 交通300 + 个人1,022美元；国际生交通预算更高，保险另计。罗切斯特生活成本明显低于波士顿和纽约。",
+    "cost_en": "Tuition $71,750 + fees $1,622 + housing $12,822 + food $8,506 + travel/personal $1,322; insurance extra. Far cheaper living than Boston/NYC.",
+    "cost_sources": [
+      "https://www.rochester.edu/financial-aid/undergraduate-tuition-expenses/",
+      "https://www.rochester.edu/reslife/upperclass/summer.html"
+    ]
+  },
+  "academics": {
+    "majors": {
+      "cs": {
+        "offered": true,
+        "name": "Computer Science (BA/BS)",
+        "stem_opt": true,
+        "entry": "open",
+        "zh": "2024-25年授予156个学士学位，CIP 11.0701为STEM。",
+        "en": "156 bachelor's degrees in 2024-25 under STEM CIP 11.0701."
+      },
+      "stats_ds": {
+        "offered": true,
+        "name": "Statistics (BA/BS); Data Science (BA/BS)",
+        "stem_opt": true,
+        "entry": "open",
+        "zh": "统计（27.0501，STEM）2024-25年36人毕业；数据科学由Goergen数据科学研究所开设，可选AI应用方向，但其CIP代码未能确认。",
+        "en": "Statistics (27.0501, STEM) had 36 graduates in 2024-25; Data Science (Goergen Institute) offers an AI application area, but its CIP code was not confirmed."
+      },
+      "cogsci": {
+        "offered": true,
+        "name": "Brain and Cognitive Sciences (BA/BS)",
+        "stem_opt": true,
+        "entry": "open",
+        "zh": "BCS是学校强项，BS偏自然科学、为读研准备；心理类学位以42.2704/42.2799（均为STEM）上报。",
+        "en": "BCS is a signature department; the BS is a rigorous natural-science path. Psychology-area degrees are reported under 42.2704/42.2799, both STEM."
+      },
+      "psych": {
+        "offered": true,
+        "name": "Psychology (BA)",
+        "stem_opt": true,
+        "entry": "open",
+        "zh": "心理学学位在联邦数据中以实验心理学类STEM代码上报，具体以I-20为准。",
+        "en": "Psychology degrees are reported under experimental-psychology STEM codes; confirm the CIP on your I-20."
+      },
+      "comm": {
+        "offered": true,
+        "name": "Digital Media Studies (BA)",
+        "stem_opt": true,
+        "entry": "open",
+        "zh": "最接近传播学的是数字媒体研究，可作人文或自然科学方向；以09.0702（数字传播与媒体）上报，该代码在STEM名单上。",
+        "en": "Closest to communication is Digital Media Studies (humanities or natural-science track), reported under 09.0702, which is on the STEM list."
+      },
+      "econ": {
+        "offered": true,
+        "name": "Economics (BA)",
+        "stem_opt": true,
+        "entry": "open",
+        "zh": "经济系自2018年起以45.0603计量与定量经济学归类，可申请STEM OPT。",
+        "en": "Economics has been classified under 45.0603 (Econometrics and Quantitative Economics) since 2018, qualifying for STEM OPT."
+      }
+    },
+    "undeclared_ok": true,
+    "declare_by_zh": "通常大二结束时",
+    "declare_by_en": "Typically end of sophomore year",
+    "switch_zh": "换专业一般只需与系里导师面谈后提交申报表；课程要求灵活，转专业成本较低。",
+    "switch_en": "Changing majors usually means meeting a department advisor and submitting a form; the flexible curriculum keeps switching costs low.",
+    "large_intro_classes_zh": "约2%的课程班级超过100人，多为入门大课。",
+    "large_intro_classes_en": "About 2% of class sections have 100+ students, mostly intro courses.",
+    "academics_sources": [
+      "https://nces.ed.gov/collegenavigator/?id=195030",
+      "https://ice.gov/doclib/sevis/pdf/stemList2024.pdf",
+      "https://rochester.edu/newscenter/?p=344992",
+      "https://www.rochester.edu/college/ccas/advising/first-year-sophomore.html",
+      "https://www.rochester.edu/college/ccas/undergraduate/curriculum/clusters.html",
+      "https://sas.rochester.edu/bcs/undergraduate/BSdegree.html",
+      "https://www.hajim.rochester.edu/dsc/",
+      "https://www.sas.rochester.edu/dms/"
+    ]
+  },
+  "outcomes": {
+    "has_coop": false,
+    "internship_zh": "职业教育中心以交互式仪表盘发布毕业去向，本次未能读取具体雇主和薪资数据。",
+    "internship_en": "Career education outcomes are published as an interactive dashboard; employer and salary figures could not be read in this pass.",
+    "top_employers": [],
+    "median_salary_usd": null,
+    "accelerated_masters": null,
+    "grad_school_zh": "学校有数据科学硕士等研究生项目，本次未核实本硕连读细节。",
+    "grad_school_en": "Graduate programs such as an MS in Data Science exist; accelerated bachelor's/master's details were not verified.",
+    "outcomes_sources": [
+      "https://careereducation.rochester.edu/outcomes/"
+    ]
+  },
+  "money": {
+    "merit_for_intl": "yes",
+    "merit_zh": "所有本科申请者均被考虑Meliora奖学金（1万-3.5万美元/年，平均2万，保持成绩即续）；CDS显示国际本科生获校方资助（需求+奖学金）人数510、平均40,057美元。",
+    "merit_en": "All applicants are considered for Meliora ($10k–$35k/yr, avg $20k, renewable); CDS: 510 nonresidents got institutional aid averaging $40,057.",
+    "need_aid_for_intl": "need-aware",
+    "ed_zh": "提早决定（ED）学生须在11月1日前提交CSS Profile；ED通常具约束力，录取后无法比较其他学校的资助。",
+    "ed_en": "ED applicants must file the CSS Profile by Nov 1; ED is normally binding, so you cannot compare other schools' aid offers.",
+    "money_sources": [
+      "https://www.rochester.edu/financial-aid/scholarships/",
+      "https://www.rochester.edu/financial-aid/international-undergraduates/",
+      "https://www.rochester.edu/provost/wp-content/uploads/2026/06/CDS-2025-26-completed-for-web.pdf"
+    ]
+  }
+}

@@ -1,0 +1,248 @@
+{
+  "id": "boston-university",
+  "updated": "2026-12-03",
+  "pros": [
+    {
+      "area": "location",
+      "zh": "位于波士顿市区，公共交通方便，不需要车；Logan机场有直飞北京（海南航空）和香港（国泰）航班。",
+      "en": "In central Boston with good transit, no car needed; Logan has nonstops to Beijing (Hainan) and Hong Kong (Cathay)."
+    },
+    {
+      "area": "academics",
+      "zh": "校内转院（IUT）门槛相对清晰：GPA≥2.0加各学院的入门课要求，适合还没决定专业的学生；文理学院可以未定专业入学。",
+      "en": "Clear internal transfer rules (2.0 GPA plus each school's gateway courses) and undeclared entry in CAS suit undecided students."
+    },
+    {
+      "area": "academics",
+      "zh": "数据科学BS（独立的计算与数据科学学院）、计算机BA、经济+数学BA、经济+计算机BA、神经科学BA都在STEM名单上。",
+      "en": "Data Science BS, CS BA, Economics & Math BA, CS & Economics BA and Neuroscience BA are all STEM-OPT eligible."
+    },
+    {
+      "area": "campus",
+      "zh": "四年宿舍保证；大一必须住校，适应期有社群支持。",
+      "en": "Housing is guaranteed for four years and first-years must live on campus."
+    },
+    {
+      "area": "outcomes",
+      "zh": "2025届本科：78%有去向信息的毕业生中，61%全职就业、25%读研；72%毕业前至少有一段实习。波士顿有咨询、金融、生物医药、科技公司。",
+      "en": "Class of 2025: 61% employed full-time, 25% in grad school (78% knowledge rate); 72% had an internship. Boston has consulting, finance, biotech, tech."
+    }
+  ],
+  "cons": [
+    {
+      "area": "cost",
+      "zh": "2026-27官方费用$98,419，国际学生办公室的预算（含医保$3,715等）为$105,666；波士顿房租高。",
+      "en": "Official 2026-27 cost is $98,419; the ISSO budget for internationals (with $3,715 insurance) is $105,666. Boston rents are high."
+    },
+    {
+      "area": "money",
+      "zh": "国际生没有需求助学金；择优奖学金名额少（CDS显示仅231名国际本科生获校方资助）。",
+      "en": "No need-based aid for internationals; merit is scarce (CDS: only 231 international undergrads received institutional aid)."
+    },
+    {
+      "area": "academics",
+      "zh": "心理学BA和经济学BA不在STEM名单上（仅1年OPT），想要3年OPT需选经济+数学或神经科学等组合；没有认知科学专业。",
+      "en": "Psychology BA and Economics BA are not STEM (1-year OPT); STEM routes need combos like Econ & Math or Neuroscience. No cognitive science major."
+    },
+    {
+      "area": "location",
+      "zh": "冬季寒冷多雪：Logan机场1月平均最低约23°F。",
+      "en": "Cold, snowy winters: Jan avg low ~23°F at Logan."
+    },
+    {
+      "area": "campus",
+      "zh": "约1.8万本科生，学校没有传统意义上的围合校园，沿Commonwealth大道展开，需主动寻找导师和社群。",
+      "en": "About 18,300 undergrads on an urban campus strung along Commonwealth Ave; finding mentors and community takes initiative."
+    }
+  ],
+  "location": {
+    "safety_zh": "BU有自己的警察局（BUPD）、紧急求助电话亭，并发布犯罪提醒（近年多为盗窃、入室盗窃，也有抢劫未遂）和年度安全报告（Clery）。注意财物安全和夜间出行。",
+    "safety_en": "BU has its own police (BUPD), emergency call boxes, crime alerts (recent ones on thefts, burglary, an attempted robbery) and a Clery Annual Security Report.",
+    "safety_sources": [
+      "https://www.bu.edu/police/",
+      "https://www.bu.edu/police/safetyoncampus/annual-security-report/",
+      "https://www.bu.edu/police/safetyoncampus/crime-statistics/"
+    ],
+    "jan_avg_low_f": 23,
+    "jul_avg_high_f": 82,
+    "climate_sources": [
+      "https://data.rcc-acis.org/StnData?params=%7b%22sid%22%3a%22BOS%22%2c%22sdate%22%3a%222020-01%22%2c%22edate%22%3a%222020-12%22%2c%22elems%22%3a%5b%7b%22name%22%3a%22maxt%22%2c%22interval%22%3a%22mly%22%2c%22duration%22%3a%22mly%22%2c%22reduce%22%3a%22mean%22%2c%22normal%22%3a%221%22%7d%2c%7b%22name%22%3a%22mint%22%2c%22interval%22%3a%22mly%22%2c%22duration%22%3a%22mly%22%2c%22reduce%22%3a%22mean%22%2c%22normal%22%3a%221%22%7d%5d%7d"
+    ],
+    "airport": {
+      "code": "BOS",
+      "name": "Boston Logan International Airport",
+      "drive_minutes": 20
+    },
+    "china_flights": {
+      "nonstop_airport": "BOS",
+      "drive_minutes_to_it": 20,
+      "routes": [
+        "BOS–PEK (Hainan Airlines, 3x weekly)",
+        "BOS–HKG (Cathay Pacific, daily)"
+      ],
+      "sources": [
+        "https://www.passrider.com/international-nonstop-flights-from-boston/",
+        "https://www.aeroroutes.com/eng/260721-huoct26bos"
+      ]
+    },
+    "internship_hub": {
+      "metro": "Boston",
+      "drive_minutes": 0
+    },
+    "hub_note_zh": "学校就在波士顿，咨询、金融、生物医药、教育科技和科研机构多，可边上课边实习；去纽约可乘火车或大巴约4小时。",
+    "hub_note_en": "BU is in Boston, with consulting, finance, biotech, ed-tech and research employers reachable by transit during the semester."
+  },
+  "campus": {
+    "student_faculty_ratio": 10,
+    "pct_classes_under_20": 0.58,
+    "cds_year": "2025-26",
+    "cds_source": "https://www.bu.edu/asir/files/2026/07/CDS-2025-2026-updated.pdf",
+    "housing_guarantee_years": 4,
+    "first_year_live_on_required": true,
+    "housing_zh": "本科四年保证宿舍；所有大一新生（及获全额学费以上奖学金者）必须住校。宿舍类型多，从大楼到褐石公寓。",
+    "housing_en": "Housing is guaranteed for all four years; all first-years (and full-tuition scholarship holders) must live on campus.",
+    "housing_sources": [
+      "https://www.bu.edu/housing/undergrad-housing/",
+      "https://www.bu.edu/housing/assignments/terms/terms-and-conditions-of-the-residence-license-agreement-for-the-full-2026-27-academic-year/"
+    ],
+    "intl_pct": 0.21,
+    "china_undergrads": null,
+    "intl_sources": [
+      "https://www.bu.edu/asir/files/2026/07/CDS-2025-2026-updated.pdf",
+      "https://www.bu.edu/isso/about/statistics/"
+    ],
+    "mental_health_zh": "全日制学生可免费使用学生健康中心的行为医学（心理）服务，与是否买学校保险无关；24小时紧急电话617-353-3569；工作时间可直接前往881 Commonwealth Ave。官网未公布等待时间。",
+    "mental_health_en": "Behavioral Medicine is free for full-time students regardless of insurance; 24/7 line 617-353-3569; walk-in during business hours. No published wait times.",
+    "mental_health_sources": [
+      "https://www.bu.edu/shs/behavioral-medicine/"
+    ],
+    "intl_support_zh": "国际学生与学者办公室（ISSO）负责签证、OPT/STEM OPT，并公布BU的STEM专业及CIP代码清单。",
+    "intl_support_en": "The ISSO handles visas, OPT and STEM OPT and publishes a list of BU majors with their CIP codes.",
+    "vibe_zh": "大型城市型私立大学，约1.8万本科生；师生比10:1，约58%课程少于20人。资源多但分散，内向的学生需主动参加研究项目和答疑才能得到关注。",
+    "vibe_en": "Large urban private university (~18,300 undergrads), 10:1 ratio, ~58% of sections under 20. Resources are plentiful but quieter students must seek mentors."
+  },
+  "living": {
+    "car_needed": "no",
+    "transit_zh": "MBTA绿线沿Commonwealth大道穿过校园；学校免费班车（BUS），包括晚间的Night路线；波士顿公交网络完善。",
+    "transit_en": "The MBTA Green Line runs through campus on Commonwealth Ave; the free BU Shuttle includes an evening/late-night Night route.",
+    "night_safe_ride": true,
+    "asian_grocery_zh": "剑桥中央广场（Central Square）有H Mart（韩、日、中商品及美食广场），可坐公交或地铁前往。",
+    "asian_grocery_en": "H Mart in Cambridge's Central Square (Korean, Japanese and Chinese goods, food court) is reachable by MBTA.",
+    "health_insurance_usd": 3715,
+    "health_zh": "学生健康中心在校内；国际生预算中的医保为$3,715（按2025/26基础保险费率），可用同等保险申请豁免。",
+    "health_en": "Student Health Services is on campus; the ISSO budget lists insurance at $3,715 (2025/26 Basic plan rate).",
+    "living_sources": [
+      "https://www.bu.edu/transportation/bus/",
+      "https://bu.edu/diversity/r-diversity-culture/h-mart",
+      "https://www.bu.edu/isso/undergraduate-estimate-of-expenses/"
+    ]
+  },
+  "cost": {
+    "coa_total_usd": 98419,
+    "coa_year": "2026-27",
+    "summer_housing_zh": "全日制在读学生及注册暑期课程者可申请暑期住宿；2027年暑期价格春季公布。",
+    "summer_housing_en": "Full-time continuing students and Summer Term students can live on campus in summer; Summer 2027 rates are posted in spring.",
+    "cost_zh": "官方：学费$73,024、杂费$1,570、住宿餐饮$20,740、书本$1,000、杂支$2,085，合计$98,419。ISSO国际生预算$105,666（含医保与较高杂支）。波士顿生活成本高。",
+    "cost_en": "Tuition $73,024 + fees $1,570 + housing/food $20,740 + other = $98,419. ISSO's international budget is $105,666 incl. insurance. Boston is expensive.",
+    "cost_sources": [
+      "https://www.bu.edu/finaid/undergraduate-students/undergraduate/",
+      "https://www.bu.edu/isso/undergraduate-estimate-of-expenses/",
+      "https://www.bu.edu/housing/summer/how-to-apply/",
+      "https://www.bu.edu/housing/summer/rates/"
+    ]
+  },
+  "academics": {
+    "majors": {
+      "cs": {
+        "offered": true,
+        "name": "Computer Science (BA), CAS",
+        "stem_opt": true,
+        "entry": "open",
+        "zh": "文理学院计算机BA（CIP 11.0701，STEM）；另有经济+计算机、统计+计算机、数学+计算机等组合专业。",
+        "en": "CAS Computer Science BA (CIP 11.0701, STEM); combined majors with Economics, Statistics and Mathematics also exist."
+      },
+      "stats_ds": {
+        "offered": true,
+        "name": "Data Science (BS), Faculty of Computing & Data Sciences",
+        "stem_opt": true,
+        "entry": "gpa-gate",
+        "zh": "数据科学BS（CIP 11.0101，STEM）。从其他学院转入需先见CDS顾问、GPA≥2.0、相关课程B-以上。另有统计+计算机BA（STEM）。",
+        "en": "Data Science BS (CIP 11.0101, STEM). Transferring in needs a CDS advisor, 2.0 GPA and B- in counted courses. Statistics & CS BA is also STEM."
+      },
+      "cogsci": {
+        "offered": false,
+        "name": null,
+        "stem_opt": null,
+        "entry": null,
+        "zh": "未找到认知科学本科专业；神经科学BA（CIP 26.1501，STEM）和哲学+神经科学BA是最接近的选择。",
+        "en": "No cognitive science major found; Neuroscience BA (CIP 26.1501, STEM) and Philosophy & Neuroscience BA are the closest options."
+      },
+      "psych": {
+        "offered": true,
+        "name": "Psychology (BA), CAS",
+        "stem_opt": false,
+        "entry": "open",
+        "zh": "心理学BA不在BU的STEM专业清单上，仅1年OPT。",
+        "en": "Psychology BA is not on BU's STEM majors list, so 1-year OPT."
+      },
+      "comm": {
+        "offered": true,
+        "name": "College of Communication majors (e.g., Media Science, Journalism, PR, Advertising)",
+        "stem_opt": false,
+        "entry": "gpa-gate",
+        "zh": "传播学院（COM）实力较强；本科专业不在STEM清单。校内转入需GPA≥2.0且COM CO 101至少C。",
+        "en": "COM is well regarded; its bachelor's majors are not on the STEM list. Transfer in needs a 2.0 GPA and C or better in COM CO 101."
+      },
+      "econ": {
+        "offered": true,
+        "name": "Economics (BA), CAS",
+        "stem_opt": false,
+        "entry": "open",
+        "zh": "经济学BA不在STEM清单；经济+数学BA（30.4901）和计算机+经济BA（30.3901）是STEM。",
+        "en": "Economics BA is not on the STEM list; Economics & Math BA (30.4901) and CS & Economics BA (30.3901) are STEM."
+      }
+    },
+    "undeclared_ok": true,
+    "declare_by_zh": "大三选课前（文理学院）",
+    "declare_by_en": "Before registering for junior year (CAS)",
+    "switch_zh": "校内转院（IUT）在第一学期后可申请，一般须在大三第一学期结束前；要求GPA≥2.0及接收学院的入门课程要求，滚动审核。",
+    "switch_en": "Intra-university transfer opens after the first term, usually by end of junior fall; needs a 2.0 GPA plus the receiving school's gateway courses.",
+    "large_intro_classes_zh": "约58%课程少于20人，但有132个100人以上的课段，入门课常为大讲座。",
+    "large_intro_classes_en": "About 58% of sections are under 20, but 132 sections have 100+ students; intro courses are often big lectures.",
+    "academics_sources": [
+      "https://www.bu.edu/academics/cas/policies/declaring-changing-major-minor/",
+      "https://www.bu.edu/academics/policies/intra-university-transfer/",
+      "https://www.bu.edu/isso/files/2026/09/BU-STEM-Majors-Sep-2026.pdf",
+      "https://www.ice.gov/doclib/sevis/pdf/stemList2024.pdf",
+      "https://www.bu.edu/asir/files/2026/07/CDS-2025-2026-updated.pdf"
+    ]
+  },
+  "outcomes": {
+    "has_coop": false,
+    "internship_zh": "职业发展中心统计：2025届72%毕业前至少有一段实习，87%有至少一种实践经历；平均起薪$74,956（n=580，非中位数）。",
+    "internship_en": "Class of 2025: 72% had at least one internship and 87% some experiential learning; mean starting salary $74,956 (n=580, not a median).",
+    "top_employers": [],
+    "median_salary_usd": null,
+    "accelerated_masters": true,
+    "grad_school_zh": "2025届25%毕业后读研；文理学院有本硕连读（如数学/统计BA-MA、数学与计算机BA-MS）。",
+    "grad_school_en": "25% of the Class of 2025 went to grad school; CAS offers BA-to-MA/MS programs (e.g., Mathematics/Statistics, CS).",
+    "outcomes_sources": [
+      "https://careers.bu.edu/resources/2025-first-destination-survey-data/",
+      "https://www.bu.edu/academics/cas/programs/ba-ma/"
+    ]
+  },
+  "money": {
+    "merit_for_intl": "limited",
+    "merit_zh": "国际生可申请择优奖学金；Presidential奖学金为半额学费（自2026秋季入学起），只需12月1日前提交入学申请。CDS显示仅231名国际本科生获校方资助，平均$56,639。",
+    "merit_en": "Internationals eligible; Presidential Scholarship is half tuition (from Fall 2026) for applications by Dec 1. CDS: 231 intl undergrads got aid, avg $56,639.",
+    "need_aid_for_intl": "none",
+    "ed_zh": "ED1（11月2日）和ED2（1月5日）都有约束力，录取后必须就读，无法比较其他学校的奖学金；RD为1月5日。想拿奖学金需12月1日前申请。",
+    "ed_en": "ED1 (Nov 2) and ED2 (Jan 5) are binding, so offers can't be compared; RD is Jan 5. Merit consideration needs an application by Dec 1.",
+    "money_sources": [
+      "https://www.bu.edu/admissions/tuition-aid/scholarships-financial-aid/first-year-merit/",
+      "https://www.bu.edu/admissions/apply/international/",
+      "https://www.bu.edu/admissions/apply/deadlines/",
+      "https://www.bu.edu/asir/files/2026/07/CDS-2025-2026-updated.pdf"
+    ]
+  }
+}

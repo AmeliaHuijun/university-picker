@@ -1,0 +1,259 @@
+{
+  "id": "umd-college-park",
+  "updated": "2026-12-03",
+  "pros": [
+    {
+      "area": "cost",
+      "zh": "州外/国际生2026-27官方总费用约$65,520，明显低于私立名校；暑期宿舍按期计价（每期约$1,680）。",
+      "en": "Official 2026-27 out-of-state cost is about $65,520, far below private peers; summer housing is priced per session (~$1,680)."
+    },
+    {
+      "area": "outcomes",
+      "zh": "紧邻华盛顿特区：2025届主要雇主包括Capital One、Northrop Grumman、AWS、Amazon、Deloitte等；80%毕业生至少有一段实习。",
+      "en": "Next to Washington DC: Class of 2025 top employers include Capital One, Northrop Grumman, AWS, Amazon, Deloitte; 80% had an internship."
+    },
+    {
+      "area": "location",
+      "zh": "地铁绿线College Park站和免费校园班车Shuttle-UM（含购物专线），夜间有NITE Ride，无车也能生活。",
+      "en": "Metro Green Line at College Park plus Shuttle-UM routes (incl. a grocery shuttle) and NITE Ride at night make car-free life workable."
+    },
+    {
+      "area": "academics",
+      "zh": "校内资源和专业极多（100+专业）；传播学已不再是限招专业，可自由申报。",
+      "en": "Over 100 majors and broad resources; Communication is no longer a Limited Enrollment Program."
+    },
+    {
+      "area": "money",
+      "zh": "只有非约束EA（11月1日）和RD，没有ED，可等所有录取结果出来再决定。",
+      "en": "Only non-binding EA (Nov 1) and RD; no ED, so you can wait for all decisions before committing."
+    }
+  ],
+  "cons": [
+    {
+      "area": "money",
+      "zh": "CDS显示国际本科生没有任何校方奖学金或助学金；择优奖学金只面向美国公民和'合格非公民'。",
+      "en": "CDS states no institutional scholarship or grant aid for international undergrads; merit is for U.S. citizens and eligible non-citizens."
+    },
+    {
+      "area": "academics",
+      "zh": "计算机、心理学、神经科学等是限招专业（LEP）：计算机需录取时直录，校内转入名额'极其有限'，需GPA 3.0和门槛课B-。",
+      "en": "CS, Psychology and Neuroscience are Limited Enrollment Programs; internal transfer into CS is 'extremely limited' (3.0 GPA, B- gateways)."
+    },
+    {
+      "area": "campus",
+      "zh": "约3.1万本科生，师生比17:1，仅约45%课程少于20人，100人以上大课341个；需要非常主动才能获得导师关注。",
+      "en": "About 31,500 undergrads, 17:1 ratio, only ~45% of sections under 20 and 341 sections of 100+; mentoring requires strong initiative."
+    },
+    {
+      "area": "campus",
+      "zh": "国际本科生只占约3%，华人社区比私立名校小，国际生支持资源相对分散。",
+      "en": "Internationals are only ~3% of undergrads, a much smaller international community than at private peers."
+    },
+    {
+      "area": "location",
+      "zh": "到有中国直飞的杜勒斯机场（IAD）车程较远，且只有国航每周2班直飞北京。",
+      "en": "The nearest China nonstop is at Dulles (IAD), a longer trip, and only Air China's 2 weekly Beijing flights."
+    }
+  ],
+  "location": {
+    "safety_zh": "UMD警察局有约90名警员、320多部蓝灯紧急电话、UMD Guardian安全应用和心理危机联合响应队（MHEART），公开每日犯罪日志与Clery报告。校园位于郊区城镇，夜间建议用NITE Ride。",
+    "safety_en": "UMPD has ~90 officers, 320+ blue-light phones, the UMD Guardian app and a mental-health crisis team; daily crime logs and Clery reports are public.",
+    "safety_sources": [
+      "https://www.umpd.umd.edu/",
+      "https://www.umpd.umd.edu/statistics-reports/clery-act-info-reports"
+    ],
+    "jan_avg_low_f": 25,
+    "jul_avg_high_f": 87,
+    "climate_sources": [
+      "https://data.rcc-acis.org/StnData?params=%7b%22sid%22%3a%22USC00180700%22%2c%22sdate%22%3a%222020-01%22%2c%22edate%22%3a%222020-12%22%2c%22elems%22%3a%5b%7b%22name%22%3a%22maxt%22%2c%22interval%22%3a%22mly%22%2c%22duration%22%3a%22mly%22%2c%22reduce%22%3a%22mean%22%2c%22normal%22%3a%221%22%7d%2c%7b%22name%22%3a%22mint%22%2c%22interval%22%3a%22mly%22%2c%22duration%22%3a%22mly%22%2c%22reduce%22%3a%22mean%22%2c%22normal%22%3a%221%22%7d%5d%7d"
+    ],
+    "airport": {
+      "code": "DCA",
+      "name": "Ronald Reagan Washington National Airport",
+      "drive_minutes": 30
+    },
+    "china_flights": {
+      "nonstop_airport": "IAD",
+      "drive_minutes_to_it": 50,
+      "routes": [
+        "IAD–PEK (Air China, 2x weekly)"
+      ],
+      "sources": [
+        "https://www.passrider.com/international-nonstop-flights-from-washington-dulles/"
+      ]
+    },
+    "internship_hub": {
+      "metro": "Washington DC",
+      "drive_minutes": 25
+    },
+    "hub_note_zh": "地铁绿线可直达华盛顿市区；联邦政府、国防承包商、咨询、金融科技（如Capital One）和数据类岗位多，但部分政府/国防岗位要求美国公民身份。",
+    "hub_note_en": "Green Line reaches DC directly; many federal, defense, consulting and fintech roles, but some government/defense jobs require U.S. citizenship."
+  },
+  "campus": {
+    "student_faculty_ratio": 17,
+    "pct_classes_under_20": 0.45,
+    "cds_year": "2025-26",
+    "cds_source": "https://irpa.umd.edu/InstitutionalData/CommonDataSet/CDS_2025-2026.xlsx",
+    "housing_guarantee_years": 2,
+    "first_year_live_on_required": null,
+    "housing_zh": "新生5月1日前提交住宿协议即保证有宿舍；大二按时申请也保证；大三、大四不保证，需到South Campus Commons等或校外租房。未见大一强制住校规定（CDS：88%新生住校）。",
+    "housing_en": "First-years submitting by May 1 and on-time rising sophomores are guaranteed housing; juniors/seniors are not. No first-year live-on rule found.",
+    "housing_sources": [
+      "https://reslife.umd.edu/apply-housing/new-students",
+      "https://reslife.umd.edu/apply-housing/returning-students",
+      "https://irpa.umd.edu/InstitutionalData/CommonDataSet/CDS_2025-2026.xlsx"
+    ],
+    "intl_pct": 0.03,
+    "china_undergrads": null,
+    "intl_sources": [
+      "https://irpa.umd.edu/InstitutionalData/CommonDataSet/CDS_2025-2026.xlsx"
+    ],
+    "mental_health_zh": "心理咨询中心先做30分钟初步评估（可线上）；工作时间可到前台申请紧急面谈；中心关闭时拨301-314-7651有专业咨询师处理危机。官网未写明费用与等待时间。",
+    "mental_health_en": "Starts with a 30-minute assessment (in person or virtual); urgent visits in business hours; after-hours crisis line 301-314-7651. Cost/waits not stated.",
+    "mental_health_sources": [
+      "https://counseling.umd.edu/"
+    ],
+    "intl_support_zh": "国际学生与学者服务处（ISSS，隶属Maryland Global）负责签证、CPT/OPT讲座；本科生须购买或豁免学校医保。",
+    "intl_support_en": "International Student & Scholar Services (Maryland Global) handles visas and runs CPT/OPT workshops; undergrads must enroll in or waive SHIP.",
+    "vibe_zh": "大型公立旗舰大学，学生多、课程大；荣誉学院和'住宿学习项目'能提供较小社群。安静的学生需主动找教授、加入研究或小项目才容易被看见。",
+    "vibe_en": "Large public flagship with big classes; Honors College and living-learning programs create smaller communities. Quiet students must actively seek out faculty."
+  },
+  "living": {
+    "car_needed": "helpful",
+    "transit_zh": "Shuttle-UM有多条线路通往College Park地铁站、Silver Spring、Hyattsville、Greenbelt等，并有购物专线；NITE Ride学年内每晚5:30至次日7:30提供夜间叫车。",
+    "transit_en": "Shuttle-UM serves College Park Metro, Silver Spring, Hyattsville, Greenbelt and a grocery route; NITE Ride runs 5:30pm–7:30am during the academic year.",
+    "night_safe_ride": true,
+    "asian_grocery_zh": "未能从官方来源核实最近的亚洲超市；学校有购物专线班车（133路），周边马里兰郊区有韩国和中国超市，有车更方便。",
+    "asian_grocery_en": "Nearest Asian supermarket not verified from an official source; a Shuttle-UM grocery route (133) exists, and a car helps reach suburban Asian markets.",
+    "health_insurance_usd": 2939,
+    "health_zh": "学校医保（SHIP）年费$2,939（秋季$1,232+春夏$1,707），本科生6学分以上须购买或豁免；校内有健康中心。",
+    "health_en": "SHIP costs $2,939/yr ($1,232 fall + $1,707 spring/summer); undergrads with 6+ credits must enroll or waive. On-campus Health Center.",
+    "living_sources": [
+      "https://transportation.umd.edu/shuttle-um",
+      "https://transportation.umd.edu/shuttle-um/nite-ride",
+      "https://health.umd.edu/insurance-billing/mandatory-insurance-and-waiver",
+      "https://marylandglobal.umd.edu/global-learning-all/international-students-scholars/life-umd/immunization-and-health-insurance"
+    ]
+  },
+  "cost": {
+    "coa_total_usd": 65520,
+    "coa_year": "2026-27",
+    "summer_housing_zh": "上学期或暑期在读、或秋季入学的学生可申请暑期住宿；2026夏季单期$1,680，两期$3,444。",
+    "summer_housing_en": "Students enrolled in spring, summer or the coming fall can get summer housing; Summer 2026: $1,680 per session, $3,444 for both.",
+    "cost_zh": "州外：学费$42,266、杂费$1,820、住宿$10,290、餐饮$7,180、书本$1,250、交通$1,514、个人$1,200，合计$65,520（另加医保约$2,939）。部分专业学费更高。",
+    "cost_en": "Out-of-state: tuition $42,266, fees $1,820, housing $10,290, food $7,180 + other = $65,520, plus ~$2,939 insurance. Some majors cost more.",
+    "cost_sources": [
+      "https://financialaid.umd.edu/resources-policies/cost-attendance",
+      "https://reslife.umd.edu/apply-housing/summer-housing",
+      "https://irpa.umd.edu/InstitutionalData/CommonDataSet/CDS_2025-2026.xlsx"
+    ]
+  },
+  "academics": {
+    "majors": {
+      "cs": {
+        "offered": true,
+        "name": "Computer Science (BS)",
+        "stem_opt": true,
+        "entry": "direct-admit",
+        "zh": "限招专业：新生需在申请时被直接录取，并在45学分时通过审核；校内转入需GPA 3.0、门槛课B-并经选拔，名额'极其有限'。计算机类CIP代码在STEM名单上。",
+        "en": "LEP: freshmen must be admitted directly and pass a 45-credit review; internal transfer needs 3.0 GPA, B- gateways and is 'extremely limited'. CS CIPs are STEM."
+      },
+      "stats_ds": {
+        "offered": true,
+        "name": "Social Data Science (BS); Data Science and Statistics minors",
+        "stem_opt": null,
+        "entry": null,
+        "zh": "有社会数据科学BS（信息学院与社会科学合办），数据科学和统计为辅修。CIP代码及准入要求未能核实。",
+        "en": "Social Data Science BS exists (iSchool with BSOS); Data Science and Statistics are minors. CIP code and entry rules were not verified."
+      },
+      "cogsci": {
+        "offered": false,
+        "name": null,
+        "stem_opt": null,
+        "entry": null,
+        "zh": "招生专业列表中未见认知科学；可考虑心理学、神经科学（均为限招）或语言学。",
+        "en": "No cognitive science major appears in UMD's program list; Psychology, Neuroscience (both LEPs) or Linguistics are alternatives."
+      },
+      "psych": {
+        "offered": true,
+        "name": "Psychology (BA/BS)",
+        "stem_opt": null,
+        "entry": "gpa-gate",
+        "zh": "限招专业：校内转入需完成PSYC100（B-）、微积分和BSCI170，累计GPA 2.70；大一第一学期内加入视同直录。CIP代码未核实。",
+        "en": "LEP: internal entry needs PSYC100 (B-), calculus and BSCI170 plus a 2.70 GPA; adding it in first semester counts as direct admit. CIP unverified."
+      },
+      "comm": {
+        "offered": true,
+        "name": "Communication (BA)",
+        "stem_opt": null,
+        "entry": "open",
+        "zh": "传播学BA已不再是限招专业。CIP代码未核实（一般传播学代码不在STEM名单）。",
+        "en": "Communication BA is no longer an LEP. CIP not verified (general communication codes are not on the STEM list)."
+      },
+      "econ": {
+        "offered": true,
+        "name": "Economics (BA or BS)",
+        "stem_opt": null,
+        "entry": "open",
+        "zh": "可选BA或BS，不在限招专业列表中。BS是否为STEM代码未能核实，入学后需向ISSS确认。",
+        "en": "Economics offers a BA or BS and is not an LEP. Whether the BS carries a STEM CIP code was not verified; confirm with ISSS."
+      }
+    },
+    "undeclared_ok": true,
+    "declare_by_zh": "未能核实具体期限",
+    "declare_by_en": "Deadline not verified",
+    "switch_zh": "未定专业学生由Letters & Sciences指导申报专业；非限招专业较易转入，限招专业需先修门槛课且只能申请一次。",
+    "switch_en": "Undecided students are advised by Letters & Sciences; non-LEP majors are easy to enter, LEPs require gateway courses and allow only one application.",
+    "large_intro_classes_zh": "约45%课程少于20人，但有341个100人以上的课段，入门课多为大讲座。",
+    "large_intro_classes_en": "About 45% of sections are under 20, but 341 sections have 100+ students; intro courses are mostly large lectures.",
+    "academics_sources": [
+      "https://www.lep.umd.edu/",
+      "https://www.lep.umd.edu/computerscience-after2024.html",
+      "https://www.lep.umd.edu/psychology.html",
+      "https://ltsc.umd.edu/",
+      "https://admissions.umd.edu/programs/colleges-schools",
+      "https://www.econ.umd.edu/landing/Undergraduate",
+      "https://info.umd.edu/academics/bachelors-programs/",
+      "https://irpa.umd.edu/InstitutionalData/CommonDataSet/CDS_2025-2026.xlsx"
+    ]
+  },
+  "outcomes": {
+    "has_coop": false,
+    "internship_zh": "2025届：80%受访者至少有一段实习，78%有带薪实习；实习雇主前列包括Amazon、Capital One等。职业结果率91%。",
+    "internship_en": "Class of 2025: 80% had at least one internship, 78% of them paid; top internship employers include Amazon and Capital One. Career outcomes rate 91%.",
+    "top_employers": [
+      "Capital One",
+      "Northrop Grumman",
+      "Amazon Web Services",
+      "Amazon",
+      "EY",
+      "Deloitte",
+      "KPMG",
+      "Morgan Stanley",
+      "JPMorgan Chase",
+      "Meta"
+    ],
+    "median_salary_usd": 77000,
+    "accelerated_masters": null,
+    "grad_school_zh": "2025届23.3%继续深造。本硕连读项目情况未能核实。",
+    "grad_school_en": "23.3% of the Class of 2025 continued their education. Combined bachelor's/master's options were not verified.",
+    "outcomes_sources": [
+      "https://careers.umd.edu/explore-careers/industries-career-paths/job-trends-student-outcomes",
+      "https://careers.umd.edu/sites/default/files/2026-07/2025%20UMD%20Graduation%20Survey%20Report.pdf",
+      "https://careers.umd.edu/sites/default/files/2026-07/2025%20GradSurveyReport_Infographic%288.5%20x%2011%20in%29_0.pdf"
+    ]
+  },
+  "money": {
+    "merit_for_intl": "none",
+    "merit_zh": "新生奖学金（Banneker/Key、President's每年$2,000-$20,000）在11月1日EA前申请即自动评审，但仅限美国公民和合格非公民；CDS注明国际生无校方奖助。",
+    "merit_en": "Merit (Banneker/Key; President's $2k–$20k/yr) is automatic with Nov 1 EA but for U.S. citizens/eligible non-citizens; CDS: no aid for internationals.",
+    "need_aid_for_intl": "none",
+    "ed_zh": "EA（11月1日，非约束）和RD（1月20日），没有ED；国际生不涉及奖学金比较，可按价格与其他学校对比后5月1日前决定。",
+    "ed_en": "EA (Nov 1, non-binding) and RD (Jan 20); no ED. Internationals can compare all offers before the May 1 deadline.",
+    "money_sources": [
+      "https://admissions.umd.edu/tuition/freshman-merit-scholarships",
+      "https://admissions.umd.edu/apply/application-deadlines",
+      "https://irpa.umd.edu/InstitutionalData/CommonDataSet/CDS_2025-2026.xlsx"
+    ]
+  }
+}

@@ -1,0 +1,169 @@
+{
+  "id": "duke",
+  "updated": "2026-12-03",
+
+  "pros": [
+    { "area": "academics", "zh": "师生比7:1，约71%的本科课程班不到20人（CDS 2025-26）；入学时可以不定专业，大二春季学期才需要申报。", "en": "Student-faculty ratio is 7:1 and about 71% of undergrad sections have under 20 students (CDS 2025-26). You can enter undecided and declare in the spring of sophomore year." },
+    { "area": "academics", "zh": "按IPEDS记录，心理学（42.2799）、经济学（45.0603）、统计和计算机都在STEM清单上，可以拿3年OPT。", "en": "Per IPEDS, Psychology (42.2799), Economics (45.0603), Statistical Science and CS all carry STEM-list CIP codes, which means 3-year OPT." },
+    { "area": "money", "zh": "国际生既有需求援助也有奖学金：2025-26年有215名国际本科生拿到校方资助，平均每人约87,841美元；Karsh国际奖学金覆盖全部费用外加三个暑期的经费。", "en": "Need and non-need aid both exist for internationals: 215 got institutional aid averaging $87,841 (CDS). The Karsh scholarship covers full costs plus three funded summers." },
+    { "area": "campus", "zh": "前三年必须住校，宿舍按住宿社区（QuadEx）分配，同学之间关系紧密，安全感也比较强。", "en": "Three years of required on-campus living within the QuadEx residential system builds a tight community and a sense of safety." },
+    { "area": "outcomes", "zh": "2025届74%毕业后全职工作，96%在工作、读研或做服务项目；去金融、科技和咨询的人最多。", "en": "In the Class of 2025, 74% were employed full-time and 96% were working, in grad school or in service. Finance, tech and consulting lead." }
+  ],
+  "cons": [
+    { "area": "academics", "zh": "没有认知科学专业，也没有传播学专业；对认知科学感兴趣，只能读心理学、神经科学，或者自己设计跨学科专业。", "en": "There is no Cognitive Science or Communication major. Cognitive science interests go through Psychology, Neuroscience or a self-designed interdisciplinary major." },
+    { "area": "cost", "zh": "2026-27年预估总费用10.3万到10.4万美元，另加4,290美元的强制保险，费用很高。", "en": "The 2026-27 estimated cost is $103,180-$103,975 plus $4,290 mandatory insurance, a very high total cost." },
+    { "area": "location", "zh": "达勒姆不是大城市，离最近的大型实习中心（华盛顿特区）开车约4小时；离校园最近的机场RDU没有直飞中国的航班。", "en": "Durham is not a major metro, and the nearest big hub (DC) is about 4 hours by car. RDU has no China nonstop." },
+    { "area": "money", "zh": "申请时没勾选需要援助，以后都不能再申请；需要援助的国际申请者单独评审录取，属于need-aware。", "en": "If you don't check the aid box when applying, you can never get need-based aid later. Aid-seeking internationals are reviewed in a separate (need-aware) pool." }
+  ],
+
+  "location": {
+    "safety_zh": "杜克有自己的警察局（Duke Police），每周公布治安报告，每年发布Clery安全年报。校园周边的达勒姆部分街区治安一般，晚上建议坐学校巴士或免费的Duke Vans。",
+    "safety_en": "Duke has its own police department, which posts weekly safety summaries and an annual Clery report. Some nearby Durham areas are less safe, so use Duke Transit or the free Duke Vans at night.",
+    "safety_sources": [
+      "https://police.duke.edu/news-stats/",
+      "https://oarc.duke.edu/consumer-information/annual-clery-security-report/",
+      "https://parking.duke.edu/vans/"
+    ],
+    "jan_avg_low_f": 31.8,
+    "jul_avg_high_f": 90.8,
+    "climate_sources": [
+      "https://weather.gov/rah/ClimateNormals1991-2020",
+      "https://www.weather.gov/images/rah/climate/1991-2020%20Normals/Local/RDUMONTHLY.PNG"
+    ],
+    "airport": { "code": "RDU", "name": "Raleigh-Durham International", "drive_minutes": 20 },
+    "china_flights": {
+      "nonstop_airport": "IAD",
+      "drive_minutes_to_it": 270,
+      "routes": ["IAD–PEK (Air China, 2x weekly)"],
+      "sources": [
+        "https://www.flydulles.com/newnonstops2026",
+        "https://www.flychicago.com/SiteCollectionDocuments/O'Hare/ArchivedPDFs/MyFlight/INTLnonstops.pdf"
+      ]
+    },
+    "internship_hub": { "metro": "Washington DC", "drive_minutes": 260 },
+    "hub_note_zh": "当地的三角研究园（RTP）有不少科技、生物医药和数据类公司；但金融、咨询类实习多数要去纽约或华盛顿，通常放在暑假。",
+    "hub_note_en": "Research Triangle Park nearby has tech, biotech and data employers. Finance and consulting internships usually mean summers in NYC or DC."
+  },
+
+  "campus": {
+    "student_faculty_ratio": 7,
+    "pct_classes_under_20": 0.71,
+    "cds_year": "2025-26",
+    "cds_source": "https://ir.provost.duke.edu/sites/default/files/CDS_PDF_2025-2026-20260622-website-published-version.pdf",
+    "housing_guarantee_years": 4,
+    "first_year_live_on_required": true,
+    "housing_zh": "前三年（六个学期）必须住校；新生统一住East Campus。学校说保证全日制本科生都有宿舍，第四年一般也有空位。",
+    "housing_en": "Students must live on campus for three years (six semesters); first-years all live on East Campus. Duke says it guarantees housing to full-time undergrads and generally has space in year four.",
+    "housing_sources": [
+      "https://students.duke.edu/living/housing/first-year-housing/",
+      "https://students.duke.edu/living/housing/housing-assignments/spring-housing/",
+      "https://students.duke.edu/living/housing/upperclass-housing/"
+    ],
+    "intl_pct": 0.111,
+    "china_undergrads": null,
+    "intl_sources": [
+      "https://ir.provost.duke.edu/sites/default/files/CDS_PDF_2025-2026-20260622-website-published-version.pdf"
+    ],
+    "mental_health_zh": "心理咨询中心CAPS免费，工作日有walk-in时段，下班后打电话会转接紧急咨询师；Blue Devils Care提供24/7免费线上心理支持；DukeReach可以帮助处境困难的学生做个案管理。",
+    "mental_health_en": "CAPS is free with weekday walk-in hours, and after-hours calls go to an urgent-care counselor. Blue Devils Care offers free 24/7 telehealth, and DukeReach provides case management.",
+    "mental_health_sources": [
+      "https://students.duke.edu/wellness/caps/",
+      "https://students.duke.edu/wellness/caps/caps-faq/",
+      "https://today.duke.edu/2023/09/quick-guide-student-wellness-resources"
+    ],
+    "intl_support_zh": "Duke Visa Services负责签证和OPT事务，国际生会被自动加入学校保险。没有查到专门的英语写作支持细节。",
+    "intl_support_en": "Duke Visa Services handles immigration and OPT, and internationals are auto-enrolled in student insurance. Details on English/writing support were not verified.",
+    "vibe_zh": "本科约6,500人，规模中等偏小。学术氛围浓，体育文化也很强。小班多，安静的学生能接触到教授，但需要主动争取；本科生做科研的机会很多。",
+    "vibe_en": "About 6,500 undergrads. Strong academic and sports culture. Small classes let quieter students reach faculty if they take the first step, and undergrad research is plentiful."
+  },
+
+  "living": {
+    "car_needed": "helpful",
+    "transit_zh": "免费的C1校车连接东西两个校区；Duke Vans在夜间（大约6:15pm到凌晨2:30）提供免费按需接送；用GoPass可以免费坐GoDurham等公交，但2026-27年是否还免费没有核实。",
+    "transit_en": "The free C1 bus links East and West Campus. Duke Vans give free on-demand night rides (~6:15pm-2:30am). GoPass covers local buses; GoDurham fare-free status for 2026-27 is unconfirmed.",
+    "night_safe_ride": true,
+    "asian_grocery_zh": "达勒姆有Li Ming's Global Mart（3400 Westgate Dr），开车约10到15分钟；最近的H Mart在Cary（1961 High House Rd），开车约30分钟，没车比较麻烦。",
+    "asian_grocery_en": "Li Ming's Global Mart (3400 Westgate Dr, Durham) is about 10-15 minutes by car. H Mart in Cary (1961 High House Rd) is about 30 minutes; a car helps.",
+    "health_insurance_usd": 4290,
+    "health_zh": "国际生会被自动加入学校保险SMIP（Aetna），不能退出，2026-27年学生本人保费4,290美元；拿需求援助的国际生，学校会用助学金支付保费。校内有Student Health。",
+    "health_en": "Internationals are auto-enrolled in Duke SMIP (Aetna) and cannot waive it ($4,290 for 2026-27). Aid recipients get grant aid for the premium. Student Health is on campus.",
+    "living_sources": [
+      "https://parking.duke.edu/buses-vans/",
+      "https://parking.duke.edu/vans/",
+      "https://parking.duke.edu/alternative-transportation/gopass/",
+      "https://go.gallagherstudent.com/-/media/files/gsh/universities/duke-university/2026-2027-duke-university-student-medical-plan-design-and-benefits-brochure-final.pdf",
+      "https://financialaid.duke.edu/international-students/",
+      "https://discoverdurham.com/directory/li-mings-global-market",
+      "https://waltermagazine.com/current-issue/hmart-cary/"
+    ]
+  },
+
+  "cost": {
+    "coa_total_usd": 103975,
+    "coa_year": "2026-27",
+    "summer_housing_zh": "没有核实暑期住校的政策和价格。",
+    "summer_housing_en": "Summer housing policy and cost not verified.",
+    "cost_zh": "官方给的新生总费用是103,180到103,975美元（差别在交通费），不含保险。达勒姆的生活成本比波士顿、纽约低，但房租近年在上涨。",
+    "cost_en": "Official first-year COA is $103,180-$103,975 (transport varies), excluding insurance. Durham living costs are below Boston/NYC, though rents have risen.",
+    "cost_sources": [
+      "https://financialaid.duke.edu/how-aid-calculated/cost-attendance/"
+    ]
+  },
+
+  "academics": {
+    "majors": {
+      "cs": { "offered": true, "name": "Computer Science (AB/BS)", "stem_opt": true, "entry": "open", "zh": "Trinity学院开设，CIP 11.0701，属STEM；是杜克最大的专业之一。", "en": "Offered in Trinity, CIP 11.0701 (STEM). One of Duke's largest majors." },
+      "stats_ds": { "offered": true, "name": "Statistical Science (AB/BS)", "stem_opt": true, "entry": "open", "zh": "CIP 27.0501，属STEM；杜克的统计系实力很强。", "en": "CIP 27.0501 (STEM). Duke's statistics department is strong." },
+      "cogsci": { "offered": false, "name": null, "stem_opt": null, "entry": null, "zh": "没有独立的认知科学专业。可以读心理学（AB/BS）或神经科学，也可以做跨系专业（IDM）或Program II。", "en": "No standalone Cognitive Science major. Options are Psychology (AB/BS), Neuroscience, or an interdepartmental major (IDM) or Program II." },
+      "psych": { "offered": true, "name": "Psychology (AB/BS)", "stem_opt": true, "entry": "open", "zh": "IPEDS（2020-21）把心理学列为42.2799，属STEM；以入学时I-20上的CIP为准。", "en": "IPEDS (2020-21) reports Psychology under CIP 42.2799 (STEM). Confirm the CIP on your I-20." },
+      "comm": { "offered": false, "name": null, "stem_opt": null, "entry": null, "zh": "没有传播学专业；相近的方向有Visual & Media Studies和公共政策。", "en": "No Communication major. Nearby options include Visual & Media Studies and Public Policy." },
+      "econ": { "offered": true, "name": "Economics (AB/BS)", "stem_opt": true, "entry": "open", "zh": "IPEDS把经济学列为45.0603，属STEM；量化训练比较重。", "en": "IPEDS lists Economics under 45.0603 (STEM). The program is quantitatively demanding." }
+    },
+    "undeclared_ok": true,
+    "declare_by_zh": "大二春季（第四学期春假前）",
+    "declare_by_en": "Spring of sophomore year (before spring break, 4th semester)",
+    "switch_zh": "Trinity（文理）和Pratt（工程）之间读满一个学期后就可以申请互转；Trinity内部换专业比较容易。",
+    "switch_en": "After one semester, students can apply to move between Trinity and Pratt. Changing majors within Trinity is easy.",
+    "large_intro_classes_zh": "约71%的课程班不到20人，但有42门课超过100人，比如计算机、经济、化学的入门课。",
+    "large_intro_classes_en": "About 71% of sections are under 20 students, but 42 sections exceed 100, such as intro CS, econ and chemistry.",
+    "academics_sources": [
+      "https://advising.duke.edu/when-declare/",
+      "https://undergraduate.bulletins.duke.edu/pages/h5mSghLMWmQHd4lGKsDy",
+      "https://psychandneuro.duke.edu/undergraduate/majors-minors",
+      "https://educationdata.urban.org/api/v1/college-university/ipeds/completions-cip-6/2021/?unitid=198419&race=99&sex=99&award_level=7",
+      "https://www.ice.gov/doclib/sevis/pdf/stemList2024.pdf",
+      "https://ir.provost.duke.edu/sites/default/files/CDS_PDF_2025-2026-20260622-website-published-version.pdf"
+    ]
+  },
+
+  "outcomes": {
+    "has_coop": false,
+    "internship_zh": "没有co-op。职业中心可以帮忙找实习；2025届毕业生分别进了646家雇主，最常去的工作地点依次是纽约、北卡、加州、马萨诸塞和华盛顿特区。",
+    "internship_en": "No co-op. The Career Center supports internships; the Class of 2025 went to 646 employers. Top locations: NY, NC, CA, MA, DC.",
+    "top_employers": ["Capital One", "JP Morgan Chase", "Bain & Company", "McKinsey & Company", "Microsoft", "Duke University", "Meta", "Morgan Stanley", "Goldman Sachs", "Duke Health"],
+    "median_salary_usd": null,
+    "accelerated_masters": null,
+    "grad_school_zh": "2025届21%毕业后继续读书。雇主名单来自2024届的报告，因为2025届的名单在PDF里是图片，读不出来。",
+    "grad_school_en": "21% of the Class of 2025 continued education. The employer list is the Class of 2024 top ten; the 2025 list is an image in the PDF.",
+    "outcomes_sources": [
+      "https://cdn.careerhub.students.duke.edu/wp-content/uploads/sites/128/2026/04/Career-Center-Senior-Outcomes-2025.pdf",
+      "https://careerhub.students.duke.edu/resources/class-of-2024-outcomes/"
+    ]
+  },
+
+  "money": {
+    "merit_for_intl": "limited",
+    "merit_zh": "Karsh国际奖学金不需要单独申请，覆盖学费、食宿和杂费，外加三个暑期的经费，但要求申请者有资金需求；其他四年制奖学金是否对国际生开放，官网没写。CDS显示国际生也能拿到非需求类资助。",
+    "merit_en": "Karsh (no separate application) covers tuition, room, board and fees plus three funded summers, but requires financial need. Other merit awards' intl eligibility is unstated; CDS reports non-need aid for internationals.",
+    "need_aid_for_intl": "need-aware",
+    "ed_zh": "ED有约束力，ED申请者在12月拿到援助预估。国际生给的是四年援助方案并自动续期；ED录取后不能拿别校的援助来比较。",
+    "ed_en": "ED is binding, and ED aid estimates arrive in December. Internationals get four-year aid awards that renew automatically. ED rules out comparing offers.",
+    "money_sources": [
+      "https://admissions.duke.edu/financial-support/",
+      "https://financialaid.duke.edu/international-students/",
+      "https://ousf.duke.edu/merit-scholarships/karsh-international-scholars-program/",
+      "https://undergraduate.bulletins.duke.edu/policies/financial/financial-support",
+      "https://ir.provost.duke.edu/sites/default/files/CDS_PDF_2025-2026-20260622-website-published-version.pdf"
+    ]
+  }
+}

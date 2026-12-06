@@ -1,0 +1,165 @@
+{
+  "id": "vanderbilt",
+  "updated": "2026-12-03",
+
+  "pros": [
+    { "area": "money", "zh": "国际生可以申请所有学术奖学金（Ingram、Cornelius Vanderbilt），每年约225个名额。", "en": "Internationals are eligible for all merit scholarships (Ingram, Cornelius Vanderbilt), about 225 awards a year." },
+    { "area": "academics", "zh": "Peabody教育学院的认知研究专业（Cognitive Studies，CIP 30.2501，属STEM）以及经济学（45.0603），都可以拿3年OPT。", "en": "Cognitive Studies at Peabody (CIP 30.2501) and Economics (45.0603) are STEM-designated, which means 3-year OPT." },
+    { "area": "campus", "zh": "四年都必须住校：新生住Ingram Commons，有教授住在宿舍里，社区感强，安静的学生也容易被看见。", "en": "Four years on campus: first-years live on Ingram Commons with faculty-in-residence. The strong community helps quiet students get noticed." },
+    { "area": "living", "zh": "离纳什维尔机场BNA开车约15分钟，校园就在城里，冬天比较温和（1月平均最低温约30°F）。", "en": "BNA is about 15 minutes away, campus is in the city, and winters are mild (January average low about 30°F)." },
+    { "area": "academics", "zh": "英语语言中心ELC为非英语母语学生免费提供写作、口语和一对一辅导。", "en": "The English Language Center offers free writing, speaking and one-on-one support for multilingual students." }
+  ],
+  "cons": [
+    { "area": "money", "zh": "2027年秋季入学的学术奖学金申请截止日是2026年12月1日，已经过了；Chancellor's奖学金从2027级起也取消了。", "en": "For fall 2027, the merit scholarship application deadline was Dec 1, 2026 (passed). The Chancellor's Scholarship is discontinued from fall 2027." },
+    { "area": "academics", "zh": "没有统计学专业；新的数据科学BS要到2027年秋季才开放，第一届学生会有些不确定性。", "en": "There is no Statistics major. The new Data Science BS only opens for matriculation in Fall 2027, so expect some first-cohort uncertainty." },
+    { "area": "location", "zh": "纳什维尔没有直飞中国或香港的航班，最近的直飞在芝加哥奥黑尔（只飞香港），回国都要转机。", "en": "Nashville has no China or Hong Kong nonstop. The nearest is Chicago O'Hare (Hong Kong only), so trips home need a connection." },
+    { "area": "cost", "zh": "2026-27年总费用约99,994美元（不含交通和保险），而且国际生的需求援助有限，申请援助会影响录取（need-aware）。", "en": "The 2026-27 COA is about $99,994 before travel and insurance. Need-based aid for internationals is limited and need-aware." },
+    { "area": "living", "zh": "纳什维尔公共交通弱，大型亚洲超市在城南Antioch，没车不方便。", "en": "Nashville's public transit is weak, and the big Asian supermarket is in Antioch, south of the city; a car helps." }
+  ],
+
+  "location": {
+    "safety_zh": "Vanderbilt有自己的公共安全部（Public Safety），并按Clery法案发布安全年报。校园位于纳什维尔市中心附近的West End，夜里出门要注意结伴。没有查到具体犯罪数字。",
+    "safety_en": "Vanderbilt Public Safety runs campus security and publishes Clery reports. Campus is in the city's West End, so use normal urban caution at night. Specific crime counts were not verified.",
+    "safety_sources": [
+      "https://police.vanderbilt.edu/"
+    ],
+    "jan_avg_low_f": 30.1,
+    "jul_avg_high_f": 90.9,
+    "climate_sources": [
+      "https://data.rcc-acis.org/StnData (NOAA ACIS, station NASHVILLE INTL AP USW00013897, 1991-2020 normals)",
+      "https://www.weather.gov/ohx/nowdata"
+    ],
+    "airport": { "code": "BNA", "name": "Nashville International", "drive_minutes": 15 },
+    "china_flights": {
+      "nonstop_airport": "ORD",
+      "drive_minutes_to_it": 450,
+      "routes": ["ORD–HKG (Cathay Pacific)"],
+      "sources": [
+        "https://www.flychicago.com/SiteCollectionDocuments/O'Hare/ArchivedPDFs/MyFlight/INTLnonstops.pdf",
+        "https://news.delta.com/delta-to-increase-pvg-lax-service-frequency-SC"
+      ]
+    },
+    "internship_hub": { "metro": "Atlanta", "drive_minutes": 250 },
+    "hub_note_zh": "纳什维尔本地有医疗、金融和音乐产业；2024届毕业生最多去纳什维尔、纽约、波士顿、芝加哥和亚特兰大。",
+    "hub_note_en": "Nashville itself has healthcare, finance and music industry jobs. The Class of 2024's top job locations were Nashville, New York, Boston, Chicago and Atlanta."
+  },
+
+  "campus": {
+    "student_faculty_ratio": 8,
+    "pct_classes_under_20": 0.574,
+    "cds_year": "2025-26",
+    "cds_source": "https://cdn.vanderbilt.edu/vu-wpfsx/wp-content/uploads/sites/70/2026/07/CDS_2025-2026.xlsx",
+    "housing_guarantee_years": 4,
+    "first_year_live_on_required": true,
+    "housing_zh": "本科生原则上四年都住校。新生统一住Ingram Commons的10个house，高年级住6个residential college，每个college都有教授住在里面。",
+    "housing_en": "All undergraduates live on campus for four years barring special circumstances. First-years live in Ingram Commons houses; upperclassmen live in six residential colleges with faculty heads.",
+    "housing_sources": [
+      "https://www.vanderbilt.edu/student-life/housing-and-dining/",
+      "https://vanderbilt.edu/residentialcolleges/about",
+      "https://www.vanderbilt.edu/150/?p=1384"
+    ],
+    "intl_pct": 0.112,
+    "china_undergrads": null,
+    "intl_sources": [
+      "https://cdn.vanderbilt.edu/vu-wpfsx/wp-content/uploads/sites/70/2026/07/CDS_2025-2026.xlsx"
+    ],
+    "mental_health_zh": "心理咨询中心UCC的大部分服务已经包含在学费里，没有次数上限；工作日10点到16点有当天的紧急咨询；非工作时间打615-322-2571后按1，可以找到值班咨询师。",
+    "mental_health_en": "Most UCC services are covered by tuition and fees with no session cap. Same-day urgent care runs 10am-4pm on weekdays; after hours, call 615-322-2571 and press 1.",
+    "mental_health_sources": [
+      "https://www.vanderbilt.edu/student-care-network/university-counseling-center/about-us/",
+      "https://www.vanderbilt.edu/student-care-network/university-counseling-center/urgent-care/"
+    ],
+    "intl_support_zh": "国际学生办公室ISSS负责签证、OPT和迎新，还有从BNA机场到校的交通指南；英语语言中心ELC免费提供写作和口语辅导。",
+    "intl_support_en": "ISSS handles immigration, OPT, orientation and a BNA arrival guide. The English Language Center offers free writing and speaking consultations.",
+    "vibe_zh": "本科约7,400人。住宿学院制下社区感强，社交活动多（希腊社团也比较活跃），但约43%的课程班在20人或以上。",
+    "vibe_en": "About 7,400 undergrads. Residential colleges build community and social life is active, but about 43% of sections have 20 or more students."
+  },
+
+  "living": {
+    "car_needed": "helpful",
+    "transit_zh": "没有核实学校的夜间接送服务和WeGo公交的学生优惠。纳什维尔公共交通有限，很多人靠Uber或Lyft出行；从机场打车到学校约24到27美元。",
+    "transit_en": "Campus night-ride and WeGo bus details were not verified. Nashville transit is limited and many rely on Uber/Lyft; airport to campus runs about $24-27.",
+    "night_safe_ride": null,
+    "asian_grocery_zh": "Pan-Asia Supermarket在Antioch（5255 Hickory Hollow Pkwy，2026年2月开业），离学校约20到25分钟车程；Nolensville Pike一带还有Interasian Market等小店。",
+    "asian_grocery_en": "Pan-Asia Supermarket opened in Antioch (5255 Hickory Hollow Pkwy) in Feb 2026, about 20-25 minutes by car. Smaller shops like Interasian Market are on Nolensville Pike.",
+    "health_insurance_usd": null,
+    "health_zh": "国际生会被自动加入学校保险SHIP（UnitedHealthcare），可以用同等保险申请豁免；2026-27年保费没有在可读取的页面上找到。",
+    "health_en": "Internationals are auto-enrolled in SHIP (UnitedHealthcare) unless they waive with comparable coverage. The 2026-27 premium was not found on an accessible page.",
+    "living_sources": [
+      "https://www.vanderbilt.edu/isss/transportation-options-from-nashville-international-airport-bna/",
+      "https://www.vanderbilt.edu/stuaccts/insurance/health-insurance/",
+      "https://myahpcare.com/wp-content/uploads/Vanderbilt_PHF_DOM-UG-26-27.pdf",
+      "https://sumnercountysource.com/pan-asia-supermarket-of-nashville-opens/",
+      "https://startpage.mapquest.com/us/tennessee/interasian-market-deli-5081538"
+    ]
+  },
+
+  "cost": {
+    "coa_total_usd": 99994,
+    "coa_year": "2026-27",
+    "summer_housing_zh": "没有核实暑期住校的政策和价格。",
+    "summer_housing_en": "Summer housing policy and cost not verified.",
+    "cost_zh": "直接费用96,896美元，加上书本和个人开支3,098美元；交通另算，没有列出保险。纳什维尔的生活成本在南方算偏高，但低于纽约和波士顿。",
+    "cost_en": "Direct costs are $96,896 plus $3,098 for books and personal expenses; transport is extra and insurance is not listed. Nashville is pricier than much of the South but below NYC or Boston.",
+    "cost_sources": [
+      "https://www.vanderbilt.edu/financialaid/costs-undergraduate/",
+      "https://cdn.vanderbilt.edu/vu-wpfsx/wp-content/uploads/sites/70/2026/07/CDS_2025-2026.xlsx"
+    ]
+  },
+
+  "academics": {
+    "majors": {
+      "cs": { "offered": true, "name": "Computer Science (BS, Engineering; BA, College of Connected Computing)", "stem_opt": true, "entry": "open", "zh": "CIP 11.0701，属STEM。计算机系正在并入新成立的互联计算学院（College of Connected Computing）。", "en": "CIP 11.0701 (STEM). The department is moving into the new College of Connected Computing." },
+      "stats_ds": { "offered": true, "name": "Data Science (BS)", "stem_opt": true, "entry": null, "zh": "2027年秋季才开放申报，CIP 30.7001（STEM）；没有单独的统计学专业。", "en": "Opens for matriculation in Fall 2027, CIP 30.7001 (STEM). There is no standalone statistics major." },
+      "cogsci": { "offered": true, "name": "Cognitive Studies (Peabody College)", "stem_opt": true, "entry": "open", "zh": "Peabody教育学院开设，CIP 30.2501（STEM），偏儿童认知和发展方向。", "en": "Peabody major, CIP 30.2501 (STEM), with an emphasis on child cognition and development." },
+      "psych": { "offered": true, "name": "Psychology (BA, Arts & Science)", "stem_opt": false, "entry": "open", "zh": "文理学院开设，CIP 42.0101，非STEM；Peabody的儿童发展专业（42.2703）属STEM。", "en": "Arts & Science, CIP 42.0101, not STEM. Peabody's Child Development (42.2703) is STEM." },
+      "comm": { "offered": true, "name": "Communication Studies (BA)", "stem_opt": false, "entry": "open", "zh": "文理学院开设，CIP 09.0101，非STEM；偏修辞和公共表达，有4+1本硕项目。", "en": "Arts & Science, CIP 09.0101, not STEM. Focuses on rhetoric and public speaking; 4+1 BA/MA options exist." },
+      "econ": { "offered": true, "name": "Economics (BA)", "stem_opt": true, "entry": "open", "zh": "IPEDS把经济学列为45.0603，属STEM。", "en": "IPEDS lists Economics under 45.0603 (STEM)." }
+    },
+    "undeclared_ok": true,
+    "declare_by_zh": "大二春假前",
+    "declare_by_en": "Before spring break of sophomore year",
+    "switch_zh": "读满至少一个学期、达到大二身份后，可以申请在文理、工程、Peabody和互联计算学院之间转院，需要满足目标学院的要求。",
+    "switch_en": "After at least one semester and reaching sophomore standing, students can apply to transfer between Arts & Science, Engineering, Peabody and Connected Computing if they meet the target school's requirements.",
+    "large_intro_classes_zh": "约57%的课程班不到20人，41门课超过100人。",
+    "large_intro_classes_en": "About 57% of sections are under 20 students; 41 sections exceed 100.",
+    "academics_sources": [
+      "https://as.vanderbilt.edu/internal/policies/declaring-major.php",
+      "https://registrar.vanderbilt.edu/intra-university-transfers",
+      "https://computing.vanderbilt.edu/data-science-major/",
+      "https://as.vanderbilt.edu/psychology/faq/",
+      "https://educationdata.urban.org/api/v1/college-university/ipeds/completions-cip-6/2021/?unitid=221999&race=99&sex=99&award_level=7",
+      "https://www.ice.gov/doclib/sevis/pdf/stemList2024.pdf",
+      "https://cdn.vanderbilt.edu/vu-wpfsx/wp-content/uploads/sites/70/2026/07/CDS_2025-2026.xlsx"
+    ]
+  },
+
+  "outcomes": {
+    "has_coop": false,
+    "internship_zh": "没有co-op。2024届93%毕业后有明确去向，平均起薪约8.5万美元，最多去纳什维尔、纽约和波士顿。",
+    "internship_en": "No co-op. In the Class of 2024, 93% had a career outcome, with a mean salary of $85K; top locations were Nashville, New York and Boston.",
+    "top_employers": ["Capital One", "Deloitte", "Amazon", "PwC", "U.S. Navy", "Microsoft", "KPMG", "Bank of America", "JPMorgan Chase", "McKinsey & Co."],
+    "median_salary_usd": null,
+    "accelerated_masters": true,
+    "grad_school_zh": "2024届24%毕业后继续读书，最多读的是本校Vanderbilt；文理学院有4+1本硕项目。",
+    "grad_school_en": "24% of the Class of 2024 continued education, most often at Vanderbilt itself. Arts & Science offers 4+1 BA/MA programs.",
+    "outcomes_sources": [
+      "https://cdn.vanderbilt.edu/vu-wpfsx/wp-content/uploads/sites/37/2025/09/LIVE-DOC-Class-of-2024-Outcomes-One-Pager.pdf"
+    ]
+  },
+
+  "money": {
+    "merit_for_intl": "yes",
+    "merit_zh": "Ingram和Cornelius Vanderbilt奖学金国际生都可以申请，大约1%的申请者拿到；2027年秋季入学的申请截止日是2026年12月1日。CDS显示有266名国际生拿到校方资助，平均每人79,879美元。",
+    "merit_en": "Ingram and Cornelius Vanderbilt scholarships are open to internationals, and about 1% of applicants win. The fall 2027 deadline was Dec 1, 2026. Per CDS, 266 internationals got aid averaging $79,879.",
+    "need_aid_for_intl": "need-aware",
+    "ed_zh": "ED I和ED II都有约束力，被录取必须撤掉其他学校的申请；ED申请者的援助和奖学金评审标准与RD相同。",
+    "ed_en": "ED I and ED II are both binding: if admitted, you withdraw all other applications. ED applicants get the same aid and merit review as RD.",
+    "money_sources": [
+      "https://www.vanderbilt.edu/financialaid/international/",
+      "https://www.vanderbilt.edu/scholarships/faq/",
+      "https://admissions.vanderbilt.edu/apply/",
+      "https://cdn.vanderbilt.edu/vu-wpfsx/wp-content/uploads/sites/70/2026/07/CDS_2025-2026.xlsx"
+    ]
+  }
+}

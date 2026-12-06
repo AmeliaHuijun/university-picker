@@ -1,0 +1,259 @@
+{
+  "id": "uw-madison",
+  "updated": "2026-12-05",
+  "pros": [
+    {
+      "area": "academics",
+      "zh": "统计学（27.0501）和数据科学（30.7001）本科都在学校官方CIP表中标为STEM OPT合格，计算机（11.0101）同样合格，数据方向资源很强。",
+      "en": "Statistics (27.0501), Data Science (30.7001) and Computer Sciences (11.0101) are all marked STEM OPT eligible in UW's official CIP list."
+    },
+    {
+      "area": "cost",
+      "zh": "2026-27非本州住校官方总预算约65,120美元，比私立名校低约3万美元；学生保险国际生年费仅1,572美元。",
+      "en": "Official 2026-27 nonresident on-campus budget is about $65,120, roughly $30k below top privates; international SHIP is $1,572/yr."
+    },
+    {
+      "area": "academics",
+      "zh": "可以不定专业入学，只需在修满86学分前（通常大三结束前）申报，探索时间充裕。",
+      "en": "Students may explore and must declare by 86 credits (typically end of junior year), giving plenty of time to decide."
+    },
+    {
+      "area": "campus",
+      "zh": "心理咨询免费，24/7危机热线（608-265-5600按9），还有Let's Talk免预约咨询和Uwill线上咨询。",
+      "en": "Free counseling at UHS, a 24/7 crisis line (608-265-5600, option 9), drop-in Let's Talk sessions and Uwill virtual counseling."
+    },
+    {
+      "area": "living",
+      "zh": "校园公交80/81/82/84路免费，无需买车；新生只要按期提交合同即保证有宿舍。",
+      "en": "Campus bus routes 80/81/82/84 are free and no car is needed; first-years who meet the contract deadline are guaranteed housing."
+    }
+  ],
+  "cons": [
+    {
+      "area": "money",
+      "zh": "学校表示国际新生“很不可能”获得第一年奖学金，L&S对国际新生没有奖学金，也无需求助学金；大二起才可申请部分奖学金。",
+      "en": "UW says first-year international scholarships are 'very unlikely'; L&S offers none to incoming internationals and there is no need-based aid."
+    },
+    {
+      "area": "campus",
+      "zh": "本科约3.9万人，师生比18:1，2024年秋有383个百人以上的本科课程，只有约42%的课程在20人以下，内向学生需主动寻找导师。",
+      "en": "~39,000 undergrads, 18:1 ratio, 383 sections of 100+ in fall 2024 and only ~42% under 20; quieter students must seek out mentors."
+    },
+    {
+      "area": "location",
+      "zh": "冬季严寒（1月平均最低约12°F/-11°C）；最近的中国/香港直飞在芝加哥O'Hare（约2.5小时车程），且只有国泰飞香港。",
+      "en": "Harsh winters (Jan avg low ~12°F); nearest China/HK nonstop is Chicago O'Hare (~2.5 hr drive), and it only has Cathay to Hong Kong."
+    },
+    {
+      "area": "academics",
+      "zh": "心理学（42.0101）、经济学（45.0601）、传播艺术（09.0101）在学校CIP表中不符合STEM OPT，只有12个月OPT；没有认知科学本科专业。",
+      "en": "Psychology (42.0101), Economics (45.0601) and Communication Arts (09.0101) are not STEM OPT eligible per UW's list; no cogsci major."
+    },
+    {
+      "area": "living",
+      "zh": "宿舍只保证第一年，学校表示大多数老生无法续住，需在校外租房。",
+      "en": "Housing is only guaranteed for the first year; UW says it does not expect to house most returning students, so plan to rent off campus."
+    }
+  ],
+  "location": {
+    "safety_zh": "校园由UW警察局（UWPD）负责，提供BadgerSAFE安全App和免费的SAFEwalk夜间陪同步行服务。本次未能核实最新Clery报告中的具体犯罪数字。",
+    "safety_en": "UW Police (UWPD) patrol campus; the BadgerSAFE app and free SAFEwalk night walking escorts are available. We did not verify current Clery crime counts.",
+    "safety_sources": [
+      "https://uwpd.wisc.edu/",
+      "https://transportation.wisc.edu/transportation-options/safewalk/"
+    ],
+    "jan_avg_low_f": 12,
+    "jul_avg_high_f": 82,
+    "climate_sources": [
+      "https://data.rcc-acis.org/StnData?params={\"sid\":\"MSN\",\"sdate\":\"2020-01\",\"edate\":\"2020-12\",\"elems\":[{\"name\":\"maxt\",\"interval\":\"mly\",\"duration\":\"mly\",\"reduce\":\"mean\",\"normal\":\"91\"},{\"name\":\"mint\",\"interval\":\"mly\",\"duration\":\"mly\",\"reduce\":\"mean\",\"normal\":\"91\"}]}"
+    ],
+    "airport": {
+      "code": "MSN",
+      "name": "Dane County Regional Airport",
+      "drive_minutes": 15
+    },
+    "china_flights": {
+      "nonstop_airport": "ORD",
+      "drive_minutes_to_it": 150,
+      "routes": [
+        "ORD–HKG (Cathay Pacific, daily)"
+      ],
+      "sources": [
+        "https://www.flightconnections.com/flights-from-ord-to-hkg",
+        "https://www.flightconnections.com/flights-from-ord-to-pek",
+        "https://www.flightconnections.com/flights-from-ord-to-pvg"
+      ]
+    },
+    "internship_hub": {
+      "metro": "Chicago",
+      "drive_minutes": 150
+    },
+    "hub_note_zh": "麦迪逊本地以州政府、医疗系统和Epic等软件公司为主；金融、咨询、大型科技岗位多在芝加哥，暑期实习通常需要异地。",
+    "hub_note_en": "Madison employers are mostly state government, health systems and firms like Epic; finance/consulting/tech usually means summers in Chicago or beyond."
+  },
+  "campus": {
+    "student_faculty_ratio": 18,
+    "pct_classes_under_20": 0.42,
+    "cds_year": "2024-25",
+    "cds_source": "https://uwmadison.box.com/s/cm3r7gc83w3eqjotfbva111dnin6toer",
+    "housing_guarantee_years": 1,
+    "first_year_live_on_required": false,
+    "housing_zh": "新生在录取后按期提交合同和预付款即保证有床位（不保证楼栋）；官网未写新生必须住校。大多数老生无法续住，大二起多数在校外租房。",
+    "housing_en": "First-years who submit the contract and payment on time are guaranteed a space (not a hall); no live-on rule stated. Most returning students cannot stay.",
+    "housing_sources": [
+      "https://www.housing.wisc.edu/undergraduate/assignments/"
+    ],
+    "intl_pct": 0.102,
+    "china_undergrads": null,
+    "intl_sources": [
+      "https://uwmadison.box.com/s/cm3r7gc83w3eqjotfbva111dnin6toer",
+      "https://iss.wisc.edu/about/"
+    ],
+    "mental_health_zh": "UHS心理咨询免费，单次50分钟，未见次数限制；24/7危机热线608-265-5600（按9）；有Let's Talk免预约和Uwill线上咨询。未公布等待时间。",
+    "mental_health_en": "UHS counseling is free (50-min sessions, no stated cap); 24/7 crisis line 608-265-5600 option 9; Let's Talk drop-ins and Uwill. Waits unpublished.",
+    "mental_health_sources": [
+      "https://www.uhs.wisc.edu/mental-health/"
+    ],
+    "intl_support_zh": "International Student Services（ISS）服务全校7000多名国际学生，负责新生国际学生说明会（ISO）、OPT/STEM OPT，并有PEACE英语与文化交流项目。",
+    "intl_support_en": "International Student Services serves 7,000+ international students: orientation (ISO), OPT/STEM OPT advising and the PEACE English exchange.",
+    "vibe_zh": "典型大型公立研究型大学，校园生活和体育氛围浓厚；资源很多，但大课多，导师关系和科研机会需要学生主动争取。",
+    "vibe_en": "Classic big public research university with strong campus/sports culture; many resources, but large classes mean mentoring and research must be actively sought."
+  },
+  "living": {
+    "car_needed": "no",
+    "transit_zh": "校园公交80/81/82/84路对所有人免费，学生可买补贴的Madison Metro公交卡；SAFEwalk提供夜间陪同步行（不是接送车），冬季19:00–次日1:00。",
+    "transit_en": "Campus routes 80/81/82/84 are free; students can get subsidized Metro passes. SAFEwalk offers night walking escorts (not rides), 7pm–1am Oct–Mar.",
+    "night_safe_ride": false,
+    "asian_grocery_zh": "本次未能从官方来源核实麦迪逊亚洲超市的名称和位置；芝加哥有大型亚洲超市，但需约2.5小时车程。",
+    "asian_grocery_en": "We could not verify specific Asian grocery stores in Madison from a source we opened; large Asian markets exist in the Chicago area (~2.5 hr drive).",
+    "health_insurance_usd": 1572,
+    "health_zh": "国际生必须有学校认可的保险，SHIP国际生计划2026-27学生本人年费1,572美元；校内University Health Services（UHS）提供门诊和心理服务。",
+    "health_en": "International students must carry approved insurance; 2026-27 international SHIP is $1,572 (student only). UHS offers on-campus medical and mental care.",
+    "living_sources": [
+      "https://transportation.wisc.edu/transportation-options/bus/",
+      "https://transportation.wisc.edu/transportation-options/safewalk/",
+      "https://www.uhs.wisc.edu/wp-content/uploads/2026/06/SHIP-Intl-Plan-Doc-26-27-6-1-26.pdf",
+      "https://www.uhs.wisc.edu/ship/international"
+    ]
+  },
+  "cost": {
+    "coa_total_usd": 65120,
+    "coa_year": "2026-27",
+    "summer_housing_zh": "大学宿舍官网提到暑期项目和会议住宿，但我们未能核实本科生暑期留宿的资格和价格。",
+    "summer_housing_en": "University Housing mentions summer program/conference stays, but we could not verify summer residence eligibility or rates for undergrads.",
+    "cost_zh": "非本州住校预算：学费杂费45,518+食宿14,994+教材700+个人2,618+交通1,222+贷款费68美元；新生另有330美元新生费，国际生另有国际学生服务费。麦迪逊生活成本中等。",
+    "cost_en": "Nonresident budget: tuition/fees $45,518, room/board $14,994, plus books, personal, travel. Add $330 new-student fee and intl fees. Moderate living costs.",
+    "cost_sources": [
+      "https://financialaid.wisc.edu/cost-of-attendance/",
+      "https://www.housing.wisc.edu/",
+      "https://visp.wisc.edu/cost/"
+    ]
+  },
+  "academics": {
+    "majors": {
+      "cs": {
+        "offered": true,
+        "name": "Computer Sciences (BA/BS)",
+        "stem_opt": true,
+        "entry": "gpa-gate",
+        "zh": "CIP 11.0101，STEM OPT合格。申报需：修完COMP SCI 300和MATH 222、编程课BC以上、UW课程GPA≥2.25（Guide）；数学课要求各页略有出入。",
+        "en": "CIP 11.0101, STEM OPT eligible. Declaring needs CS 300 and MATH 222 credit, BC+ in intro programming, and UW GPA >=2.25 (Guide); math course wording varies by page."
+      },
+      "stats_ds": {
+        "offered": true,
+        "name": "Statistics (BA/BS); Data Science (BA/BS)",
+        "stem_opt": true,
+        "entry": null,
+        "zh": "统计学（27.0501）与数据科学（30.7001）均为STEM OPT合格；统计系历史悠久，很适合数据方向。申报要求未能核实。",
+        "en": "Statistics (27.0501) and Data Science (30.7001) are both STEM OPT eligible; a strong fit for data careers. Declaration rules not verified."
+      },
+      "cogsci": {
+        "offered": false,
+        "name": null,
+        "stem_opt": null,
+        "entry": null,
+        "zh": "学校CIP表中没有认知科学本科专业；相近可考虑心理学加统计/计算机，或神经生物学（26.1501，STEM合格）。",
+        "en": "No cognitive science bachelor's appears in UW's CIP list; alternatives are psychology plus stats/CS, or Neurobiology (26.1501, STEM eligible)."
+      },
+      "psych": {
+        "offered": true,
+        "name": "Psychology (BA/BS)",
+        "stem_opt": false,
+        "entry": null,
+        "zh": "CIP 42.0101，学校标为不符合STEM OPT（只有12个月OPT），即使是BS也一样。申报要求未能核实。",
+        "en": "CIP 42.0101, marked not STEM OPT eligible by UW (12-month OPT only), even for the BS. Declaration rules not verified."
+      },
+      "comm": {
+        "offered": true,
+        "name": "Communication Arts (BA/BS); Journalism (BA/BS)",
+        "stem_opt": false,
+        "entry": null,
+        "zh": "传播艺术（09.0101）和新闻（09.0401）在学校CIP表中均不符合STEM OPT。申报方式未能核实。",
+        "en": "Communication Arts (09.0101) and Journalism (09.0401) are both not STEM OPT eligible per UW's list. Entry process not verified."
+      },
+      "econ": {
+        "offered": true,
+        "name": "Economics (BA/BS)",
+        "stem_opt": false,
+        "entry": null,
+        "zh": "CIP 45.0601，不符合STEM OPT；如想要3年OPT，可考虑经济+统计/数据科学双专业（以I-20主专业为准）。",
+        "en": "CIP 45.0601, not STEM OPT eligible; pairing with Statistics or Data Science may help, but OPT follows the primary major on the I-20."
+      }
+    },
+    "undeclared_ok": true,
+    "declare_by_zh": "修满86学分前（通常大三结束前）",
+    "declare_by_en": "By 86 credits (typically end of junior year)",
+    "switch_zh": "大部分专业在修完先修课后申报；部分专业或学院（如商学院）需单独申请录取，跨学院双专业有限制。",
+    "switch_en": "Most majors are declared after prerequisites; some schools/majors (e.g., Business) require a separate application, and cross-college double majors are limited.",
+    "large_intro_classes_zh": "大课很多：2024年秋383个本科课程超过100人、430个在50–99人之间，入门课常为大讲座加小组讨论课。",
+    "large_intro_classes_en": "Many big lectures: in fall 2024, 383 undergrad sections had 100+ students and 430 had 50–99; intro courses often pair lectures with discussion sections.",
+    "academics_sources": [
+      "https://viz.wisc.edu/views/UW-MadisonProgramArraywithCIPCodes/CurrentCIPAssignments",
+      "https://iss.wisc.edu/employment/f1-employment/f-1-opt-stem-extension/",
+      "https://advising.wisc.edu/majors-certificates/",
+      "https://www.cs.wisc.edu/undergraduate/undergraduate-faqs/",
+      "https://uwmadison.box.com/s/cm3r7gc83w3eqjotfbva111dnin6toer",
+      "https://www.ice.gov/doclib/sevis/pdf/stemList2024.pdf",
+      "https://guide.wisc.edu/undergraduate/letters-science/computer-sciences/computer-sciences-bs/"
+    ]
+  },
+  "outcomes": {
+    "has_coop": false,
+    "internship_zh": "文理学院的SuccessWorks提供职业课程、免预约咨询、招聘会和无薪实习资助；2024-25届本科毕业生报告的雇主超过2,354家。",
+    "internship_en": "L&S SuccessWorks offers career courses, drop-in advising, fairs and funding for unpaid internships; 2024-25 grads reported 2,354 unique employers.",
+    "top_employers": [
+      "UW-Madison",
+      "Epic",
+      "UW Health",
+      "State of Wisconsin",
+      "Techtronic Industries",
+      "Amazon",
+      "Madison Metropolitan School District",
+      "Thermo Fisher Scientific",
+      "Deloitte",
+      "EY"
+    ],
+    "median_salary_usd": null,
+    "accelerated_masters": null,
+    "grad_school_zh": "2024-25届毕业生中约30%计划读研或继续深造（了解率70%）；本次未核实本硕连读项目。",
+    "grad_school_en": "About 30% of 2024-25 bachelor's grads planned graduate or continuing education (70% knowledge rate); accelerated master's options not verified.",
+    "outcomes_sources": [
+      "https://data.wisc.edu/first-destination-survey/",
+      "https://successworks.wisc.edu/"
+    ]
+  },
+  "money": {
+    "merit_for_intl": "limited",
+    "merit_zh": "学校称国际新生获第一年奖学金“很不可能”；L&S不给国际新生奖学金，King-Morgridge奖学金不面向中国学生。大二起可申请部分校内奖学金。",
+    "merit_en": "UW says a first-year scholarship for internationals is 'very unlikely'; L&S has none for incoming internationals. Some scholarships open from the second year.",
+    "need_aid_for_intl": "none",
+    "ed_zh": "没有ED，只有不绑定的EA（11月1日截止，1月31日出结果），可以自由比较各校录取和费用。",
+    "ed_en": "No Early Decision; only non-binding Early Action (Nov 1 deadline, Jan 31 notification), so offers can be compared freely.",
+    "money_sources": [
+      "https://admissions.wisc.edu/international-scholarships/",
+      "https://financialaid.wisc.edu/types-of-aid/scholarships/",
+      "https://scholarships.ls.wisc.edu/incoming-freshmen/",
+      "https://uwmadison.box.com/s/cm3r7gc83w3eqjotfbva111dnin6toer"
+    ]
+  }
+}

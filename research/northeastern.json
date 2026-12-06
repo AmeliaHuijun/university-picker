@@ -1,0 +1,266 @@
+{
+  "id": "northeastern",
+  "updated": "2026-12-05",
+  "pros": [
+    {
+      "area": "outcomes",
+      "zh": "带薪co-op是核心：通常大二起可做6个月全职工作，四年内最多2次，雇主遍布波士顿及全球，非常适合想做数据/应用型实习的学生。",
+      "en": "Paid six-month co-ops are built in: usually starting in sophomore year, up to two in four years, with thousands of employer partners in Boston and beyond."
+    },
+    {
+      "area": "location",
+      "zh": "位于波士顿市中心，地铁可达唐人街与剑桥；Logan机场约15分钟车程，有直飞香港（国泰）和北京（海航）的航班。",
+      "en": "Central Boston campus on the subway; Logan Airport is ~15 min away with nonstop flights to Hong Kong (Cathay) and Beijing (Hainan)."
+    },
+    {
+      "area": "academics",
+      "zh": "可以未定专业入学（Explore项目），大二结束前申报；有大量跨学科组合专业，如计算机+认知心理、数据科学+心理、语言学+心理。",
+      "en": "Undeclared entry via the Explore Program (declare by end of sophomore year) and many combined majors, e.g. CS + Cognitive Psychology, Data Science + Psychology."
+    },
+    {
+      "area": "outcomes",
+      "zh": "学校报告2024届96%毕业生在九个月内就业或读研；招聘名单包括亚马逊、苹果、谷歌、微软、德勤、富达等。",
+      "en": "NU reports 96% of the class of 2024 employed or in grad school within nine months; hirers include Amazon, Apple, Google, Microsoft, Deloitte."
+    },
+    {
+      "area": "campus",
+      "zh": "全职学生可通过Find@Northeastern（Uwill）获得24/7紧急心理支持和不限次数的免费咨询，支持多语言与国际时区。",
+      "en": "Full-time students get 24/7 urgent mental-health support and unlimited free counseling through Find@Northeastern (Uwill)."
+    }
+  ],
+  "cons": [
+    {
+      "area": "money",
+      "zh": "国际生不能申请需求助学金；国际学者奖学金最高每年2.8万美元，竞争激烈且不覆盖总费用。",
+      "en": "No need-based aid for internationals; the International Scholars Award is competitive and capped at $28,000/yr, far below the ~$98k cost."
+    },
+    {
+      "area": "cost",
+      "zh": "2026-27官方总费用约98,322美元，加上波士顿房租和生活成本高，费用很高。",
+      "en": "Official 2026-27 cost of attendance is $98,322, and Boston rents and daily costs are among the highest in the US."
+    },
+    {
+      "area": "campus",
+      "zh": "本科约2.2万人，师生比15:1，约一半课程在20人以下；需要主动找导师和co-op顾问，不会自动被关注。",
+      "en": "~22,400 undergrads, 15:1 student-faculty ratio, about half of class sections under 20; mentoring requires initiative."
+    },
+    {
+      "area": "academics",
+      "zh": "没有独立的“认知科学”专业，只有组合专业；一般心理学等专业的STEM OPT资格需按I-20上的CIP代码确认。",
+      "en": "No standalone cognitive science major (only combined majors); STEM OPT status of psychology/economics must be checked by the CIP code on the I-20."
+    },
+    {
+      "area": "living",
+      "zh": "部分录取学生会被安排第一学期在海外（NUin）或奥克兰校区，而非直接在波士顿，需提前了解签证和住宿影响。",
+      "en": "Some admits start in NUin (abroad) or at the Oakland campus rather than Boston, which affects first-year housing and logistics."
+    }
+  ],
+  "location": {
+    "safety_zh": "城市校园，有自己的警察局（NUPD）。2025年安全报告显示2024年波士顿校区Clery报告共73起（2022年为102起）。NUPD为校外学生提供夜间RedEye安全接送。",
+    "safety_en": "Urban campus with its own police (NUPD). The 2025 Clery report lists 73 Boston-campus reports for 2024 (102 in 2022). NUPD runs the RedEye night safety van.",
+    "safety_sources": [
+      "https://nupd.northeastern.edu/wp-content/uploads/2025-Boston-ASR.pdf",
+      "https://huntnewsnu.com/88928/campus/northeastern-released-its-2025-annual-security-report-heres-a-breakdown/",
+      "https://nupd.northeastern.edu/our-services/safety-escort-services/"
+    ],
+    "jan_avg_low_f": 23,
+    "jul_avg_high_f": 82,
+    "climate_sources": [
+      "https://data.rcc-acis.org/StnData?params={\"sid\":\"BOS\",\"sdate\":\"2020-01\",\"edate\":\"2020-12\",\"elems\":[{\"name\":\"maxt\",\"interval\":\"mly\",\"duration\":\"mly\",\"reduce\":\"mean\",\"normal\":\"91\"},{\"name\":\"mint\",\"interval\":\"mly\",\"duration\":\"mly\",\"reduce\":\"mean\",\"normal\":\"91\"}]}"
+    ],
+    "airport": {
+      "code": "BOS",
+      "name": "Boston Logan International Airport",
+      "drive_minutes": 15
+    },
+    "china_flights": {
+      "nonstop_airport": "BOS",
+      "drive_minutes_to_it": 15,
+      "routes": [
+        "BOS–HKG (Cathay Pacific, daily)",
+        "BOS–PEK (Hainan Airlines, about 3x weekly)"
+      ],
+      "sources": [
+        "https://www.flightconnections.com/flights-from-bos-to-hkg",
+        "https://www.flightconnections.com/flights-from-bos-to-pek"
+      ]
+    },
+    "internship_hub": {
+      "metro": "Boston",
+      "drive_minutes": 0
+    },
+    "hub_note_zh": "学校就在波士顿，周边有生物医药、金融、咨询、科技公司和医院，co-op可在本地全职进行，也可去纽约、西雅图等地。",
+    "hub_note_en": "Campus is in Boston itself, near biotech, finance, consulting, tech and hospital employers; co-ops can be local or in other cities."
+  },
+  "campus": {
+    "student_faculty_ratio": 15,
+    "pct_classes_under_20": 0.5,
+    "cds_year": "2025-26",
+    "cds_source": "https://uds.northeastern.edu/facts/common-data-set",
+    "housing_guarantee_years": 2,
+    "first_year_live_on_required": true,
+    "housing_zh": "波士顿秋季入学的新生须在大一、大二住校（co-op或海外学习离开波士顿时除外）；大三起不保证宿舍，多数人租校外公寓。",
+    "housing_en": "Fall Boston entrants must live in university housing in years 1–2 (unless away on co-op/abroad); later years are not guaranteed and many rent off campus.",
+    "housing_sources": [
+      "https://housing.northeastern.edu/residency-waiver/",
+      "https://admissions.northeastern.edu/student-life/housing-residential-life"
+    ],
+    "intl_pct": 0.126,
+    "china_undergrads": null,
+    "intl_sources": [
+      "https://uds.northeastern.edu/facts/common-data-set"
+    ],
+    "mental_health_zh": "UHCS提供当天门诊和心理健康支持；全职学生可通过Find@Northeastern/Uwill获得24/7电话紧急支持和不限次数的免费咨询，另有Togetherall同伴社区。",
+    "mental_health_en": "UHCS offers same-day visits and mental-health support; full-time students get 24/7 phone support and unlimited free counseling via Find@Northeastern/Uwill.",
+    "mental_health_sources": [
+      "https://northeastern.edu/uhcs/find-at-northeastern/",
+      "https://news.northeastern.edu/2026/01/16/health-and-wellness-resources-for-students-2026/"
+    ],
+    "intl_support_zh": "国际学生由Office of Global Services（OGS）负责签证、CPT/OPT和STEM OPT；co-op需按OGS流程办理工作授权。",
+    "intl_support_en": "The Office of Global Services handles F-1 status, CPT for co-ops, OPT and STEM OPT; it publishes step-by-step guides and e-forms.",
+    "vibe_zh": "大型、节奏快、偏职业导向的城市大学。每个专业都有co-op顾问一对一指导找工作，但课堂外的导师关系需要学生主动争取。",
+    "vibe_en": "Large, fast-paced, career-focused urban school. Each major has co-op coordinators who advise one-on-one, but faculty mentoring takes initiative."
+  },
+  "living": {
+    "car_needed": "no",
+    "transit_zh": "校园紧邻MBTA橙线和绿线，地铁可到市中心、唐人街和剑桥；NUPD的RedEye夜间接送面向校外约两英里内住户。",
+    "transit_en": "Campus sits on the MBTA Orange and Green lines; NUPD's RedEye van gives evening rides for students living off campus within about 2 miles.",
+    "night_safe_ride": true,
+    "asian_grocery_zh": "波士顿唐人街有多家中式超市，橙线可达；H Mart在剑桥中央广场（581 Massachusetts Ave），乘地铁可到。",
+    "asian_grocery_en": "Boston's Chinatown (Orange Line) has Chinese grocers; H Mart is at 581 Massachusetts Ave in Central Square, Cambridge, reachable by subway.",
+    "health_insurance_usd": 3049,
+    "health_zh": "校内University Health and Counseling Services（UHCS）提供当天门诊；学生保险NUSHP 2026-27学生本人年费3,049美元。",
+    "health_en": "On-campus UHCS offers same-day routine and acute visits; the NUSHP student-only premium for 2026-27 is $3,049.",
+    "living_sources": [
+      "https://studenthealthplan.northeastern.edu/effective-dates-costs",
+      "https://nupd.northeastern.edu/our-services/safety-escort-services/",
+      "https://bu.edu/diversity/r-diversity-culture/h-mart",
+      "https://northeastern.edu/uhcs/find-at-northeastern/"
+    ]
+  },
+  "cost": {
+    "coa_total_usd": 98322,
+    "coa_year": "2026-27",
+    "summer_housing_zh": "学生可在暑期（Summer A/B）申请校内住宿，常用于co-op或暑课；每个暑期学段房费约为一学期的一半（2025年约2,800–4,300美元/学段）。",
+    "summer_housing_en": "Summer housing (Summer A/B) is available, often used during co-ops; each summer term costs about half a semester (2025: ~$2,800–4,300 per term).",
+    "cost_zh": "官方预算：学费71,050+杂费1,650+住宿13,612+餐费9,210+书本/个人/交通约2,800美元。波士顿生活成本在全美最高之列，校外租房尤其贵。",
+    "cost_en": "Budget: tuition $71,050, fees $1,650, housing $13,612, meals $9,210, plus ~$2,800 books/personal/transport. Boston living costs are very high.",
+    "cost_sources": [
+      "https://admissions.northeastern.edu/cost-financial-aid",
+      "https://housing.northeastern.edu/rates/",
+      "https://housing.northeastern.edu/wp-content/uploads/2025/03/Summer-2025-Rates.pdf"
+    ]
+  },
+  "academics": {
+    "majors": {
+      "cs": {
+        "offered": true,
+        "name": "Computer Science (BS, Khoury College)",
+        "stem_opt": true,
+        "entry": "gpa-gate",
+        "zh": "Khoury计算机学院实力强，co-op机会多；内转需总GPA≥2.0并满足过渡要求。计算机类CIP 11.0701在STEM名单，本校实际代码以I-20为准。",
+        "en": "Strong Khoury College with many co-ops; transfer in needs >=2.0 GPA plus transition criteria. CS CIP 11.0701 is STEM-listed; confirm NU code on the I-20."
+      },
+      "stats_ds": {
+        "offered": true,
+        "name": "Data Science (BS) and combined majors (e.g., Data Science and Psychology, Data Science and Economics)",
+        "stem_opt": null,
+        "entry": "gpa-gate",
+        "zh": "没有独立统计学士，但有数据科学本科及多种组合专业（数据科学+心理、+经济等）；数据科学CIP（30.70）在STEM名单上，具体以I-20为准。",
+        "en": "No standalone statistics BS, but a Data Science BS and combined majors (with psychology, economics, etc.). Data science CIPs are STEM-listed; confirm on I-20."
+      },
+      "cogsci": {
+        "offered": false,
+        "name": null,
+        "stem_opt": null,
+        "entry": null,
+        "zh": "无独立认知科学专业；相近选择有“计算机与认知心理学”“语言学与心理学”组合专业，或心理学BS中的认知方向课程。",
+        "en": "No standalone cognitive science major; close options are the CS and Cognitive Psychology or Linguistics and Psychology combined BS majors."
+      },
+      "psych": {
+        "offered": true,
+        "name": "Psychology (BS)",
+        "stem_opt": null,
+        "entry": "open",
+        "zh": "理学院心理学BS，可做研究和co-op（如医院、研究所）。STEM OPT取决于CIP代码，我们无法从官方目录确认，需问OGS。",
+        "en": "College of Science Psychology BS with research and co-op options. STEM OPT depends on its CIP code, which we could not confirm from the catalog."
+      },
+      "comm": {
+        "offered": true,
+        "name": "Communication Studies (BA)",
+        "stem_opt": false,
+        "entry": "open",
+        "zh": "艺术媒体设计学院（CAMD）开设传播学；传播类CIP（09.01）不在STEM名单，只有12个月OPT。",
+        "en": "Offered in the College of Arts, Media and Design; communication CIPs (09.01) are not on the DHS STEM list, so OPT is 12 months."
+      },
+      "econ": {
+        "offered": true,
+        "name": "Economics (BA/BS)",
+        "stem_opt": null,
+        "entry": "open",
+        "zh": "社会科学与人文学院开设经济学，另有经济+数据科学等组合专业。普通经济学CIP（45.0601）不在STEM名单，具体CIP需确认。",
+        "en": "Economics in CSSH plus combined majors (e.g., with data science). General economics (45.0601) is not STEM-listed; the exact CIP needs checking."
+      }
+    },
+    "undeclared_ok": true,
+    "declare_by_zh": "大二结束前（Explore学生约80%在大二开学前申报）",
+    "declare_by_en": "End of sophomore year (about 80% of Explore students declare by start of sophomore year)",
+    "switch_zh": "全校规则：总GPA≥2.0并满足接收专业的过渡要求即可转专业；想多做co-op或读结构化专业的学生被建议尽早申报。",
+    "switch_en": "University rule: cumulative GPA ≥2.0 plus the receiving major's transition criteria. Early declaration is advised to maximize co-ops.",
+    "large_intro_classes_zh": "约一半课程在20人以下，100人以上的课程较少（2025年秋66个），但计算机等热门入门课仍可能较大。",
+    "large_intro_classes_en": "About half of sections are under 20 students; only 66 sections had 100+ in fall 2025, though popular intro courses can be large.",
+    "academics_sources": [
+      "https://uds.northeastern.edu/facts/common-data-set",
+      "https://catalog.northeastern.edu/undergraduate/academic-policies-procedures/degrees-majors-minors/",
+      "https://undergraduate.northeastern.edu/explore/how-the-program-works",
+      "https://www.khoury.northeastern.edu/information-for-overview/current-undergrad/undergraduate-advising-academic-support/academic-policies",
+      "https://catalog.northeastern.edu/undergraduate/computer-information-science/computer-information-science-combined-majors/computer-science-cognitive-psychology-bs",
+      "https://www.ice.gov/doclib/sevis/pdf/stemList2024.pdf"
+    ]
+  },
+  "outcomes": {
+    "has_coop": true,
+    "internship_zh": "co-op为6个月全职（1月或7月开始），一般大二开始，四年制最多2次；有些专业有5年3次co-op的模式。co-op期间不交学费，国际生通过CPT工作。",
+    "internship_en": "Co-ops are six-month full-time jobs starting January or July, usually from sophomore year; up to 2 in four years (some 5-year, 3-co-op plans).",
+    "top_employers": [
+      "Amazon",
+      "Apple",
+      "Google",
+      "Microsoft",
+      "Meta",
+      "Deloitte",
+      "Fidelity Investments",
+      "Goldman Sachs",
+      "J.P. Morgan Chase",
+      "Massachusetts General Hospital",
+      "Wayfair",
+      "HubSpot"
+    ],
+    "median_salary_usd": null,
+    "accelerated_masters": true,
+    "grad_school_zh": "PlusOne项目可在本科期间修研究生课，最多16学分双计，约多一年拿硕士；2024届约13%毕业生读研。",
+    "grad_school_en": "PlusOne lets students double-count up to 16 graduate credits and finish a master's about one year after the bachelor's; ~13% went to grad school.",
+    "outcomes_sources": [
+      "https://www.northeastern.edu/3-typical-co-op-schedules/",
+      "https://coe.northeastern.edu/co-op-advantage/undergraduate-co-op",
+      "https://careeroutcomes.northeastern.edu/",
+      "https://careeroutcomes.northeastern.edu/industries",
+      "https://careeroutcomes.northeastern.edu/salaries",
+      "https://news.northeastern.edu/2026/04/29/graduates-with-jobs-2026/",
+      "https://www.khoury.northeastern.edu/plusone-accelerated-masters-programs/",
+      "https://catalog.northeastern.edu/undergraduate/university-academics/cooperative-education/"
+    ]
+  },
+  "money": {
+    "merit_for_intl": "limited",
+    "merit_zh": "国际新生自动参评国际学者奖学金，最高每年28,000美元，竞争性，不覆盖总费用；官网未说明续期。招生考虑支付能力（need-aware）。CDS：323名国际生获资助，平均约31,459美元。",
+    "merit_en": "Automatic consideration for International Scholars Award, up to $28,000/yr, competitive; renewal unstated. Need-aware admission. CDS: 323 intl got aid, avg $31,459.",
+    "need_aid_for_intl": "none",
+    "ed_zh": "有ED I（11/1）和ED II（1/1）两轮绑定申请，以及不绑定的EA（11/1）。国际生无需求助学金，ED录取后无法比较其他学校的奖学金。",
+    "ed_en": "Binding ED I (Nov 1) and ED II (Jan 1) plus non-binding EA (Nov 1). With no need aid for internationals, ED means you cannot compare merit offers.",
+    "money_sources": [
+      "https://studentfinance.northeastern.edu/applying-for-aid/international-students/",
+      "https://uds.northeastern.edu/facts/common-data-set"
+    ]
+  }
+}

@@ -1,0 +1,247 @@
+{
+  "id": "stony-brook",
+  "updated": "2026-12-05",
+  "pros": [
+    {
+      "area": "cost",
+      "zh": "2026-27非纽约州住校官方估算总费用58,799美元，相对其他私立名校低很多；学费、杂费不随年级和专业变化。",
+      "en": "Official 2026-27 out-of-state on-campus estimate is $58,799; tuition and fees do not vary by year or major (CDS)."
+    },
+    {
+      "area": "location",
+      "zh": "距JFK约50英里，JFK有国泰飞香港（每天约3班）、国航飞北京、东航飞上海、南航飞广州的直飞；校园北侧有长岛铁路站可到曼哈顿。",
+      "en": "About 50 miles from JFK, which has nonstops to Hong Kong, Beijing, Shanghai and Guangzhou; an LIRR station on campus links to Manhattan."
+    },
+    {
+      "area": "academics",
+      "zh": "数据方向选择多：计算机、数据科学、应用数学与统计（AMS）本科，均有本硕连读（Accelerated Degree）选项。",
+      "en": "Strong quantitative options: CS, Data Science and Applied Mathematics & Statistics BS, each listed with an accelerated bachelor's/master's option."
+    },
+    {
+      "area": "money",
+      "zh": "所有新生自动参评奖学金；CDS显示2025-26有968名国际本科生获得非需求校方资助（平均约3,800美元）。",
+      "en": "All admitted first-years are automatically reviewed for merit; the CDS reports 968 nonresident undergrads received non-need aid (avg ~$3,800)."
+    },
+    {
+      "area": "campus",
+      "zh": "有专门服务国际本科生的学业顾问团队，以及免费的CAPS心理咨询和随时可打的危机热线、TimelyCare线上服务。",
+      "en": "Dedicated international-student academic advisers, plus free CAPS counseling, an any-time crisis line and TimelyCare virtual support."
+    }
+  ],
+  "cons": [
+    {
+      "area": "campus",
+      "zh": "师生比19:1，只有约39%的课程在20人以下，2025年秋有158个百人以上课程；需要主动找教授和顾问。",
+      "en": "19:1 student-faculty ratio, only ~39% of sections under 20 and 158 sections of 100+ in fall 2025; students must seek out faculty."
+    },
+    {
+      "area": "money",
+      "zh": "没有面向国际生的需求助学金；奖学金金额一般不大（国际生平均约3,800美元/年）。",
+      "en": "No need-based aid for internationals, and merit awards tend to be modest (nonresident average about $3,800/yr)."
+    },
+    {
+      "area": "academics",
+      "zh": "计算机等专业需在校内满足入专业要求并申请；没有认知科学专业；心理、传播、经济的STEM OPT资格未能核实。",
+      "en": "CS requires meeting major-entry requirements and applying; there is no cognitive science major; STEM OPT status of psych/comm/econ not verified."
+    },
+    {
+      "area": "living",
+      "zh": "郊区校园，周末活动和购物需靠公交、火车或车；宿舍有“临时三人间”安排，说明住房紧张，本次未核实住宿保证。",
+      "en": "Suburban campus where weekends and shopping depend on buses, trains or cars; 'temporary triples' signal tight housing; no guarantee verified."
+    }
+  ],
+  "location": {
+    "safety_zh": "大学警察局（UPD）发布2026年度安全报告；UPD在校车停运时段提供Safe Ride（631-632-7433），并有SB Guardian安全App和宿舍步行陪同服务。",
+    "safety_en": "University Police publish a 2026 security report and run Safe Ride (631-632-7433) when buses stop, the SB Guardian app and a residential walk service.",
+    "safety_sources": [
+      "https://www.stonybrook.edu/police/annual-security-report/annual-security-report-2026.html",
+      "https://www.stonybrook.edu/police/programs-safety/safe-ride.html",
+      "https://www.stonybrook.edu/police/"
+    ],
+    "jan_avg_low_f": 25,
+    "jul_avg_high_f": 83,
+    "climate_sources": [
+      "https://data.rcc-acis.org/StnData?params={\"sid\":\"ISP\",\"sdate\":\"2020-01\",\"edate\":\"2020-12\",\"elems\":[{\"name\":\"maxt\",\"interval\":\"mly\",\"duration\":\"mly\",\"reduce\":\"mean\",\"normal\":\"91\"},{\"name\":\"mint\",\"interval\":\"mly\",\"duration\":\"mly\",\"reduce\":\"mean\",\"normal\":\"91\"}]}"
+    ],
+    "airport": {
+      "code": "ISP",
+      "name": "Long Island MacArthur Airport (Islip)",
+      "drive_minutes": 25
+    },
+    "china_flights": {
+      "nonstop_airport": "JFK",
+      "drive_minutes_to_it": 75,
+      "routes": [
+        "JFK–HKG (Cathay Pacific, ~3x daily)",
+        "JFK–PEK (Air China, ~5x weekly)",
+        "JFK–PVG (China Eastern, ~2x weekly)",
+        "JFK–CAN (China Southern, ~1x weekly)"
+      ],
+      "sources": [
+        "https://www.flightconnections.com/flights-from-jfk-to-hkg",
+        "https://www.flightconnections.com/flights-from-jfk-to-pek",
+        "https://www.flightconnections.com/flights-from-jfk-to-pvg",
+        "https://www.flightconnections.com/flights-from-jfk-to-can",
+        "https://www.stonybrook.edu/about/maps-and-directions/"
+      ]
+    },
+    "internship_hub": {
+      "metro": "New York",
+      "drive_minutes": 90
+    },
+    "hub_note_zh": "长岛铁路可到曼哈顿Penn Station（通常需在Jamaica或Huntington换乘），纽约的金融、媒体、科技实习可通勤或暑期前往；本地有布鲁克海文国家实验室等科研机构。",
+    "hub_note_en": "LIRR reaches Manhattan's Penn Station (usually a transfer at Jamaica or Huntington), so NYC finance, media and tech internships are reachable."
+  },
+  "campus": {
+    "student_faculty_ratio": 19,
+    "pct_classes_under_20": 0.39,
+    "cds_year": "2025-26",
+    "cds_source": "https://www.stonybrook.edu/irpe/_media/Common_data_sets/CDS_2025-2026.xlsx",
+    "housing_guarantee_years": null,
+    "first_year_live_on_required": null,
+    "housing_zh": "新录取的秋季学生4月起申请宿舍；校方有“高需求临时三人间”安排，我们未能核实新生住宿保证或必须住校的规定。",
+    "housing_en": "New fall students apply for housing from April; temporary triples are used when demand is high. We could not verify a guarantee or live-on rule.",
+    "housing_sources": [
+      "https://www.stonybrook.edu/res/housing/apply-to-housing.html",
+      "https://www.stonybrook.edu/res/housing/first-year-housing.html"
+    ],
+    "intl_pct": 0.104,
+    "china_undergrads": null,
+    "intl_sources": [
+      "https://www.stonybrook.edu/irpe/_media/Common_data_sets/CDS_2025-2026.xlsx"
+    ],
+    "mental_health_zh": "CAPS为在读学生提供免费保密的咨询、团体和精神科服务，需预约（631-632-6720）；CAPS危机热线全天候可打，另有TimelyCare线上服务和免预约Drop-In支持。",
+    "mental_health_en": "CAPS offers free, confidential counseling, groups and psychiatry by appointment (631-632-6720), an any-time crisis line, TimelyCare and drop-ins.",
+    "mental_health_sources": [
+      "https://www.stonybrook.edu/caps/"
+    ],
+    "intl_support_zh": "本科学业指导中心有专门的国际学生顾问，四年全程指导；签证与移民服务办公室（VISA）负责F-1身份、OPT和STEM OPT。",
+    "intl_support_en": "Undergraduate Advising has dedicated international-student advisers for all four years; the VISA office handles F-1 status, OPT and STEM OPT.",
+    "vibe_zh": "中大型公立研究型大学（本科约1.86万人），理工和医学科研强，很多学生通勤或周末离校；氛围偏务实，安静的学生需要主动参与研究和社团。",
+    "vibe_en": "Mid-to-large public research university (~18,600 undergrads), strong in STEM and medicine; many commute or leave on weekends, so engagement takes initiative."
+  },
+  "living": {
+    "car_needed": "helpful",
+    "transit_zh": "校内有SBU Transit校车；长岛铁路站在校园北端，可到纽约市；校车停运时段可叫UPD Safe Ride在校区之间接送。",
+    "transit_en": "SBU Transit buses serve campus; the LIRR station is at the north end of campus; UPD Safe Ride covers trips between campus areas when buses are not running.",
+    "night_safe_ride": true,
+    "asian_grocery_zh": "本次未能从打开的来源核实学校附近亚洲超市的名称和位置；纽约市的华人社区可乘长岛铁路前往，但单程较久。",
+    "asian_grocery_en": "We could not verify specific Asian grocery stores near campus from a source we opened; NYC's Chinese communities are reachable by LIRR, but it is a long trip.",
+    "health_insurance_usd": 2403,
+    "health_zh": "国际生使用SUNY国际学生保险计划，2026-27学生本人年费2,403.01美元，未按期豁免将被收费；校内有Student Health Services。",
+    "health_en": "International students are billed for the SUNY international student health plan, $2,403.01 for 2026-27 unless waived; Student Health Services is on campus.",
+    "living_sources": [
+      "https://www.stonybrook.edu/aux/services/student-health-insurance/international-student-health-insurance-plan.html",
+      "https://www.stonybrook.edu/police/programs-safety/safe-ride.html",
+      "https://www.stonybrook.edu/about/maps-and-directions/"
+    ]
+  },
+  "cost": {
+    "coa_total_usd": 58799,
+    "coa_year": "2026-27",
+    "summer_housing_zh": "满足条件（如春季/秋季住校生注册暑课或秋课）可申请暑期宿舍，位于West Apartments，2026年整个暑期双人间约5,617美元、单人间约6,533美元。",
+    "summer_housing_en": "Eligible students (e.g., spring/fall residents enrolled for summer or fall) can live in West Apartments; full summer 2026 was ~$5,617 double, ~$6,533 single.",
+    "cost_zh": "官方估算：学费31,050+杂费3,860+住宿12,291+餐费7,450+教材900+交通840+个人2,408美元；保险另计。长岛生活成本偏高，但低于曼哈顿和波士顿。",
+    "cost_en": "Official estimate: tuition $31,050, fees $3,860, housing $12,291, meals $7,450, books $900, transport $840, personal $2,408; insurance billed separately.",
+    "cost_sources": [
+      "https://www.stonybrook.edu/undergraduate-admissions/cost-and-aid/tuition-and-costs.html",
+      "https://www.stonybrook.edu/res/housing/summer-housing.html",
+      "https://www.stonybrook.edu/irpe/_media/Common_data_sets/CDS_2025-2026.xlsx"
+    ]
+  },
+  "academics": {
+    "majors": {
+      "cs": {
+        "offered": true,
+        "name": "Computer Science (BS)",
+        "stem_opt": true,
+        "entry": "gpa-gate",
+        "zh": "工程与应用科学学院，ABET认证，有BS/MS连读。在校生须满足入专业要求并申请（秋季6/5、春季1/5）；GPA和课程门槛官网未列出。CIP 11.0701在STEM名单。",
+        "en": "ABET-accredited CEAS program with BS/MS. Current students must meet major-entry requirements and apply (Jun 5/Jan 5); GPA/course bar not listed. CIP 11.0701 is STEM."
+      },
+      "stats_ds": {
+        "offered": true,
+        "name": "Applied Mathematics and Statistics (BS); Data Science (BS)",
+        "stem_opt": true,
+        "entry": null,
+        "zh": "AMS和数据科学本科都在工程学院，都有本硕连读；应用数学/数据科学类CIP在STEM名单上，但学校实际代码未核实，以I-20为准。",
+        "en": "AMS and Data Science BS are in CEAS with accelerated options; applied-math/data CIPs are STEM-listed, but SBU's actual codes are unverified; check the I-20."
+      },
+      "cogsci": {
+        "offered": false,
+        "name": null,
+        "stem_opt": null,
+        "entry": null,
+        "zh": "招生专业列表中没有认知科学专业；相近可选心理学BS、语言学BA，或心理学加AMS/数据科学辅修。",
+        "en": "No cognitive science major appears in the admissions program list; alternatives are Psychology BS, Linguistics BA, or psychology plus AMS/data science."
+      },
+      "psych": {
+        "offered": true,
+        "name": "Psychology (BA/BS)",
+        "stem_opt": null,
+        "entry": null,
+        "zh": "心理学有BA和BS；是否符合STEM OPT取决于I-20上的CIP（一般心理学42.0101不在名单），本次未核实。",
+        "en": "Psychology offers BA and BS; STEM OPT depends on the I-20 CIP (general psychology 42.0101 is not STEM-listed), not verified here."
+      },
+      "comm": {
+        "offered": true,
+        "name": "Communication (BA); Journalism (BA); Mass Communication (BS) — School of Communication and Journalism",
+        "stem_opt": null,
+        "entry": null,
+        "zh": "传播与新闻学院开设传播学BA、新闻BA、大众传播BS；传播类CIP（09.xx）通常不在STEM名单，具体代码未核实。",
+        "en": "School of Communication and Journalism offers Communication BA, Journalism BA and Mass Communication BS; 09.xx CIPs are usually not STEM-listed."
+      },
+      "econ": {
+        "offered": true,
+        "name": "Economics (BA)",
+        "stem_opt": null,
+        "entry": null,
+        "zh": "经济学BA，有本硕连读；一般经济学45.0601不在STEM名单，学校代码未核实。",
+        "en": "Economics BA with an accelerated degree option; general economics (45.0601) is not STEM-listed, and SBU's code was not verified."
+      }
+    },
+    "undeclared_ok": true,
+    "declare_by_zh": "修满45学分时（约大二上学期结束）",
+    "declare_by_en": "Upon earning 45 credits (around the end of the third semester)",
+    "switch_zh": "通过SOLAR提交专业变更表；工程学院的计算机、信息系统等专业需满足入专业要求并按截止日期申请。",
+    "switch_en": "Majors are declared via the SOLAR Major/Minor form; CEAS majors such as CS and Information Systems require meeting entry requirements and applying by deadlines.",
+    "large_intro_classes_zh": "2025年秋158个本科课程超过100人、264个在50–99人，入门课多为大课。",
+    "large_intro_classes_en": "In fall 2025, 158 undergrad sections had 100+ students and 264 had 50–99; intro courses are often large.",
+    "academics_sources": [
+      "https://www.stonybrook.edu/undergraduate-admissions/programs/",
+      "https://www.stonybrook.edu/undergraduate-advising/our-services/exploratory-advising.html",
+      "https://www.cs.stonybrook.edu/academics/undergraduate/admissions.html",
+      "https://www.cs.stonybrook.edu/academics/undergraduate/ds-program.html",
+      "https://www.stonybrook.edu/irpe/_media/Common_data_sets/CDS_2025-2026.xlsx",
+      "https://www.stonybrook.edu/visa/f-1-students/employment-training/post-graduation/stem-extension.html"
+    ]
+  },
+  "outcomes": {
+    "has_coop": false,
+    "internship_zh": "职业中心提供职业社群、Handshake岗位、远程实习与体验式学习中心及校内实习；本次未找到公开的首去向数据。",
+    "internship_en": "Career Center: career communities, Handshake, a remote internship/experiential learning center, on-campus internships. No outcomes data found.",
+    "top_employers": [],
+    "median_salary_usd": null,
+    "accelerated_masters": true,
+    "grad_school_zh": "计算机、数据科学、AMS、经济、新闻等专业列有本硕连读（Accelerated Degree）选项。",
+    "grad_school_en": "Accelerated bachelor's/master's options are listed for CS, Data Science, AMS, Economics, Journalism and others.",
+    "outcomes_sources": [
+      "https://www.stonybrook.edu/career-center/",
+      "https://www.stonybrook.edu/undergraduate-admissions/programs/",
+      "https://www.cs.stonybrook.edu/academics/undergraduate/admissions.html"
+    ]
+  },
+  "money": {
+    "merit_for_intl": "limited",
+    "merit_zh": "所有新生自动参评奖学金，多数无需另外申请；CDS显示968名国际本科生获非需求校方资助，平均约3,799美元/年。续期条件未核实。",
+    "merit_en": "All admitted first-years are auto-reviewed for merit; CDS: 968 nonresident undergrads got non-need aid averaging ~$3,799/yr. Renewal not verified.",
+    "need_aid_for_intl": "none",
+    "ed_zh": "没有ED；有不绑定的EA（11月1日）和RD（1月15日），荣誉项目优先截止也是11月1日，可自由比较各校。",
+    "ed_en": "No Early Decision; non-binding Early Action (Nov 1) and Regular Decision (Jan 15). Honors programs' priority deadline is also Nov 1.",
+    "money_sources": [
+      "https://www.stonybrook.edu/undergraduate-admissions/cost-and-aid/scholarships.html",
+      "https://www.stonybrook.edu/irpe/_media/Common_data_sets/CDS_2025-2026.xlsx",
+      "https://www.stonybrook.edu/undergraduate-admissions/first-year/international.html"
+    ]
+  }
+}

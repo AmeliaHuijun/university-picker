@@ -1,0 +1,116 @@
+{
+  "id": "nyu",
+  "updated": "2026-12-05",
+  "pros": [
+    { "area": "location", "zh": "位于曼哈顿,实习、校友和行业资源极其集中,课余即可兼职或实习。", "en": "Manhattan location puts internships, alumni and industry events within a subway ride of campus." },
+    { "area": "academics", "zh": "文理学院专业面广,含数据科学、计算机、经济、心理等,转专业和跨学科选择较多。", "en": "The College of Arts and Science spans data science, CS, economics and psychology, with room to combine fields." },
+    { "area": "money", "zh": "国际生可获校内奖助学金:CDS显示342名非居民本科生平均获约3.66万美元。", "en": "International undergrads can receive institutional aid; CDS shows 342 received an average of about $36,562." },
+    { "area": "campus", "zh": "国际生比例较高(约26%),中国学生社群成熟,适应期有同伴支持。", "en": "Large international community (about 26% of undergrads), so there is a built-in peer network." },
+    { "area": "living", "zh": "地铁覆盖广、餐饮多元,无需买车。", "en": "Dense subway coverage and varied food; no car needed." }
+  ],
+  "cons": [
+    { "area": "cost", "zh": "总费用约10.1万美元/年(文理学院2026-27),纽约生活成本很高。", "en": "Total cost is about $100,998 a year (CAS 2026-27) and NYC living costs are high." },
+    { "area": "campus", "zh": "没有传统封闭校园,校园融入城市,集体归属感需要主动经营。", "en": "No traditional enclosed campus; the school is woven into the city, so belonging takes deliberate effort." },
+    { "area": "academics", "zh": "师生比12:1,约44%课堂超过20人;大班和热门专业需要主动争取关注。", "en": "Student-faculty ratio is 12:1 and about 44% of sections have 20+ students; attention must be sought out." },
+    { "area": "money", "zh": "对国际生需求有感知(need-aware),申请助学金会影响录取。", "en": "Admission is need-aware for international applicants, so requesting aid can affect the decision." },
+    { "area": "living", "zh": "城市噪音大、人流密集,内向学生可能感到压力或孤立。", "en": "The city is loud and crowded; a quiet student may feel overwhelmed or isolated without a small group." }
+  ],
+  "location": {
+    "safety_zh": "格林威治村总体活跃,夜间人多;NYU年度安全报告(2025年版)称2024年华盛顿广场校区强奸、仇恨犯罪、机动车盗窃下降。未取得完整2026年版数据。",
+    "safety_en": "Busy Greenwich Village area; NYU News on the 2025 Security Report says 2024 rape, hate crime and vehicle theft fell at Washington Square. Full 2026 report not reviewed.",
+    "safety_sources": ["https://nyunews.com/news/2025/11/21/nyu-2025-security-and-fire-safety-report/"],
+    "jan_avg_low_f": 28,
+    "jul_avg_high_f": 85,
+    "climate_sources": ["https://www.weather.gov/media/okx/Climate/Almanacs/nyc/nycjan.pdf", "https://www.weather.gov/media/okx/Climate/Almanacs/nyc/nycjul.pdf"],
+    "airport": { "code": "LGA", "name": "LaGuardia Airport", "drive_minutes": null },
+    "china_flights": {
+      "nonstop_airport": "JFK",
+      "drive_minutes_to_it": null,
+      "routes": ["JFK–PEK (Air China)", "JFK–HKG (Cathay Pacific)", "JFK–PVG (China Eastern; one secondary source only, unconfirmed)"],
+      "sources": ["https://www.flightconnections.com/flights-from-jfk-to-pek", "https://flights.cathaypacific.com/destinations/en_CH/flights-from-new-york-to-hong-kong", "https://www.travelarbitrage.net/en/blog/china-to-usa-new-york-jfk-deals-2026"]
+    },
+    "internship_hub": { "metro": "New York", "drive_minutes": 0 },
+    "hub_note_zh": "学校本身就在纽约市内,金融、媒体、科技和非营利机构实习无需搬家。机场驾车时间未核实。",
+    "hub_note_en": "The campus is inside New York City, so finance, media, tech and nonprofit internships need no relocation. Airport drive times not verified."
+  },
+  "campus": {
+    "student_faculty_ratio": 12,
+    "pct_classes_under_20": 0.563,
+    "cds_year": "2025-26",
+    "cds_source": "https://www.nyu.edu/content/dam/nyu/institutionalResearch/documents/cds-2025-2026/CDS%202025-2026%20FINAL%20(no%20G).pdf",
+    "housing_guarantee_years": null,
+    "first_year_live_on_required": false,
+    "housing_zh": "纽约校区学生住宿为自愿;2025秋约85%新生住校。四年保障年限未在官方页面确认。",
+    "housing_en": "On-campus housing is voluntary for NY-campus students; about 85% of Fall 2025 first-years lived on campus. Four-year guarantee not confirmed officially.",
+    "housing_sources": ["https://www.nyu.edu/students/student-information-and-resources/housing-and-dining/on-campus-living/application-and-assignments/applying-for-housing.html"],
+    "intl_pct": 0.26,
+    "china_undergrads": null,
+    "intl_sources": ["https://www.nyu.edu/content/dam/nyu/institutionalResearch/documents/cds-2025-2026/CDS%202025-2026%20FINAL%20(no%20G).pdf"],
+    "mental_health_zh": "Wellness Exchange 24/7热线212-443-9999;除药物管理外咨询免费,有当日紧急与短期咨询,长期治疗转介校外。",
+    "mental_health_en": "Wellness Exchange runs a 24/7 line (212-443-9999); counseling is free except psychiatric medication, with urgent same-day and short-term care; long-term care is referred out.",
+    "mental_health_sources": ["https://www.nyu.edu/students/health-and-wellness/services/counseling-services/counseling.html", "https://meet.nyu.edu/life/mental-health-and-wellness-resources-at-nyu/"],
+    "intl_support_zh": "全球服务办公室(OGS)负责签证与OPT事务;其他支持细节未逐项核实。",
+    "intl_support_en": "The Office of Global Services handles visas and OPT; other support details (orientation, writing help) were not individually verified.",
+    "vibe_zh": "大型城市大学,独立性强。安静的学生可通过小班研讨、俱乐部、宿舍楼层和系内导师找到小圈子,但需主动。",
+    "vibe_en": "Large, independent city university. A quiet student can find community via seminars, clubs, residence floors and department advisers, but must take the first step."
+  },
+  "living": {
+    "car_needed": "no",
+    "transit_zh": "地铁和公交覆盖整个城市,多数学生不需要车。夜间班车情况未核实。",
+    "transit_en": "Subway and buses cover the city; most students do not need a car. Campus night shuttle details not verified.",
+    "night_safe_ride": null,
+    "asian_grocery_zh": "唐人街、韩国城等亚洲超市在曼哈顿内乘地铁可达;具体店铺和路线未核实。",
+    "asian_grocery_en": "Asian grocery districts (Chinatown, Koreatown) are reachable by subway within Manhattan; specific stores and routes not verified.",
+    "health_insurance_usd": null,
+    "health_zh": "学生健康中心对所有在读生提供预约与门诊,咨询与医疗费用低或免费。强制医保价格未核实。",
+    "health_en": "The Student Health Center offers appointment and walk-in care at no or reduced cost. Mandatory insurance price not verified.",
+    "living_sources": ["https://www.nyu.edu/students/health-and-wellness/services/counseling-services/counseling.html"]
+  },
+  "cost": {
+    "coa_total_usd": 100998,
+    "coa_year": "2026-27",
+    "summer_housing_zh": "校内有暑期住宿,需先交500美元订金;个人每周价格未核实。",
+    "summer_housing_en": "NYU Housing offers summer housing with a $500 reservation payment; the per-week individual rate was not confirmed.",
+    "cost_zh": "文理学院学费及杂费68,576美元,住宿餐饮26,438美元。曼哈顿生活成本属全美最高之列,校外租房更贵。",
+    "cost_en": "CAS tuition and fees $68,576, housing and food $26,438. Manhattan is among the most expensive places to live; off-campus rent is higher.",
+    "cost_sources": ["https://bulletins.nyu.edu/undergraduate/arts-science/cost-attendance/", "https://housing.nyu.edu/summer"]
+  },
+  "academics": {
+    "majors": {
+      "cs": { "offered": true, "name": "Computer Science (CAS)", "stem_opt": null, "entry": null, "zh": "文理学院开设计算机专业;是否STEM-OPT取决于I-20上的CIP代码,未能核实;入专业条件未核实。", "en": "CS is offered through CAS; STEM-OPT depends on the CIP on the I-20 and was not verified; entry rules not verified." },
+      "stats_ds": { "offered": true, "name": "Data Science (CAS)", "stem_opt": null, "entry": null, "zh": "有数据科学本科专业;STEM-OPT与入专业条件均未核实,请向OGS确认CIP代码。", "en": "A Data Science undergraduate major exists; STEM-OPT and entry rules not verified. Confirm the CIP with OGS." },
+      "cogsci": { "offered": null, "name": null, "stem_opt": null, "entry": null, "zh": "未能核实NYU是否设有认知科学本科专业,不作判断。", "en": "Could not verify whether NYU has a cognitive science major; no claim made." },
+      "psych": { "offered": true, "name": "Psychology (CAS)", "stem_opt": null, "entry": null, "zh": "文理学院开设心理学;一般心理学CIP不在STEM清单,但NYU具体代码未核实。", "en": "Psychology is offered in CAS; general psychology is typically not STEM-listed, but NYU's actual CIP was not verified." },
+      "comm": { "offered": true, "name": "Media, Culture, and Communication (Steinhardt)", "stem_opt": null, "entry": null, "zh": "Steinhardt设有媒体、文化与传播专业;STEM状态与入专业规则未核实。", "en": "Steinhardt offers Media, Culture, and Communication; STEM status and entry rules not verified." },
+      "econ": { "offered": true, "name": "Economics BA (CAS)", "stem_opt": null, "entry": null, "zh": "经济学BA需10门4学分课程,并需MATH-UA 131和132成绩C以上;STEM状态未核实。", "en": "Economics BA is ten 4-credit courses plus MATH-UA 131 and 132 with C or better; STEM status not verified." }
+    },
+    "undeclared_ok": true,
+    "declare_by_zh": "大二结束前(满64学分须申报)",
+    "declare_by_en": "By end of sophomore year (64 credits)",
+    "switch_zh": "校内转学院与转专业的难度未能核实。",
+    "switch_en": "Difficulty of switching majors or schools within NYU was not verified.",
+    "large_intro_classes_zh": "全校有178个100人以上课堂,部分入门课为大班;配有分组讨论课。",
+    "large_intro_classes_en": "There are 178 sections of 100+ students university-wide, and some intro courses are large with separate recitations.",
+    "academics_sources": ["https://www.nyu.edu/content/dam/nyu/institutionalResearch/documents/cds-2025-2026/CDS%202025-2026%20FINAL%20(no%20G).pdf", "https://bulletins.nyu.edu/undergraduate/arts-science/programs/economics-ba/", "https://meet.nyu.edu/advice/how-to-apply-undecided-to-nyu/", "https://cas.nyu.edu/content/nyu-as/cas/advising/faqs/policies-and-procedures.html"]
+  },
+  "outcomes": {
+    "has_coop": false,
+    "internship_zh": "Wasserman职业发展中心提供职业辅导和毕业后六个月去向调查;具体雇主与薪资数据在交互式仪表盘中,未能提取。",
+    "internship_en": "The Wasserman Center runs career support and a six-month-after-graduation survey; employer and salary figures sit in an interactive dashboard that could not be extracted.",
+    "top_employers": null,
+    "median_salary_usd": null,
+    "accelerated_masters": null,
+    "grad_school_zh": "是否有4+1硕士项目未核实。",
+    "grad_school_en": "Whether accelerated BS/MS options exist was not verified.",
+    "outcomes_sources": ["https://wasserman.nyu.edu/career-outcomes/", "https://nyunews.com/underthearch/career/2025/10/23/by-the-numbers/"]
+  },
+  "money": {
+    "merit_for_intl": "limited",
+    "merit_zh": "CDS显示国际本科生可获需求型和非需求型校内资助,342人平均约3.66万美元;具体奖学金类型和是否四年续期未核实。",
+    "merit_en": "CDS says need-based and non-need-based institutional aid exist for international undergrads: 342 received an average of $36,562. Award types and renewability not verified.",
+    "need_aid_for_intl": "need-aware",
+    "ed_zh": "ED I截止11/1,12/15放榜;ED II截止1/1;RD截止1/5。ED具有约束力,但助学金不足时可解除。需CSS Profile。",
+    "ed_en": "ED I closes Nov 1 (decisions Dec 15); ED II Jan 1; RD Jan 5. ED is binding unless aid is insufficient. CSS Profile is required for institutional aid.",
+    "money_sources": ["https://www.nyu.edu/content/dam/nyu/institutionalResearch/documents/cds-2025-2026/CDS%202025-2026%20FINAL%20(no%20G).pdf", "https://www.nyu.edu/admissions/undergraduate-admissions/high-school-counselors/decision-information.html", "https://www.nyu.edu/admissions/financial-aid-and-scholarships/applying-as-a-prospective-undergraduate-student/first-year-applicants.html", "https://bulletins.nyu.edu/undergraduate/business/cost-attendance/financial-aid/"]
+  }
+}

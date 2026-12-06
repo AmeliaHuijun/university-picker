@@ -1,0 +1,249 @@
+{
+  "id": "washu",
+  "updated": "2026-12-03",
+  "pros": [
+    {
+      "area": "academics",
+      "zh": "认知科学方向有PNP（哲学-神经科学-心理学）专业，心理与脑科学、统计、数据科学、经济、计算机均在学校STEM名单上，可延长OPT。",
+      "en": "PNP (cognitive science), Psychological & Brain Sciences, Statistics, Data Science, Economics and CS are all on WashU's own STEM-eligible list (3-year OPT)."
+    },
+    {
+      "area": "academics",
+      "zh": "文理学院允许入学时不定专业，大二春季学期开学第一周前申报即可，探索空间大。",
+      "en": "Arts & Sciences students can start undecided and declare by the first week of sophomore spring, leaving room to explore."
+    },
+    {
+      "area": "money",
+      "zh": "国际生可获需求助学金（满足100%需求）并参评学院奖学金（最高全额学费），但必须在申请时同时申请资助。",
+      "en": "Internationals get need-based aid (100% of need met) and are considered for school merit awards up to full tuition, if they apply for aid at admission."
+    },
+    {
+      "area": "campus",
+      "zh": "师生比10:1，约66%的课程班级少于20人，大一大二住校，社区感强。",
+      "en": "10:1 student-faculty ratio, about 66% of class sections under 20 students, and two required years on campus build a close community."
+    },
+    {
+      "area": "living",
+      "zh": "全日制学生免费乘坐地铁和公交（U-Pass），校园内有两个MetroLink站，可直达机场，不一定需要买车。",
+      "en": "Free MetroLink/bus U-Pass for full-time students, two light-rail stops on campus and a direct line to the airport; a car is not essential."
+    }
+  ],
+  "cons": [
+    {
+      "area": "location",
+      "zh": "圣路易斯没有直飞中国或香港的航班，最近的芝加哥奥黑尔距离约6小时车程，回国通常需要转机。",
+      "en": "No nonstop China/HK flights from St. Louis; the nearest (Chicago O'Hare) is about a 6-hour drive, so trips home usually connect."
+    },
+    {
+      "area": "cost",
+      "zh": "2026-27年官方总费用约10.2万美元（不含保险），属最贵一档。",
+      "en": "Official 2026-27 cost of attendance is about $102k before insurance, among the highest."
+    },
+    {
+      "area": "location",
+      "zh": "圣路易斯市部分区域治安问题较多，夜间出行需依靠学校接驳车和护送服务。",
+      "en": "Parts of St. Louis have higher crime; students rely on university shuttles and escorts at night."
+    },
+    {
+      "area": "academics",
+      "zh": "没有传播学（Communication）本科专业；转入工程学院学计算机需GPA 3.0及相关课程成绩B以上。",
+      "en": "No communication major; transferring into McKelvey Engineering for CS needs a 3.0 GPA and B or better in math/science/engineering courses."
+    },
+    {
+      "area": "outcomes",
+      "zh": "就业报告以交互式仪表盘发布，公开页面上找不到雇主名单和薪资中位数。",
+      "en": "Career outcomes are in an interactive dashboard; employer lists and median salary were not available on public pages."
+    }
+  ],
+  "location": {
+    "safety_zh": "WashU警察局有42名执法警员，并在校外学生住房周边巡逻；Bear Patrol提供24小时校内护送，Campus2Home夜间接驳送学生回校外住所。校园位于圣路易斯市与郊区交界处，周边部分区域犯罪率较高，夜间应结伴或使用接驳车。",
+    "safety_en": "WUPD (42 sworn officers) patrols off-campus housing; Bear Patrol gives 24-hour escorts and Campus2Home runs nightly rides. Some nearby areas have more crime.",
+    "safety_sources": [
+      "https://source.washu.edu/our-approach-to-on-and-off-campus-safety",
+      "https://police.wustl.edu/app/uploads/2025/09/Safety-and-Security-main-doc-2025.pdf"
+    ],
+    "jan_avg_low_f": 24,
+    "jul_avg_high_f": 90,
+    "climate_sources": [
+      "https://www.weather.gov/lsx/stl_jan",
+      "https://www.weather.gov/lsx/stl_jul",
+      "https://data.rcc-acis.org/StnData?params={\"sid\":\"STL\",\"sdate\":\"2021-01\",\"edate\":\"2021-12\",\"elems\":[{\"name\":\"mint\",\"interval\":\"mly\",\"duration\":\"mly\",\"reduce\":\"mean\",\"normal\":\"1\"},{\"name\":\"maxt\",\"interval\":\"mly\",\"duration\":\"mly\",\"reduce\":\"mean\",\"normal\":\"1\"}]}"
+    ],
+    "airport": {
+      "code": "STL",
+      "name": "St. Louis Lambert International Airport",
+      "drive_minutes": 17
+    },
+    "china_flights": {
+      "nonstop_airport": "ORD",
+      "drive_minutes_to_it": 369,
+      "routes": [
+        "ORD–HKG (Cathay Pacific)"
+      ],
+      "sources": [
+        "https://www.flychicago.com/SiteCollectionDocuments/O'Hare/ArchivedPDFs/MyFlight/INTLnonstops.pdf"
+      ]
+    },
+    "internship_hub": {
+      "metro": "Chicago",
+      "drive_minutes": 346
+    },
+    "hub_note_zh": "圣路易斯本地有医疗、金融和企业总部，但大型数据/科技实习多在芝加哥（约6小时车程）或需远程/飞往东西海岸。",
+    "hub_note_en": "St. Louis has healthcare, finance and corporate HQs, but many large data/tech internships mean Chicago (about 6 hours' drive) or flying to the coasts."
+  },
+  "campus": {
+    "student_faculty_ratio": 10,
+    "pct_classes_under_20": 0.66,
+    "cds_year": "2025-26",
+    "cds_source": "https://washu.edu/app/uploads/2026/06/2025-2026-WashU-CDS.pdf",
+    "housing_guarantee_years": 4,
+    "first_year_live_on_required": true,
+    "housing_zh": "大一和大二（前四个学期）必须住学校宿舍；学校保证所有申请住宿的本科生有房，但从2026-27起大三不再优先分到校内楼，多住学校在校外的公寓。",
+    "housing_en": "First four semesters in university housing. Housing is guaranteed to undergrads who apply, but juniors now often go to WashU-owned off-campus apartments.",
+    "housing_sources": [
+      "https://reslife.washu.edu/app/uploads/2025/11/2026-27-Housing-and-Dining-Contract-FINAL.pdf",
+      "https://www.studlife.com/news/2026/04/02/new-requirements-for-sophomore-on-campus-housing-push-juniors-out"
+    ],
+    "intl_pct": 0.104,
+    "china_undergrads": null,
+    "intl_sources": [
+      "https://washu.edu/app/uploads/2026/06/2025-2026-WashU-CDS.pdf"
+    ],
+    "mental_health_zh": "Habif健康中心提供免费心理咨询（有次数上限，适合短期），可在线预约当天/紧急门诊；交健康费即可24/7使用TimelyCare远程咨询；另有24小时危机热线和学生同伴热线。",
+    "mental_health_en": "Habif: free short-term counseling (session cap), online same-day/urgent booking, 24/7 TimelyCare virtual care, a 24/7 crisis line and peer hotlines.",
+    "mental_health_sources": [
+      "https://students.wustl.edu/?p=50123",
+      "https://studentsuccess.wustl.edu/taylor/taylor-stars-de-class-ified-guide-to-washu/health-and-wellness/"
+    ],
+    "intl_support_zh": "国际学生学者办公室（OISS）负责签证，并为本科新生单独举办国际生入学引导（FYI Orientation）；写作中心和演讲工作室提供免费一对一辅导，另有英语语言项目支持。",
+    "intl_support_en": "OISS handles immigration and runs a First-Year International orientation; free Writing Center/Speaking Studio tutoring and English Language Programs.",
+    "vibe_zh": "约8,150名本科生的中型研究型大学，课堂较小、住宿制学院氛围浓；内向学生需主动去答疑时间和找研究机会，但老师可接近。",
+    "vibe_en": "Mid-sized research university (~8,150 undergrads), small classes, residential feel; quieter students do well if they use office hours and seek research."
+  },
+  "living": {
+    "car_needed": "no",
+    "transit_zh": "全日制学生凭U-Pass免费乘坐MetroLink轻轨和公交，校园有红线和蓝线两站；校内有免费环线巴士；夜间有Campus2Home接驳和Bear Patrol护送。",
+    "transit_en": "Free U-Pass for MetroLink and Metro buses, with Red and Blue Line stops on campus; free campus circulator; Campus2Home night shuttle and Bear Patrol escorts.",
+    "night_safe_ride": true,
+    "asian_grocery_zh": "Olive大道（University City/Olivette）有Olive Supermarket、Seafood City等亚洲超市，一般需开车或打车；校旁Delmar Loop有小型店United Provisions。",
+    "asian_grocery_en": "Olive Blvd (University City/Olivette) has Asian supermarkets like Olive Supermarket and Seafood City (car/rideshare); United Provisions in the Loop is small.",
+    "health_insurance_usd": 2923,
+    "health_zh": "Habif学生健康中心在校内，提供初级医疗和心理服务，可在线预约；学校保险12个月有效，可凭同等保险豁免。",
+    "health_en": "Habif Health and Wellness Center on campus offers primary and mental health care with online booking; the 12-month plan can be waived.",
+    "living_sources": [
+      "https://universityservices.washu.edu/metro-u-pass/",
+      "https://source.washu.edu/our-approach-to-on-and-off-campus-safety",
+      "https://www.studlife.com/scene/2023/03/22/best-of-stl-cultural-grocery-stores",
+      "https://sites.wustl.edu/diso202021/items/type/life-in-the-lou/food/groceries/international-groceries",
+      "https://studenthealthcenter.washu.edu/about/student-health-insurance/",
+      "https://financialaid.washu.edu/costs"
+    ]
+  },
+  "cost": {
+    "coa_total_usd": 102260,
+    "coa_year": "2026-27",
+    "summer_housing_zh": "选修暑期课程的本科生可申请住South 40宿舍，按晚收费（2025年为每晚38.5美元，另加30美元申请费）；不上暑课能否住校需向住宿办确认。",
+    "summer_housing_en": "Undergrads taking summer courses can live on the South 40 at $38.50/night (2025) plus a $30 fee; staying without classes: ask ResLife.",
+    "cost_zh": "官方费用：学费71,310 + 学生费1,412 + 住宿餐饮约24,272 + 书本杂费约5,266美元（不含保险）。圣路易斯生活成本明显低于波士顿、纽约等城市。",
+    "cost_en": "Tuition $71,310 + fees $1,412 + housing/food ~$24,272 + books/travel/personal ~$5,266 (insurance extra). St. Louis living costs are well below Boston or NYC.",
+    "cost_sources": [
+      "https://financialaid.washu.edu/costs",
+      "https://source.washu.edu/2026/03/2026-27-tuition-housing-meal-plans-fees-announced/",
+      "https://reslife.washu.edu/living-at-washu/for-students/summer-housing-information/"
+    ]
+  },
+  "academics": {
+    "majors": {
+      "cs": {
+        "offered": true,
+        "name": "Computer Science (BS, McKelvey School of Engineering)",
+        "stem_opt": true,
+        "entry": "gpa-gate",
+        "zh": "在工程学院；也有计算机+经济、计算机+数学等组合专业。从文理学院转入需GPA 3.0及相关课程B以上。",
+        "en": "In McKelvey Engineering; joint CS+Economics and CS+Math also exist. Internal transfer needs a 3.0 GPA and B or better in key courses."
+      },
+      "stats_ds": {
+        "offered": true,
+        "name": "Statistics (AB); Data Science (BS)",
+        "stem_opt": true,
+        "entry": "open",
+        "zh": "统计与数据科学系开设统计和数据科学专业，数据科学要求含实践项目，另有统计本硕连读。",
+        "en": "Statistics and Data Science department offers both majors; Data Science includes a practicum, and an accelerated BA/MA in statistics exists."
+      },
+      "cogsci": {
+        "offered": true,
+        "name": "Philosophy-Neuroscience-Psychology (PNP)",
+        "stem_opt": true,
+        "entry": "open",
+        "zh": "PNP是WashU的认知科学专业，有认知神经科学等方向，被学校列为STEM。",
+        "en": "PNP is WashU's cognitive science major, with concentrations such as Cognitive Neuroscience; listed as STEM by the university."
+      },
+      "psych": {
+        "offered": true,
+        "name": "Psychological & Brain Sciences (AB)",
+        "stem_opt": true,
+        "entry": "open",
+        "zh": "心理与脑科学专业被学校列为STEM，研究机会多；系内认知神经科学专业需申请陈述。",
+        "en": "Psychological & Brain Sciences is on WashU's STEM list with many research labs; its Cognitive Neuroscience major requires a short application statement."
+      },
+      "comm": {
+        "offered": false,
+        "name": null,
+        "stem_opt": null,
+        "entry": null,
+        "zh": "没有传播学专业；最接近的是电影与媒体研究（非STEM）。",
+        "en": "No communication major; the closest is Film & Media Studies (not STEM)."
+      },
+      "econ": {
+        "offered": true,
+        "name": "Economics (AB)",
+        "stem_opt": true,
+        "entry": "open",
+        "zh": "经济学在学校STEM名单上，另有数学与经济、计算机与经济等量化组合。",
+        "en": "Economics is on WashU's STEM list; Mathematics & Economics and CS & Economics offer more quantitative paths."
+      }
+    },
+    "undeclared_ok": true,
+    "declare_by_zh": "大二春季学期第一周",
+    "declare_by_en": "First week of sophomore spring",
+    "switch_zh": "文理学院内换专业较容易；跨学院（如转入工程学院）有GPA和课程成绩要求，并需至少在校一个学期。",
+    "switch_en": "Switching majors within Arts & Sciences is easy; moving between schools (e.g., into Engineering) has GPA/grade requirements and a one-semester residency.",
+    "large_intro_classes_zh": "约3%的课程班级超过100人，主要是热门入门课，通常配有讨论课。",
+    "large_intro_classes_en": "About 3% of class sections exceed 100 students, mostly popular intro courses, usually with smaller sections.",
+    "academics_sources": [
+      "https://oiss.washu.edu/app/uploads/2025/12/WashU-Flyer_UG-STEM-2025-digital_.pdf",
+      "https://artsci.washu.edu/major-exploration",
+      "https://bulletin.wustl.edu/undergrad/engineering/policies/policies.pdf",
+      "https://bulletin.wustl.edu/undergrad/artsci/majors/pnp-cognitiveneuroscience-ba/",
+      "https://bulletin.wustl.edu/undergrad/artsci/statisticsanddatascience/",
+      "https://washu.edu/app/uploads/2026/06/2025-2026-WashU-CDS.pdf"
+    ]
+  },
+  "outcomes": {
+    "has_coop": false,
+    "internship_zh": "职业参与中心（Center for Career Engagement）按行业分职业社群提供辅导和招聘会；2025届毕业去向已知率90%。具体雇主和薪资只在交互式仪表盘中。",
+    "internship_en": "Center for Career Engagement runs industry career communities and fairs; 90% knowledge rate for 2025. Employer/salary data is only in a dashboard.",
+    "top_employers": [],
+    "median_salary_usd": null,
+    "accelerated_masters": true,
+    "grad_school_zh": "有统计本硕连读等加速项目；医学院和研究实力强，适合未来读研或博士。",
+    "grad_school_en": "Accelerated options such as the BA/MA in statistics; strong medical school and research base for those aiming at graduate study.",
+    "outcomes_sources": [
+      "https://careers.washu.edu/outcomes/",
+      "https://bulletin.wustl.edu/undergrad/artsci/statisticsanddatascience/"
+    ]
+  },
+  "money": {
+    "merit_for_intl": "yes",
+    "merit_zh": "国际生可参评各学院四年奖学金（最高全额学费，无需另申）和部分Signature Scholar项目（需短文）。2025-26年CDS显示仅30名国际本科生获校方资助，名额很少。",
+    "merit_en": "Internationals are considered for 4-year school scholarships (up to full tuition) and some Signature Scholars; only 30 nonresidents got aid in CDS 2025-26.",
+    "need_aid_for_intl": "need-aware",
+    "ed_zh": "ED I和ED II均有约束力，录取后需放弃其他学校，无法比较资助；另有不具约束力的EA和RD。国际生必须在申请时提交资助申请。",
+    "ed_en": "ED I and ED II are binding, so you cannot compare aid offers; EA and RD are non-binding. Internationals must apply for aid with the admission application.",
+    "money_sources": [
+      "https://admissions.washu.edu/how-to-apply/first-year-international-applicants/",
+      "https://financialaid.washu.edu/how-aid-works/common-questions/",
+      "https://washu.edu/app/uploads/2026/06/2025-2026-WashU-CDS.pdf"
+    ]
+  }
+}
