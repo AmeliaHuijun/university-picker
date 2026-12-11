@@ -1,0 +1,236 @@
+{
+  "id": "umass-amherst",
+  "updated": "2026-12-11",
+  "pros": [
+    {
+      "area": "money",
+      "zh": "官方Chancellor's Award面向校外申请人，每年10,000–18,000美元，无需另申请、录取时通知，可续四年；国际页称最高18,000美元。",
+      "en": "Chancellor's Award for out-of-state admits: $10,000-18,000/yr, no separate application, notified at admission, renewable four years; \"up to $18,000\" officially."
+    },
+    {
+      "area": "academics",
+      "zh": "有独立的统计与数据科学BS（2025年起）、计算机（463人毕业）、心理学（528人）、传播学（179人）、经济学（169人）；SAT/ACT可选。",
+      "en": "Stand-alone Statistics and Data Science BS (since 2025), CS (463 degrees), psychology, communication and economics; SAT/ACT optional."
+    },
+    {
+      "area": "living",
+      "zh": "PVTA公交学年内凭UCard免费，有步行护送服务，不用车；波士顿机场约1小时40分车程，有海南航空直飞北京。",
+      "en": "PVTA buses are free with the UCard in term time and a walking escort runs, so no car is needed; Boston Logan is ~1h40 away with a Hainan nonstop to Beijing."
+    },
+    {
+      "area": "academics",
+      "zh": "TOEFL最低80（各项不低于20）或新标准4.5，110分远超要求；可通过Exploratory Track未定向入学。",
+      "en": "TOEFL minimum is 80 (no section under 20) or 4.5 on the new scale, so 110 is well above; you can enter through an Exploratory Track if undecided."
+    }
+  ],
+  "cons": [
+    {
+      "area": "cost",
+      "zh": "国际生2026-27官方预算约69,465美元，其中住宿10,188+餐饮9,838=20,026美元（含假期住宿），是同级别公立中较高的。",
+      "en": "The official 2026-27 international budget is about $69,465, including $10,188 housing and $9,838 food (break housing included), high for a public university."
+    },
+    {
+      "area": "academics",
+      "zh": "计算机专业“高度选拔”，且要求申请时数学到预备微积分以上；入学后转入CS很难，想学CS最好一开始就报CS。",
+      "en": "CS is 'highly selective' at admission with strong math through pre-calculus expected; moving into CS later is difficult, so apply to CS directly if you want it."
+    },
+    {
+      "area": "campus",
+      "zh": "本科生约2.4万人，仅约47%的课堂少于20人，师生比17:1；安静的学生需主动找教授，可考虑荣誉学院。",
+      "en": "About 24,000 undergrads, ~47% of sections under 20 and a 17:1 ratio; quieter students must seek out faculty, and the Honors College can help."
+    },
+    {
+      "area": "location",
+      "zh": "阿默斯特是偏僻的大学城，冬季寒冷（1月平均低温约14°F）；没有认知科学本科专业。",
+      "en": "Amherst is a remote college town with cold winters (January average low about 14°F), and no cognitive science bachelor's was found."
+    }
+  ],
+  "location": {
+    "safety_zh": "UMass警察提供步行护送：学期内周日至周三晚9–11点、周四到午夜、周五周六到凌晨2点（电话413-545-2123，旧页面时间不同需确认）。本次未取得2026年Clery犯罪统计。",
+    "safety_en": "UMass Police run a term-time walking escort (Sun-Wed 9-11 pm, Thu to midnight, Fri-Sat to 2 am; 413-545-2123; older pages differ). Clery counts not retrieved.",
+    "safety_sources": [
+      "https://www.umass.edu/umpd/safety-escorts-and-transportation",
+      "https://www.umass.edu/admissions/articles/campus-safety-umass"
+    ],
+    "jan_avg_low_f": 14,
+    "jul_avg_high_f": 83,
+    "climate_sources": [
+      "https://data.rcc-acis.org/StnData?params=%7B%22sid%22%3A%22USC00190120%22%2C%22sdate%22%3A%222010-01%22%2C%22edate%22%3A%222010-12%22%2C%22elems%22%3A%5B%7B%22name%22%3A%22maxt%22%2C%22interval%22%3A%22mly%22%2C%22duration%22%3A%22mly%22%2C%22reduce%22%3A%22mean%22%2C%22normal%22%3A%221%22%7D%2C%7B%22name%22%3A%22mint%22%2C%22interval%22%3A%22mly%22%2C%22duration%22%3A%22mly%22%2C%22reduce%22%3A%22mean%22%2C%22normal%22%3A%221%22%7D%5D%7D"
+    ],
+    "airport": {
+      "code": "BDL",
+      "name": "Bradley International Airport",
+      "drive_minutes": 55
+    },
+    "china_flights": {
+      "nonstop_airport": "BOS",
+      "drive_minutes_to_it": 100,
+      "routes": [
+        "BOS–PEK (Hainan Airlines, 3 per week)"
+      ],
+      "sources": [
+        "https://info.flightmapper.net/route/YY_BOS_PEK",
+        "https://www.travelandtourworld.com/news/article/97pr2l8tlkdc/"
+      ]
+    },
+    "internship_hub": {
+      "metro": "Boston",
+      "drive_minutes": 100
+    },
+    "hub_note_zh": "约1小时40分车程到波士顿，实习需暑期搬去波士顿；本地有五校联盟、生物医药和保险业（斯普林菲尔德、哈特福德）。车程为估算。",
+    "hub_note_en": "About 1h40 drive to Boston, so internships usually mean a summer move; local employers include the Five Colleges and biotech. Drive times are estimates."
+  },
+  "campus": {
+    "student_faculty_ratio": 17,
+    "pct_classes_under_20": 0.466,
+    "cds_year": "2025-26",
+    "cds_source": "https://www.umass.edu/uair/media/1062/download",
+    "housing_guarantee_years": 1,
+    "first_year_live_on_required": true,
+    "housing_zh": "首次入学的全日制新生须住校头两个学期，并被保证有房；所有住宿者须买餐饮方案（公寓住户除外）。已婚、年满16岁以下等有豁免。",
+    "housing_en": "First-time first-years must live on campus two semesters with housing guaranteed; residents need a meal plan except apartments. A few exemptions apply.",
+    "housing_sources": [
+      "https://www.umass.edu/living/your-residential-experience/policies",
+      "https://www.umass.edu/living/your-residential-experience/room-rates-fees"
+    ],
+    "intl_pct": 0.079,
+    "china_undergrads": null,
+    "intl_sources": [
+      "https://www.umass.edu/uair/media/1062/download",
+      "https://nces.ed.gov/collegenavigator/?id=166629"
+    ],
+    "mental_health_zh": "心理健康中心（CCPH）对学生免费、保密；本次未核实是否有当天预约、免费次数限制或24小时热线。",
+    "mental_health_en": "The counseling center (CCPH) is free and confidential for students; same-day access, session limits and a 24/7 line were not verified.",
+    "mental_health_sources": [
+      "https://www.umass.edu/admissions/articles/campus-safety-umass"
+    ],
+    "intl_support_zh": "国际项目办公室（IPO）负责I-20；国际生必须参加学校学生健康保险（SHBP）。本科国际生约1,850人（CDS），中国大陆人数未公布。",
+    "intl_support_en": "The International Programs Office issues I-20s; internationals must join the student health plan. CDS: ~1,850 international undergrads; China count unpublished.",
+    "vibe_zh": "大型公立旗舰，约2.4万本科生，社群多元、国际生约8%；资源多但要靠自己找机会，荣誉学院和小班研讨可增加被关注度（定性判断）。",
+    "vibe_en": "A large public flagship (~24,000 undergrads, ~8% international); many resources but you must reach for them; Honors College or seminars help (judgment)."
+  },
+  "living": {
+    "car_needed": "no",
+    "transit_zh": "PVTA公交在学年内凭UCard免费，服务约早7点到凌晨2:30；另有步行护送服务。",
+    "transit_en": "PVTA buses are free with the UCard during the academic year, running roughly 7 am to 2:30 am; a walking escort service also exists.",
+    "night_safe_ride": true,
+    "asian_grocery_zh": "本次未核实最近的亚洲超市。",
+    "asian_grocery_en": "Nearest Asian grocery was not verified.",
+    "health_insurance_usd": 2470,
+    "health_zh": "国际生必须加入学校学生健康保险（SHBP），官方预算估计2,470美元，最终费率暑假前才定。",
+    "health_en": "Internationals must join the student health plan (SHBP); the official budget estimates $2,470, with the final rate set the summer before.",
+    "living_sources": [
+      "https://www.umass.edu/admissions/cost-attend",
+      "https://www.umass.edu/transportation/transit",
+      "https://www.umass.edu/umpd/safety-escorts-and-transportation"
+    ]
+  },
+  "cost": {
+    "coa_total_usd": 69465,
+    "coa_year": "2026-27",
+    "summer_housing_zh": "官方称国际生的住宿和餐饮预算已含假期住宿；暑期住宿本次未核实。",
+    "summer_housing_en": "The official international budget already includes break-period housing and meals; summer housing itself was not verified.",
+    "cost_zh": "2026-27国际生官方预算：学费杂费43,819、住宿10,188、餐饮9,838、保险2,470。实际房价每学期：经济三人间3,338、Sylvan双人4,144、标准双人4,542；餐饮Unlimited 250为4,136/学期。",
+    "cost_en": "2026-27 intl budget: tuition/fees $43,819, housing $10,188, food $9,838, insurance $2,470. Rooms/term: triple $3,338, shared $4,542; Unlimited 250 meals $4,136.",
+    "cost_sources": [
+      "https://www.umass.edu/admissions/cost-attend",
+      "https://www.umass.edu/living/your-residential-experience/room-rates-fees",
+      "https://umassdining.com/meal-plans/residential-meal-plan"
+    ]
+  },
+  "academics": {
+    "majors": {
+      "cs": {
+        "offered": true,
+        "name": "Computer Science (Manning CICS)",
+        "stem_opt": true,
+        "entry": "direct-admit",
+        "zh": "2024-25年463人毕业，STEM；官方称“高度选拔”，申请时数学要强。校内转入细则本次未核实。",
+        "en": "463 degrees in 2024-25, STEM; the university calls admission 'highly selective' with strong math expected. Internal transfer rules were not verified."
+      },
+      "stats_ds": {
+        "offered": true,
+        "name": "Statistics and Data Science (BS)",
+        "stem_opt": true,
+        "entry": null,
+        "zh": "2025年5月起为独立的BS（原为数学统计的方向），要求微积分、编程、概率、回归等；其CIP本次未核实，但统计与数据分析类CIP均在STEM清单。另有信息学BS的数据科学方向。",
+        "en": "Standalone BS since May 2025 (calculus, programming, probability); CIP not verified, though statistics/data CIPs are STEM. Informatics has a data track."
+      },
+      "cogsci": {
+        "offered": false,
+        "name": null,
+        "stem_opt": null,
+        "entry": null,
+        "zh": "College Navigator没有认知科学本科，学校搜索也未找到该专业；可考虑心理学或信息学。",
+        "en": "College Navigator shows no cognitive science bachelor's and none was found on UMass pages; psychology or informatics are the nearest options."
+      },
+      "psych": {
+        "offered": true,
+        "name": "Psychology (BA/BS)",
+        "stem_opt": false,
+        "entry": null,
+        "zh": "2024-25年528人毕业；Psychology, General不在STEM清单，OPT 1年，以I-20 CIP为准。",
+        "en": "528 degrees in 2024-25; Psychology, General is not on the STEM list (1-year OPT). Your I-20 CIP is what counts."
+      },
+      "comm": {
+        "offered": true,
+        "name": "Communication (BA)",
+        "stem_opt": false,
+        "entry": null,
+        "zh": "2024-25年179人毕业；Communication, General不在STEM清单。入专业规则未核实。",
+        "en": "179 degrees in 2024-25; Communication, General is not on the STEM list. Entry rules not verified."
+      },
+      "econ": {
+        "offered": true,
+        "name": "Economics (BA/BS)",
+        "stem_opt": false,
+        "entry": null,
+        "zh": "2024-25年169人毕业；Economics, General不在STEM清单。入专业规则未核实。",
+        "en": "169 degrees in 2024-25; Economics, General is not on the STEM list. Entry rules not verified."
+      }
+    },
+    "undeclared_ok": true,
+    "declare_by_zh": "Exploratory Track的具体截止时间本次未核实",
+    "declare_by_en": "Exploratory Track deadline was not verified",
+    "switch_zh": "商学院、计算机、工程、护理等为选拔性专业，入学后转入不保证；护理不录取者无法再转入。其他专业细则未核实。",
+    "switch_en": "Business, CS, engineering and nursing are selective and not guaranteed after enrolling; nursing cannot be joined later. Other majors' rules were not verified.",
+    "large_intro_classes_zh": "CDS：2,743个本科课堂中229个超过100人，约47%少于20人。",
+    "large_intro_classes_en": "CDS: of 2,743 undergrad sections, 229 have 100+ students and about 47% are under 20.",
+    "academics_sources": [
+      "https://nces.ed.gov/collegenavigator/?id=166629#programs",
+      "https://www.ice.gov/doclib/sevis/pdf/stemList2024.pdf",
+      "https://www.umass.edu/admissions/special-requirements-certain-majors",
+      "https://www.umass.edu/natural-sciences/academics/bs-statistics-and-data-science",
+      "https://www.umass.edu/uair/media/1062/download"
+    ]
+  },
+  "outcomes": {
+    "has_coop": false,
+    "internship_zh": "2025届：88%获得与专业相关的结果；已知去向者59%就业、28%继续深造、12%仍在找；1,710家雇主录用本科毕业生。薪资与雇主名单本次未取得。",
+    "internship_en": "Class of 2025: 88% had a field-related outcome; of those reporting, 59% worked, 28% studied, 12% still looking; 1,710 employers. Salaries not retrieved.",
+    "top_employers": [],
+    "median_salary_usd": null,
+    "accelerated_masters": null,
+    "grad_school_zh": "商学院有4+1硕士项目；其他本硕连读项目本次未核实。",
+    "grad_school_en": "Isenberg offers 4+1 graduate programs; other accelerated master's options were not verified.",
+    "outcomes_sources": [
+      "https://www.umass.edu/careers/about/student-outcomes",
+      "https://www.umass.edu/admissions/special-requirements-certain-majors"
+    ]
+  },
+  "money": {
+    "merit_for_intl": "yes",
+    "merit_zh": "国际新生自动评审学术奖，无需另申请：官方“最高18,000美元/年”，Chancellor's Award每年10,000–18,000美元、录取时通知、满足学业进展可续四年。未说明RD申请人是否同样考虑。",
+    "merit_en": "International first-years are auto-considered (no application) for up to $18,000/yr; Chancellor's is $10,000-18,000, renewable four years; RD not stated.",
+    "need_aid_for_intl": "none",
+    "ed_zh": "UMass没有ED。EA（11月5日）已过；RD截止2027年1月15日（页面未标年份），距今约5周。入学录取与财务无关（need-blind），但需证明首年资金。",
+    "ed_en": "No ED. EA (Nov 5) passed; RD is Jan 15 (no year shown, presumably 2027). Admission is need-blind, but first-year funds must be certified.",
+    "money_sources": [
+      "https://www.umass.edu/admissions/undergraduate-admissions/apply/international-students/financial-and-visa-information",
+      "https://www.umass.edu/financialaid/undergraduate/undergraduate-scholarships/umass-admissions-scholarships-and-awards",
+      "https://www.umass.edu/admissions/important-dates-deadlines",
+      "https://www.umass.edu/admissions/english-language-proficiency",
+      "https://www.umass.edu/admissions/test-optional-policy"
+    ]
+  }
+}

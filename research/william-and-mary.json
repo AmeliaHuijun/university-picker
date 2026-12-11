@@ -1,0 +1,235 @@
+{
+  "id": "william-and-mary",
+  "updated": "2026-12-11",
+  "pros": [
+    {
+      "area": "campus",
+      "zh": "师生比11:1，约48%的课堂少于20人；本科生约6,900人，规模在公立大学里很小，教授较容易接触。",
+      "en": "11:1 student-faculty ratio and ~48% of sections under 20; about 6,900 undergrads, small for a public, so faculty are approachable."
+    },
+    {
+      "area": "academics",
+      "zh": "有数据科学（BS）、计算机、心理学，以及计量与量化经济学（STEM CIP）；可晚到大二下学期再申报专业。",
+      "en": "Offers a Data Science BS, CS, psychology and quantitative economics (a STEM CIP); you can declare as late as the second half of sophomore year."
+    },
+    {
+      "area": "academics",
+      "zh": "SAT/ACT可选；TOEFL最低100（2026年1月前）或新标准5，110分以上达标；ED II与RD均在1月5日，仍可申请。",
+      "en": "SAT/ACT optional; TOEFL minimum 100 (pre-Jan 2026) or 5 on the new scale, so 110+ qualifies; ED II and RD are both Jan 5, still open."
+    },
+    {
+      "area": "living",
+      "zh": "前两年有住房要求并被保证分配，住宿加All Access餐饮官方合计约17,650美元。",
+      "en": "Housing is both required and guaranteed for two years; room plus All Access dining totals about $17,650 on official 2026-27 rates."
+    }
+  ],
+  "cons": [
+    {
+      "area": "money",
+      "zh": "官网明确写“没有面向本科国际生的奖学金或贷款资金”，要按全额自费准备，国际生也没有需求型资助。",
+      "en": "W&M states it has no scholarship or loan funds for undergraduate international students; plan to pay the full cost, with no merit or need aid."
+    },
+    {
+      "area": "cost",
+      "zh": "外州/国际生2026-27总预算约75,652美元，学费46,177美元，是同类公立中偏高的。",
+      "en": "2026-27 out-of-state/international estimate is about $75,652 with tuition of $46,177."
+    },
+    {
+      "area": "academics",
+      "zh": "没有传播学或认知科学本科专业，统计学没有单独的本科专业；国际生只占本科约3%，中国学生社群较小。",
+      "en": "No communication or cognitive science bachelor's and no standalone statistics major found; internationals are only ~3% of undergrads, so the community is small."
+    },
+    {
+      "area": "location",
+      "zh": "威廉斯堡是旅游小镇，离杜勒斯机场约3小时车程；实习多需前往里士满或华盛顿。",
+      "en": "Williamsburg is a small tourist town about 3 hours from Dulles; many internships mean relocating to Richmond or DC."
+    }
+  ],
+  "location": {
+    "safety_zh": "W&M警察局全天候运行，有Rave Guardian应用（含虚拟护送）；本次未取得2026年Clery犯罪统计数字，也未核实夜间班车现状。",
+    "safety_en": "W&M Police run 24 hours and the Rave Guardian app has virtual escort; 2026 Clery counts and the night shuttle were not retrieved.",
+    "safety_sources": [
+      "https://wm.edu/offices/police/about",
+      "https://wm.edu/offices/police/services"
+    ],
+    "jan_avg_low_f": 31,
+    "jul_avg_high_f": 88,
+    "climate_sources": [
+      "https://data.rcc-acis.org/StnData?params=%7B%22sid%22%3A%22USW00093741%22%2C%22sdate%22%3A%222010-01%22%2C%22edate%22%3A%222010-12%22%2C%22elems%22%3A%5B%7B%22name%22%3A%22maxt%22%2C%22interval%22%3A%22mly%22%2C%22duration%22%3A%22mly%22%2C%22reduce%22%3A%22mean%22%2C%22normal%22%3A%221%22%7D%2C%7B%22name%22%3A%22mint%22%2C%22interval%22%3A%22mly%22%2C%22duration%22%3A%22mly%22%2C%22reduce%22%3A%22mean%22%2C%22normal%22%3A%221%22%7D%5D%7D"
+    ],
+    "airport": {
+      "code": "PHF",
+      "name": "Newport News/Williamsburg International Airport",
+      "drive_minutes": 25
+    },
+    "china_flights": {
+      "nonstop_airport": "IAD",
+      "drive_minutes_to_it": 190,
+      "routes": [
+        "IAD–PEK (Air China, about 2 per week)"
+      ],
+      "sources": [
+        "https://www.flydulles.com/newnonstops2026",
+        "https://www.trip.com/flights/washington-to-beijing/airfares-was-bjs/"
+      ]
+    },
+    "internship_hub": {
+      "metro": "Washington DC",
+      "drive_minutes": 180
+    },
+    "hub_note_zh": "约3小时车程到华盛顿DC；里士满约1小时。车程为估算。",
+    "hub_note_en": "About 3 hours' drive to Washington DC and roughly 1 hour to Richmond. Drive times are estimates."
+  },
+  "campus": {
+    "student_faculty_ratio": 11,
+    "pct_classes_under_20": 0.476,
+    "cds_year": "2025-26",
+    "cds_source": "https://www.wm.edu/offices/ir/university_data/cds/wm-2025-2026-cds1.xlsx",
+    "housing_guarantee_years": 2,
+    "first_year_live_on_required": true,
+    "housing_zh": "全日制新生须住校前两年（按高中毕业年份计），并被保证分配房间，需购买餐饮方案，大一大二默认All Access；个别情况可申请解约。",
+    "housing_en": "Full-time first-years must live on campus for two years with an assignment guaranteed; a meal plan is required (All Access default); limited release requests.",
+    "housing_sources": [
+      "https://www.wm.edu/offices/residencelife/housing/room-assignment-process/new-fall-undergrad/",
+      "https://www.wm.edu/offices/residencelife/housing/room-rates/",
+      "https://www.wm.edu/offices/auxiliary/dining/mealplans/"
+    ],
+    "intl_pct": 0.028,
+    "china_undergrads": null,
+    "intl_sources": [
+      "https://www.wm.edu/offices/ir/university_data/cds/wm-2025-2026-cds1.xlsx"
+    ],
+    "mental_health_zh": "咨询中心对在读学生免费，工作日营业时间常有当天紧急预约；另有TimelyCare每学年12次免费线上咨询。",
+    "mental_health_en": "Counseling Center is free to enrolled students with same-day urgent appointments in weekday business hours; TimelyCare adds 12 free sessions a year.",
+    "mental_health_sources": [
+      "https://www.wm.edu/offices/wellness/counselingcenter/students/makeanappointment/",
+      "https://www.wm.edu/offices/wellness/counselingcenter/faqs/index.php"
+    ],
+    "intl_support_zh": "国际学生、学者与项目办公室（ISSP，隶属Reves中心）提供支持；本科国际生约192人（CDS）。中国大陆学生人数未公布。",
+    "intl_support_en": "The ISSP office in the Reves Center supports international students; CDS counts 192 nonresident undergrads. The mainland-China count is not published.",
+    "vibe_zh": "小型文理学院式公立大学，课堂互动多、教授重视本科教学，适合希望被看见和被指导的学生（定性判断）。",
+    "vibe_en": "A small, liberal-arts-style public with discussion-heavy classes and a strong undergrad teaching focus; good for students who want mentoring (judgment)."
+  },
+  "living": {
+    "car_needed": "helpful",
+    "transit_zh": "本次未核实WATA公交和免费政策；威廉斯堡较小，校园周边可步行，购物建议有车或搭同学的车。",
+    "transit_en": "WATA bus and fare policy were not verified; the campus is walkable but groceries and trips off campus are easier with a car or friends.",
+    "night_safe_ride": null,
+    "asian_grocery_zh": "本次未核实最近的亚洲超市。",
+    "asian_grocery_en": "Nearest Asian grocery was not verified.",
+    "health_insurance_usd": 3632,
+    "health_zh": "新生须买保险，除非有家庭保险；2026-27学校计划预计约3,632美元。",
+    "health_en": "Entering students must buy insurance unless covered by a family policy; the estimated 2026-27 W&M plan cost is $3,632.",
+    "living_sources": [
+      "https://www.wm.edu/admission/cost/",
+      "https://wm.edu/offices/police/about"
+    ]
+  },
+  "cost": {
+    "coa_total_usd": 75652,
+    "coa_year": "2026-27",
+    "summer_housing_zh": "暑期住宿对国际生是否开放及价格本次未核实。",
+    "summer_housing_en": "Summer housing availability and price for international students were not verified.",
+    "cost_zh": "2026-27外州：住宿10,512+餐饮7,134=17,646美元。房价每学期标准双人间5,256.5、标准单人间5,722.5；All Access餐饮每学期3,570。",
+    "cost_en": "2026-27 out-of-state: housing $10,512 + food $7,134 = $17,646. Per term: standard double $5,256.50, standard single $5,722.50; All Access dining $3,570.",
+    "cost_sources": [
+      "https://www.wm.edu/admission/cost/",
+      "https://www.wm.edu/offices/residencelife/housing/room-rates/",
+      "https://www.wm.edu/offices/auxiliary/dining/mealplans/"
+    ]
+  },
+  "academics": {
+    "majors": {
+      "cs": {
+        "offered": true,
+        "name": "Computer Science (BS/BA)",
+        "stem_opt": true,
+        "entry": null,
+        "zh": "2024-25年141人毕业；CIP计算机科学属STEM。入专业规则本次未核实。",
+        "en": "141 degrees in 2024-25; the Computer Science CIP is STEM. Entry rules were not verified."
+      },
+      "stats_ds": {
+        "offered": true,
+        "name": "Data Science (BS)",
+        "stem_opt": true,
+        "entry": "open",
+        "zh": "数据科学BS共36学分，约大二春季或修满39学分后申报（59人毕业，STEM）。未找到独立的统计学本科专业。",
+        "en": "36-credit Data Science BS, declared around spring of sophomore year or at 39 credits (59 degrees, STEM). No standalone statistics bachelor's was found."
+      },
+      "cogsci": {
+        "offered": false,
+        "name": null,
+        "stem_opt": null,
+        "entry": null,
+        "zh": "College Navigator没有认知科学本科专业；神经科学等相邻方向本次未核实。",
+        "en": "College Navigator lists no cognitive science bachelor's; adjacent options like neuroscience were not verified."
+      },
+      "psych": {
+        "offered": true,
+        "name": "Psychology (BS/BA)",
+        "stem_opt": false,
+        "entry": null,
+        "zh": "2024-25年174人毕业；Psychology, General不在STEM清单，OPT 1年，以I-20 CIP为准。",
+        "en": "174 degrees in 2024-25; Psychology, General is not on the STEM list (1-year OPT). Your I-20 CIP is what counts."
+      },
+      "comm": {
+        "offered": false,
+        "name": null,
+        "stem_opt": null,
+        "entry": null,
+        "zh": "College Navigator未列出传播学本科专业。",
+        "en": "College Navigator lists no communication bachelor's program."
+      },
+      "econ": {
+        "offered": true,
+        "name": "Economics; Quantitative Economics",
+        "stem_opt": true,
+        "entry": null,
+        "zh": "计量与量化经济学95人毕业（CIP在STEM清单），经济学一般19人（非STEM）；你的I-20 CIP决定OPT。",
+        "en": "Econometrics and Quantitative Economics had 95 degrees (STEM CIP) and Economics, General 19 (not STEM); your I-20 CIP decides OPT."
+      }
+    },
+    "undeclared_ok": true,
+    "declare_by_zh": "修满39学分后可申报，54学分时必须申报（通常大二下学期）",
+    "declare_by_en": "May declare at 39 earned credits, must declare at 54 (usually second half of sophomore year)",
+    "switch_zh": "填写申报表并取得系内导师签字即可；个别专业的限流规定本次未核实。",
+    "switch_en": "Declare with a faculty advisor's signature on a Registrar form; any capacity limits for specific majors were not verified.",
+    "large_intro_classes_zh": "CDS：1,176个本科课堂中29个超过100人，约48%少于20人。",
+    "large_intro_classes_en": "CDS: of 1,176 undergrad sections, 29 have 100+ students and about 48% are under 20.",
+    "academics_sources": [
+      "https://nces.ed.gov/collegenavigator/?id=231624#programs",
+      "https://www.ice.gov/doclib/sevis/pdf/stemList2024.pdf",
+      "https://cdsp.wm.edu/data-science/degrees/bs_minor/declare-bsdsci/",
+      "https://www.wm.edu/as/undergraduate/major/how-to-declare/index.php",
+      "https://www.wm.edu/offices/ir/university_data/cds/wm-2025-2026-cds1.xlsx"
+    ]
+  },
+  "outcomes": {
+    "has_coop": false,
+    "internship_zh": "2025届92%的受访者半年内就业或升学；全职平均薪资约70,276美元（文理学院约58,405，商学院约82,676）；683家不同雇主。",
+    "internship_en": "Class of 2025: 92% employed or in grad school within six months; mean full-time salary ~$70,276 (A&S ~$58,405, business ~$82,676); 683 employers.",
+    "top_employers": [],
+    "median_salary_usd": null,
+    "accelerated_masters": null,
+    "grad_school_zh": "官方只给平均薪资，没有中位数；本硕连读项目本次未核实。",
+    "grad_school_en": "Only mean salaries are published, no median; accelerated master's options were not verified.",
+    "outcomes_sources": [
+      "https://www.wm.edu/offices/career/about/outcomes/",
+      "https://news.wm.edu/2026/09/10/william-mary-sustains-its-excellence-in-career-outcomes-for-class-of-2025/"
+    ]
+  },
+  "money": {
+    "merit_for_intl": "none",
+    "merit_zh": "官网：W&M没有面向本科国际生的奖学金或贷款资金，应准备全额费用。仅有Reves中心的小额应急援助（最高约700美元）。",
+    "merit_en": "W&M says it has no scholarship or loan funds for undergraduate internationals; plan to pay in full. Only small Reves Center hardship aid (~$700) once enrolled.",
+    "need_aid_for_intl": "none",
+    "ed_zh": "ED I（11月1日）已过；ED II（具约束力）和RD均为1月5日（页面未标年份，应为2027年），距今不到4周。SAT/ACT可选；因国际生无资助，ED不影响资助比较。",
+    "ed_en": "ED I passed; ED II (binding) and RD are both Jan 5 (no year shown, presumably 2027), under four weeks away. Tests optional; no aid for internationals.",
+    "money_sources": [
+      "https://www.wm.edu/admission/undergraduateadmission/how-to-apply/international-applicants/expensesaid/",
+      "https://www.wm.edu/admission/undergraduateadmission/how-to-apply/international-applicants/applicationprocess/index.php",
+      "https://wm.edu/admission/undergraduateadmission/how-to-apply/freshmanapplicants/internationalstudent/languagetesting",
+      "https://www.wm.edu/offices/revescenter/issp/scholarships/current-student-scholarship-and-aid-opportunitities/"
+    ]
+  }
+}

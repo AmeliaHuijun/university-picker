@@ -1,0 +1,237 @@
+{
+  "id": "tulane",
+  "updated": "2026-12-11",
+  "pros": [
+    {
+      "area": "money",
+      "zh": "国际生可自动评审部分奖学金（最高每年32,000美元）；Dean's Honor全额学费无需另申请，录取时通知；奖学金多可续四年。",
+      "en": "Auto-considered for partial merit up to $32,000/yr; Dean's Honor (full tuition) needs no separate application; most awards renew for four years."
+    },
+    {
+      "area": "campus",
+      "zh": "官方称师生比7:1，平均班级约22人；认知研究、心理学、传播学、计算机、经济学（计量经济）都有本科。",
+      "en": "Tulane reports a 7:1 student-faculty ratio and ~22 average class size; cognitive studies, psychology, communication, CS and economics are available."
+    },
+    {
+      "area": "academics",
+      "zh": "2027年秋季SAT/ACT可选；心理学（实验心理CIP）和计量经济学CIP在STEM清单上，OPT可达3年。",
+      "en": "SAT/ACT optional for fall 2027; the psychology (experimental) and econometrics CIPs are on the STEM list, allowing 3-year OPT."
+    },
+    {
+      "area": "academics",
+      "zh": "大二结束前（第四学期）申报专业即可，可带着未定专业入学。",
+      "en": "You declare by the end of your fourth semester, so entering undecided is fine."
+    }
+  ],
+  "cons": [
+    {
+      "area": "cost",
+      "zh": "2026-27官方总预算约98,710美元（住校）；住宿约11,200–15,100美元，餐饮最低8,780美元，前三年强制住校。",
+      "en": "Official 2026-27 resident budget is about $98,710; rooms $11,206-15,084 and a meal plan from $8,780, with three years of required housing."
+    },
+    {
+      "area": "money",
+      "zh": "Dean's Honor等学术奖学金偏好有标准化成绩（SAT 1500+/ACT 33+/GPA 3.7+）；无SAT的申请人缺少这一项，竞争力不确定。",
+      "en": "Academic merit prefers test scores (typical Dean's Honor: SAT 1500+/ACT 33+/GPA 3.7+); with no SAT your standing is uncertain."
+    },
+    {
+      "area": "money",
+      "zh": "国际生页面把全球奖学金（Global Scholarships）的时间写为ED 11月1日/EA 11月10日，均已过；ED II/RD能否获全额奖不明。",
+      "en": "The international page ties Global Scholarships to ED Nov 1 / EA Nov 10, both passed; whether ED II/RD applicants can still get a full award is unclear."
+    },
+    {
+      "area": "academics",
+      "zh": "没有统计学或数据科学本科，认知研究只是需搭配主修的“协调专业”，没有认知科学独立专业。",
+      "en": "No undergraduate statistics or data science major; cognitive studies is a coordinate major that must be paired with another major."
+    },
+    {
+      "area": "location",
+      "zh": "新奥尔良离中国直飞机场很远（休斯敦也无直飞），回国需转机；夏季炎热潮湿。",
+      "en": "New Orleans is far from any China nonstop (Houston has none either), so trips home need connections; summers are hot and humid."
+    }
+  ],
+  "location": {
+    "safety_zh": "新奥尔良犯罪率高于典型大学城，学校有TUPD全天候个人护送、虚拟护送（Everbridge）和夜间Gold Zone班车；校方称2023至2024年总犯罪数下降32%。2026版年度报告本次未找到。",
+    "safety_en": "New Orleans has more crime than a college town; TUPD offers 24-hour escorts, virtual escorts and shuttles; crime fell 32% in 2023-24; 2026 report not found.",
+    "safety_sources": [
+      "https://admission.tulane.edu/student-life/safety-security",
+      "https://news.tulane.edu/news/tupd-reports-crime-declines-across-tulane-campuses",
+      "https://publicsafety.tulane.edu/sites/default/files/2024-10/ASR_Clery-2024_Final.pdf"
+    ],
+    "jan_avg_low_f": 46,
+    "jul_avg_high_f": 91,
+    "climate_sources": [
+      "https://data.rcc-acis.org/StnData?params=%7B%22sid%22%3A%22USW00012916%22%2C%22sdate%22%3A%222010-01%22%2C%22edate%22%3A%222010-12%22%2C%22elems%22%3A%5B%7B%22name%22%3A%22maxt%22%2C%22interval%22%3A%22mly%22%2C%22duration%22%3A%22mly%22%2C%22reduce%22%3A%22mean%22%2C%22normal%22%3A%221%22%7D%2C%7B%22name%22%3A%22mint%22%2C%22interval%22%3A%22mly%22%2C%22duration%22%3A%22mly%22%2C%22reduce%22%3A%22mean%22%2C%22normal%22%3A%221%22%7D%5D%7D"
+    ],
+    "airport": {
+      "code": "MSY",
+      "name": "Louis Armstrong New Orleans International Airport",
+      "drive_minutes": 25
+    },
+    "china_flights": {
+      "nonstop_airport": null,
+      "drive_minutes_to_it": null,
+      "routes": [],
+      "sources": [
+        "https://www.passrider.com/houston-international-nonstop-flights/",
+        "https://www.kayak.com/flight-routes/Houston-HO1/China-CN0"
+      ]
+    },
+    "internship_hub": {
+      "metro": "Atlanta",
+      "drive_minutes": 470
+    },
+    "hub_note_zh": "新奥尔良本地以医疗、港口、能源和旅游业为主；休斯敦约5小时车程，亚特兰大约8小时。车程为估算，毕业去向数据本次未核实。",
+    "hub_note_en": "Local industry is healthcare, port, energy and tourism; Houston is ~5 hours' drive, Atlanta ~8. Drive times are estimates and outcome data were not verified."
+  },
+  "campus": {
+    "student_faculty_ratio": 7,
+    "pct_classes_under_20": null,
+    "cds_year": "2025-26",
+    "cds_source": "https://oair.tulane.edu/common-data-set",
+    "housing_guarantee_years": 3,
+    "first_year_live_on_required": true,
+    "housing_zh": "首次全日制本科生前三年必须住校并买餐饮方案（父母住址50英里内等可豁免）；是否“保证”四年房本次未核实。CDS转录显示约97%新生住校。",
+    "housing_en": "First-time full-timers must live on campus with a meal plan for three years (exemptions e.g. family within 50 miles); a 4-year guarantee was not verified.",
+    "housing_sources": [
+      "https://housing.tulane.edu/rates-and-housing-agreement",
+      "https://www.esslo.org/colleges/tulane/llms.txt"
+    ],
+    "intl_pct": 0.06,
+    "china_undergrads": null,
+    "intl_sources": [
+      "https://nces.ed.gov/collegenavigator/?id=160755"
+    ],
+    "mental_health_zh": "CAPS首次咨询当天预约（早9点放号），在读本科生每学年最多12次个体治疗，费用含在学费杂费内；校医中心也有当天急诊预约。",
+    "mental_health_en": "CAPS gives same-day initial consultations (slots open 9 a.m.); undergrads get up to 12 therapy sessions a year, billed in fees. Same-day health visits.",
+    "mental_health_sources": [
+      "https://campushealth.tulane.edu/departments/counseling-center/getting-started",
+      "https://campushealth.tulane.edu/departments/counseling-center/faqs"
+    ],
+    "intl_support_zh": "非美国公民须加入学校保险T-SHIP；国际学生办公室服务细节本次未核实。本科国际生约占6%（College Navigator，2024年秋）。",
+    "intl_support_en": "Non-citizens enroll in the T-SHIP plan; international office services not verified. About 6% of undergrads are international (Fall 2024).",
+    "vibe_zh": "约7,900名全日制本科生，社交和校园活动氛围浓；班级较小，适合主动与教授交流的学生（定性判断）。",
+    "vibe_en": "About 7,900 full-time undergrads with a lively social and campus-activity culture; small classes help students who approach faculty (qualitative judgment)."
+  },
+  "living": {
+    "car_needed": "helpful",
+    "transit_zh": "校内有班车，夜间有Gold Zone班车和24小时护送；新奥尔良有有轨电车通往市区。具体免费范围本次未逐项核实。",
+    "transit_en": "Campus shuttles, late-night Gold Zone shuttles and round-the-clock escorts; New Orleans streetcars reach downtown. Exact free-ride coverage not verified.",
+    "night_safe_ride": true,
+    "asian_grocery_zh": "本次未核实最近的亚洲超市。",
+    "asian_grocery_en": "Nearest Asian grocery was not verified.",
+    "health_insurance_usd": 3381,
+    "health_zh": "非美国公民须参加T-SHIP；2026-27保费约3,381美元，但官方表格注明尚未最终确定。校内有学生健康中心。",
+    "health_en": "Non-US citizens are enrolled in T-SHIP; the 2026-27 premium is about $3,381 but was not yet finalized. A student health center is on campus.",
+    "living_sources": [
+      "https://studentaccounts.tulane.edu/sites/default/files/2026-03/2026-2027_NTC_COSTS_20260319.pdf",
+      "https://admission.tulane.edu/student-life/safety-security",
+      "https://campushealth.tulane.edu/departments/counseling-center/faqs"
+    ]
+  },
+  "cost": {
+    "coa_total_usd": 98710,
+    "coa_year": "2026-27",
+    "summer_housing_zh": "暑期住宿对国际生是否开放及价格本次未核实。",
+    "summer_housing_en": "Summer housing availability and price for international students were not verified.",
+    "cost_zh": "2026-27：住宿津贴11,758、餐饮津贴8,780美元；实际房价最低三人间11,206、双人间11,638，单人间13,518起；餐饮方案最低8,780。校外租房仅大四后。",
+    "cost_en": "2026-27 allowances: housing $11,758, meals $8,780. Rooms from $11,206 (triple) and $11,638 (double); singles $13,518+; dining plan minimum $8,780.",
+    "cost_sources": [
+      "https://financialaid.tulane.edu/sites/default/files/2026-06/NTC_Full_Time_Undergraduate_Incoming_Student_COA_2627.pdf",
+      "https://housing.tulane.edu/rates-and-housing-agreement",
+      "https://studentaccounts.tulane.edu/sites/default/files/2026-03/2026-2027_NTC_COSTS_20260319.pdf",
+      "https://admission.tulane.edu/tuition-aid/cost"
+    ]
+  },
+  "academics": {
+    "majors": {
+      "cs": {
+        "offered": true,
+        "name": "Computer Science (BS)",
+        "stem_opt": true,
+        "entry": null,
+        "zh": "计算机科学在理工学院；College Navigator列有计算机与信息科学相关本科（含信息安全、IT）。CIP属STEM；入专业规则未核实。",
+        "en": "CS sits in the School of Science and Engineering; College Navigator lists computer/information-science programs. STEM CIP; entry rules not verified."
+      },
+      "stats_ds": {
+        "offered": false,
+        "name": null,
+        "stem_opt": null,
+        "entry": null,
+        "zh": "未找到统计学或数据科学本科专业；College Navigator无统计学本科，数据科学仅硕士，数学有44人毕业。",
+        "en": "No undergraduate statistics or data science major found; College Navigator lists no bachelor's statistics, data science is master's only, and math had 44 grads."
+      },
+      "cogsci": {
+        "offered": true,
+        "name": "Cognitive Studies (Coordinate Major)",
+        "stem_opt": null,
+        "entry": "open",
+        "zh": "为“协调专业”，须与另一主修搭配，有三个方向（形式学科、哲学基础、心理学）。其CIP及是否STEM本次未核实。",
+        "en": "A coordinate major that must be paired with another major, with three tracks (formal disciplines, philosophy, psychology). Its CIP/STEM status was not verified."
+      },
+      "psych": {
+        "offered": true,
+        "name": "Psychology (BS/BA)",
+        "stem_opt": true,
+        "entry": "open",
+        "zh": "2024-25年约201人毕业，College Navigator按“研究与实验心理学，其他”（42.2799）统计，该CIP在STEM清单上；以I-20上的CIP为准。",
+        "en": "~201 degrees in 2024-25 reported as Research and Experimental Psychology, Other (42.2799), which is on the STEM list; your I-20 CIP is what counts."
+      },
+      "comm": {
+        "offered": true,
+        "name": "Communication (Liberal Arts)",
+        "stem_opt": false,
+        "entry": "open",
+        "zh": "最大专业之一（165人毕业）：多数为演讲传播与修辞（非STEM），数字传播与媒体（CIP 09.0702）在STEM清单，但仅17人。",
+        "en": "A large program (165 degrees): mostly Speech Communication and Rhetoric (not STEM); Digital Communication and Media (09.0702) is STEM but only 17 grads."
+      },
+      "econ": {
+        "offered": true,
+        "name": "Economics (Econometrics/Quantitative; Development)",
+        "stem_opt": true,
+        "entry": null,
+        "zh": "College Navigator按“计量经济学与量化经济学”（64人）和发展经济学（21人）统计；前者CIP在STEM清单上。以I-20为准。",
+        "en": "Reported as Econometrics and Quantitative Economics (64) and Development Economics (21); the first is on the STEM list. Your I-20 CIP decides."
+      }
+    },
+    "undeclared_ok": true,
+    "declare_by_zh": "第四学期（大二）退课截止日前",
+    "declare_by_en": "By the last withdrawal date of the fourth semester",
+    "switch_zh": "填写专业申报表并经系主任批准；理工学院专业需联系系办。换学院难度本次未核实。",
+    "switch_en": "Declaration form plus department approval; science and engineering majors need department contact. Difficulty of switching schools was not verified.",
+    "large_intro_classes_zh": "官方称平均班级约22人、92%的课堂少于50人；CDS各班级人数分布本次未取得。",
+    "large_intro_classes_en": "Tulane reports ~22 average class size and 92% of classes under 50; the CDS class-size breakdown was not retrieved.",
+    "academics_sources": [
+      "https://nces.ed.gov/collegenavigator/?id=160755",
+      "https://www.ice.gov/doclib/sevis/pdf/stemList2024.pdf",
+      "https://catalog.tulane.edu/liberal-arts/interdisciplinary-programs-coordinate-majors/cognitive-studies-coordinate-major/",
+      "https://catalog.tulane.edu/newcomb-tulane/",
+      "https://admission.tulane.edu/why-tulane/at-a-glance"
+    ]
+  },
+  "outcomes": {
+    "has_coop": false,
+    "internship_zh": "本次未取得Tulane毕业去向报告或雇主名单，因此不列雇主与薪资。",
+    "internship_en": "Tulane's first-destination report and employer list were not retrieved, so employers and salaries are left blank.",
+    "top_employers": [],
+    "median_salary_usd": null,
+    "accelerated_masters": null,
+    "grad_school_zh": "未核实本硕连读项目。",
+    "grad_school_en": "Accelerated master's options were not verified.",
+    "outcomes_sources": []
+  },
+  "money": {
+    "merit_for_intl": "yes",
+    "merit_zh": "全部申请人自动评审部分奖学金（最高3.2万美元/年）；Dean's Honor全额学费、Grossman & Cohen（学费住宿餐饮）无需另申请；国际奖最高全额学费，多可续4年。学术奖偏好考试成绩。",
+    "merit_en": "Everyone is auto-considered for partial awards up to $32,000/yr; Dean's Honor and Grossman & Cohen need no application; tests preferred.",
+    "need_aid_for_intl": "limited",
+    "ed_zh": "ED I 11月1日、EA 11月10日已过；ED II（具约束力）与RD均为2027年1月15日，约5周后，CSS Profile ED II 1月15日、RD 2月15日。SAT/ACT可选；TOEFL最低分官网未列。",
+    "ed_en": "ED I and EA have passed. ED II (binding) and RD are Jan 15, 2027, about five weeks away; CSS Jan 15/Feb 15. Tests optional; TOEFL minimum not listed.",
+    "money_sources": [
+      "https://admission.tulane.edu/tuition-aid/merit-scholarships",
+      "https://admission.tulane.edu/international/aid",
+      "https://admission.tulane.edu/apply/deadlines-forms",
+      "https://admission.tulane.edu/apply/instructions/standardized-tests"
+    ]
+  }
+}

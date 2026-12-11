@@ -1,0 +1,248 @@
+{
+  "id": "case-western",
+  "updated": "2026-12-11",
+  "pros": [
+    {
+      "area": "academics",
+      "zh": "师生比10:1，约53%的课堂少于20人；认知科学、数据科学（BS）、统计、心理学、计算机、经济学均有本科专业。",
+      "en": "10:1 student-faculty ratio, ~53% of sections under 20; bachelor's in cognitive science, data science, statistics, psychology, CS and economics."
+    },
+    {
+      "area": "money",
+      "zh": "国际生可申请竞争性奖学金（Squire等全额学费四年），2月15日截止；校方称超过80%学生获得某种资助。",
+      "en": "Internationals can enter competitive scholarships (e.g. Squire, 4-year full tuition), due Feb 15; the school says 80%+ of students get some aid."
+    },
+    {
+      "area": "outcomes",
+      "zh": "2025届毕业生95%取得积极结果，工程专业工作薪资中位区间8万–8.5万美元；雇主含Epic、亚马逊、Google、微软、NVIDIA。",
+      "en": "95% of the class of 2025 had positive outcomes; engineering median pay range $80-85K; employers include Epic, Amazon, Google, Microsoft, NVIDIA."
+    },
+    {
+      "area": "academics",
+      "zh": "2027年秋季申请SAT/ACT非必需（CDS）；TOEFL新标准最低4.5（旧标准90），110分以上远超要求。",
+      "en": "SAT/ACT optional for fall 2027 per the CDS; TOEFL minimum is 4.5 (new scale) or 90 (old), so 110+ is well above it."
+    }
+  ],
+  "cons": [
+    {
+      "area": "cost",
+      "zh": "2026-27学费71,410美元，住校加餐饮约20,140美元；首年估算总费用约95,700美元，不含保险。",
+      "en": "2026-27 tuition is $71,410 and housing plus meals about $20,140; the first-year budget is about $95,700 before insurance."
+    },
+    {
+      "area": "living",
+      "zh": "头两年必须住校并买餐饮方案；官网未说明国际生是否可豁免，一年级只能选无限量或17次/周。",
+      "en": "First- and second-years must live on campus with a meal plan; no international exemption is stated; first-years choose Universal or 17-swipe."
+    },
+    {
+      "area": "money",
+      "zh": "官网称自动评审奖学金仅限美国公民/永久居民（国际生需另申请竞争性奖学金，且全额奖少），金额不确定。",
+      "en": "The official page limits automatic scholarships to US citizens/PRs, so internationals need a competitive award; full awards are few."
+    },
+    {
+      "area": "location",
+      "zh": "最近的中国直飞机场是底特律（约2小时45分钟车程）；克利夫兰冬季寒冷，1月平均低温约22°F。",
+      "en": "The nearest China nonstop is from Detroit (~2h45 drive); Cleveland winters are cold, January average low about 22°F."
+    }
+  ],
+  "location": {
+    "safety_zh": "校园位于克利夫兰大学圈（University Circle），有自己的公共安全部门，并按Clery法每年发布安全与消防报告；本次未逐项核对犯罪统计和夜间护送服务。",
+    "safety_en": "Campus is in Cleveland's University Circle with its own public safety department and annual Clery report; crime counts and night rides were not checked.",
+    "safety_sources": [
+      "https://case.edu/publicsafety/safety-campus/crime-log-and-annual-security-reports",
+      "https://case.edu/publicsafety/sites/default/files/2025-09/2025_Annual_Security_Fire_Safety_Report.pdf"
+    ],
+    "jan_avg_low_f": 22,
+    "jul_avg_high_f": 84,
+    "climate_sources": [
+      "https://data.rcc-acis.org/StnData?params=%7B%22sid%22%3A%22USW00014820%22%2C%22sdate%22%3A%222010-01%22%2C%22edate%22%3A%222010-12%22%2C%22elems%22%3A%5B%7B%22name%22%3A%22maxt%22%2C%22interval%22%3A%22mly%22%2C%22duration%22%3A%22mly%22%2C%22reduce%22%3A%22mean%22%2C%22normal%22%3A%221%22%7D%2C%7B%22name%22%3A%22mint%22%2C%22interval%22%3A%22mly%22%2C%22duration%22%3A%22mly%22%2C%22reduce%22%3A%22mean%22%2C%22normal%22%3A%221%22%7D%5D%7D"
+    ],
+    "airport": {
+      "code": "CLE",
+      "name": "Cleveland Hopkins International Airport",
+      "drive_minutes": 25
+    },
+    "china_flights": {
+      "nonstop_airport": "DTW",
+      "drive_minutes_to_it": 165,
+      "routes": [
+        "DTW–PVG (Delta)"
+      ],
+      "sources": [
+        "https://news.delta.com/delta-to-optimize-china-us-services-to-deliver-more-premium-and-convenient-travel-experience-SC.md",
+        "https://travelmantoday.com/china-us-flights-2026/"
+      ]
+    },
+    "internship_hub": {
+      "metro": "Chicago",
+      "drive_minutes": 330
+    },
+    "hub_note_zh": "本地雇主有克利夫兰诊所、Epic（威斯康星）、KeyBank；毕业生在俄亥俄、加州、纽约、伊利诺伊最多。车程为估算。",
+    "hub_note_en": "Local employers include Cleveland Clinic and KeyBank; grads work most in Ohio, California, New York and Illinois. Drive times are estimates."
+  },
+  "campus": {
+    "student_faculty_ratio": 10,
+    "pct_classes_under_20": 0.529,
+    "cds_year": "2025-26",
+    "cds_source": "https://case.edu/ir/sites/default/files/2026-02/CDS%202025-26%20Adjusted%20Final.pdf",
+    "housing_guarantee_years": 2,
+    "first_year_live_on_required": true,
+    "housing_zh": "官方规定：未婚本科生头两年必须住校并参加餐饮方案（父母住址40英里内可走读）。四年住房保证本次未找到；官网未说明国际生是否豁免。",
+    "housing_en": "Unmarried undergrads must live on campus with the board plan for two years (home within 40 miles excepted). No 4-year guarantee found; no stated intl exemption.",
+    "housing_sources": [
+      "https://case.edu/housing/application-process/incoming-first-year-students-fall-semester",
+      "https://case.edu/housing/rates-and-dates/2026-2027-room-and-board-rates"
+    ],
+    "intl_pct": 0.09,
+    "china_undergrads": null,
+    "intl_sources": [
+      "https://case.edu/ir/sites/default/files/2026-02/CDS%202025-26%20Adjusted%20Final.pdf"
+    ],
+    "mental_health_zh": "校医院与咨询中心（UHCS）工作日9:00–16:30提供当天预约，注册学生咨询免费，通常不超过12次；夜间有值班咨询师电话，另有TimelyCare 24小时远程服务。",
+    "mental_health_en": "UHCS offers same-day visits weekdays 9-4:30, free for students (short-term, ~12 sessions); on-call clinician after hours; free 24/7 TimelyCare.",
+    "mental_health_sources": [
+      "https://case.edu/studentlife/healthcounseling/counseling-services",
+      "https://case.edu/news/access-resources-navigating-difficult-times"
+    ],
+    "intl_support_zh": "国际生英语成绩可用多种考试；国际生服务细节、中国本科生人数本次未核实（CDS显示本科非居民581人）。",
+    "intl_support_en": "Several English tests are accepted; international office details and China undergrad counts were not verified (CDS: 581 degree-seeking nonresident undergrads).",
+    "vibe_zh": "约6,400名本科生的中型研究型大学，理工与医学预科氛围浓；规模适中，较容易接触教授，但学业压力偏大（定性判断）。",
+    "vibe_en": "A mid-sized research university (~6,400 undergrads) with a strong STEM and pre-health culture; faculty are reachable, but workload is heavy (judgment)."
+  },
+  "living": {
+    "car_needed": "helpful",
+    "transit_zh": "克利夫兰公共交通以巴士和轻轨为主；校内班车和夜间安全接送细节本次未核实。",
+    "transit_en": "Cleveland transit is mainly bus and rail; campus shuttle and night safe-ride details were not verified.",
+    "night_safe_ride": null,
+    "asian_grocery_zh": "本次未核实最近的亚洲超市（克利夫兰有华人区，但具体店名与距离未核实）。",
+    "asian_grocery_en": "Nearest Asian grocery was not verified (Cleveland has an Asian district, but store names and distances were not checked).",
+    "health_insurance_usd": null,
+    "health_zh": "学校通过Aetna提供学生保险，由UHCS协调；2026-27年保费本次未找到。",
+    "health_en": "The university offers a student plan through Aetna coordinated by UHCS; the 2026-27 premium was not found.",
+    "living_sources": [
+      "https://case.edu/studentlife/healthcounseling/counseling-services",
+      "https://case.edu/news/access-resources-navigating-difficult-times"
+    ]
+  },
+  "cost": {
+    "coa_total_usd": 95704,
+    "coa_year": "2026-27",
+    "summer_housing_zh": "暑期住宿对国际生是否开放及价格本次未核实。",
+    "summer_housing_en": "Summer housing availability and price for international students were not verified.",
+    "cost_zh": "2026-27首年：住宿11,540美元（NRV/Clarke双人/三人）至13,150美元（单人）；餐饮17次/周8,390、无限量8,600美元。二年级起公寓类住宿可不买餐饮方案。",
+    "cost_en": "2026-27 first-year: housing $11,540 (double/triple) to $13,150 (single); meals $8,390 (17 swipes) or $8,600 (unlimited). Apartment residents later need no plan.",
+    "cost_sources": [
+      "https://case.edu/housing/rates-and-dates/2026-2027-room-and-board-rates",
+      "https://case.edu/financialaid/undergraduates/estimated-costs-attendance-2026-27",
+      "https://case.edu/housing/application-process/incoming-first-year-students-fall-semester"
+    ]
+  },
+  "academics": {
+    "majors": {
+      "cs": {
+        "offered": true,
+        "name": "Computer Science",
+        "stem_opt": true,
+        "entry": null,
+        "zh": "2024-25年183人毕业，规模大；CIP为计算机科学，属STEM。入专业限制本次未核实。",
+        "en": "Large program (183 degrees in 2024-25); Computer Science CIP is STEM. Entry restrictions were not verified."
+      },
+      "stats_ds": {
+        "offered": true,
+        "name": "Statistics; Data Science",
+        "stem_opt": true,
+        "entry": null,
+        "zh": "College Navigator列有统计学和数据科学本科（2024-25年分别15、25人毕业），两者CIP均在STEM清单；入专业规则未核实。",
+        "en": "College Navigator lists bachelor's programs in Statistics (15) and Data Science (25); both CIPs are on the STEM list. Entry rules not verified."
+      },
+      "cogsci": {
+        "offered": true,
+        "name": "Cognitive Science",
+        "stem_opt": true,
+        "entry": null,
+        "zh": "2024-25年34人毕业；认知科学CIP在STEM清单上。具体BA/BS要求未核实。",
+        "en": "34 degrees in 2024-25; the Cognitive Science CIP is on the STEM list. BA/BS requirements were not verified."
+      },
+      "psych": {
+        "offered": true,
+        "name": "Psychology",
+        "stem_opt": false,
+        "entry": null,
+        "zh": "2024-25年86人毕业；Psychology, General不在STEM清单，OPT 1年，以I-20 CIP为准。",
+        "en": "86 degrees in 2024-25; Psychology, General is not on the STEM list (1-year OPT). Your I-20 CIP is what counts."
+      },
+      "comm": {
+        "offered": false,
+        "name": null,
+        "stem_opt": null,
+        "entry": null,
+        "zh": "College Navigator未列出传播学本科专业。",
+        "en": "College Navigator lists no communication bachelor's program."
+      },
+      "econ": {
+        "offered": true,
+        "name": "Economics",
+        "stem_opt": false,
+        "entry": null,
+        "zh": "2024-25年36人毕业；Economics, General不在STEM清单。入专业规则未核实。",
+        "en": "36 degrees in 2024-25; Economics, General is not on the STEM list. Entry rules not verified."
+      }
+    },
+    "undeclared_ok": true,
+    "declare_by_zh": "官网说法不一：新生页称第一年内，咨询页称第三学期前",
+    "declare_by_en": "Sources differ: first-year page says within year one; advising page says before third semester",
+    "switch_zh": "通过Stellic申请，需导师和系代表批准；跨学院转专业难度本次未核实。",
+    "switch_en": "Declare via Stellic with advisor and department approval; difficulty of cross-college switching was not verified.",
+    "large_intro_classes_zh": "CDS：1,217个本科课堂中52个超过100人，约53%少于20人。",
+    "large_intro_classes_en": "CDS: of 1,217 undergrad sections, 52 have 100+ students and about 53% are under 20.",
+    "academics_sources": [
+      "https://nces.ed.gov/collegenavigator/?id=201645#programs",
+      "https://www.ice.gov/doclib/sevis/pdf/stemList2024.pdf",
+      "https://case.edu/studentlife/ugadvisingsupport/new-students/first-year-students",
+      "https://case.edu/studentlife/ugadvisingsupport/advising-support/transfer-students/transfer-and-dual-degree-student-registration-guide/advising-majors-and-minors",
+      "https://case.edu/ir/sites/default/files/2026-02/CDS%202025-26%20Adjusted%20Final.pdf"
+    ]
+  },
+  "outcomes": {
+    "has_coop": false,
+    "internship_zh": "98%的2024届毕业生有过至少一项实践经历（实习、科研等）；本次未核实正式co-op项目。",
+    "internship_en": "98% of the class of 2024 reported at least one hands-on experience (internship, research etc.); a formal co-op program was not verified.",
+    "top_employers": [
+      "Cleveland Clinic",
+      "University Hospitals",
+      "Epic",
+      "KeyBank",
+      "Northwestern Medicine",
+      "McMaster-Carr",
+      "Amazon",
+      "Lincoln Electric",
+      "Deloitte",
+      "Google",
+      "Microsoft",
+      "NVIDIA"
+    ],
+    "median_salary_usd": null,
+    "accelerated_masters": null,
+    "grad_school_zh": "2025届53%全职就业、36%读研；全体毕业生薪资中位区间7万–7.5万美元（官方只给区间）。本硕连读细节未核实。",
+    "grad_school_en": "Class of 2025: 53% full-time work, 36% advanced study; median salary range $70-75K (range only). Accelerated master's details not verified.",
+    "outcomes_sources": [
+      "https://case.edu/studentlife/careercenter/sites/default/files/2026-05/Executive%20Summary%202025.pdf",
+      "https://case.edu/news/class-2025-achieves-impressive-results-first-destination-survey"
+    ]
+  },
+  "money": {
+    "merit_for_intl": "limited",
+    "merit_zh": "官网：自动评审的University等奖学金仅限美国公民/永久居民；国际生可申请竞争性奖学金（Squire全额学费四年、Wolf等），需另交申请和短文，2月15日截止，4月1日前通知。",
+    "merit_en": "Automatic awards (e.g. University) are for US citizens/PRs; internationals can apply to competitive ones (Squire full tuition, Wolf) with an essay by Feb 15.",
+    "need_aid_for_intl": "limited",
+    "ed_zh": "ED I（11月1日）已过。ED II（具约束力）和RD均为1月15日（官网未标年份，应为2027年），距今约5周；ED II财务材料1月22日，RD为2月1日。SAT/ACT可选。",
+    "ed_en": "ED I (Nov 1) passed. ED II (binding) and RD are Jan 15 (no year shown, presumably 2027); aid docs Jan 22/Feb 1. Tests optional.",
+    "money_sources": [
+      "https://case.edu/admission/cost-and-aid/scholarships",
+      "https://case.edu/admission/apply/deadlines-and-requirements",
+      "https://case.edu/admission/apply/international-students",
+      "https://case.edu/financialaid/undergraduates/international-students",
+      "https://case.edu/ir/sites/default/files/2026-02/CDS%202025-26%20Adjusted%20Final.pdf"
+    ]
+  }
+}

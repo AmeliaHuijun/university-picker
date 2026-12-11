@@ -1,0 +1,241 @@
+{
+  "id": "nc-state",
+  "updated": "2026-12-11",
+  "pros": [
+    {
+      "area": "cost",
+      "zh": "外州本科2026-27官方预算约54,779美元，住宿加餐饮合计约15,420美元（学校给出的新生国际生预算更高，约58,400美元）。",
+      "en": "Official 2026-27 out-of-state budget is about $54,779; housing plus food about $15,420 (the international page estimates about $58,400 for fall 2027)."
+    },
+    {
+      "area": "academics",
+      "zh": "计算机（386人毕业）、统计（61人，STEM）、心理学（304人）、传播学（207人）、经济类专业都有；入学可选“Exploratory Studies”未定向。",
+      "en": "Offers CS (386 degrees), statistics (61, STEM), psychology (304), communication (207) and economics; you can enter through Exploratory Studies if undecided."
+    },
+    {
+      "area": "living",
+      "zh": "Wolfline校内巴士免费，最便宜新生组合（双人间每学期3,970美元+Flex 500餐饮2,930美元）一年约13,800美元（餐饮另加税）。",
+      "en": "Wolfline buses are free; the cheapest first-year combo (double $3,970/term + Flex 500 $2,930/term) is about $13,800/yr plus meal-plan tax."
+    },
+    {
+      "area": "academics",
+      "zh": "TOEFL最低80分（各项不低于18），110分以上远超要求；国际生无ED，申请截止2027年1月15日仍可递交。",
+      "en": "TOEFL minimum is 80 (18 per section), so 110+ is far above; there is no ED and the Jan 15, 2027 regular deadline is still open."
+    }
+  ],
+  "cons": [
+    {
+      "area": "money",
+      "zh": "官网：国际申请人不能获得助学金；仅有“少量”竞争性奖学金，录取后才通过PACKASSIST申请，金额与比例未公布，Park等旗舰奖学金仅限美国公民/居民。",
+      "en": "No financial aid for internationals; only a few competitive scholarships, applied for after admission via PACKASSIST; amounts unpublished; Park is US-only."
+    },
+    {
+      "area": "academics",
+      "zh": "页面只写了美国高中申请人（加权GPA 2.8以上）可免交SAT/ACT，没有说明国外学校申请人是否可免；无SAT的你需向招生办确认。",
+      "en": "SAT/ACT are waived only for U.S. high school applicants with a 2.8+ GPA; the page is silent on non-U.S. schools, so confirm with admissions."
+    },
+    {
+      "area": "academics",
+      "zh": "校内转专业要通过竞争性的CODA申请，需在新专业课程学满一年，不保证成功；没有数据科学或认知科学本科专业。",
+      "en": "Changing majors needs a competitive CODA application after a year of coursework, with no guarantee; no data science or cognitive science bachelor's exists."
+    },
+    {
+      "area": "campus",
+      "zh": "本科生约2.8万人，仅约32%的课堂少于20人，师生比16:1，规模大，安静的学生需要主动找教授。",
+      "en": "About 28,000 undergrads; only ~32% of sections have under 20 students and the ratio is 16:1, so quieter students must seek faculty out."
+    },
+    {
+      "area": "location",
+      "zh": "离中国直飞机场远：最近的是杜勒斯（每周约2班北京），驱车约4.5小时；Raleigh-Durham机场没有中国直飞。",
+      "en": "Far from a China nonstop: Dulles (about 2 flights a week to Beijing) is roughly 4.5 hours' drive; Raleigh-Durham has none."
+    }
+  ],
+  "location": {
+    "safety_zh": "NC State有自己的校园警察和辅助服务；本次未取得2026年年度安全报告的犯罪统计，也未核实夜间护送服务，需到官网确认。",
+    "safety_en": "NC State has its own campus police; 2026 Clery counts and night escort services were not retrieved, so check the official site.",
+    "safety_sources": [
+      "https://counseling.dasa.ncsu.edu/about-us/hours-and-location/"
+    ],
+    "jan_avg_low_f": 32,
+    "jul_avg_high_f": 91,
+    "climate_sources": [
+      "https://data.rcc-acis.org/StnData?params=%7B%22sid%22%3A%22USW00013722%22%2C%22sdate%22%3A%222010-01%22%2C%22edate%22%3A%222010-12%22%2C%22elems%22%3A%5B%7B%22name%22%3A%22maxt%22%2C%22interval%22%3A%22mly%22%2C%22duration%22%3A%22mly%22%2C%22reduce%22%3A%22mean%22%2C%22normal%22%3A%221%22%7D%2C%7B%22name%22%3A%22mint%22%2C%22interval%22%3A%22mly%22%2C%22duration%22%3A%22mly%22%2C%22reduce%22%3A%22mean%22%2C%22normal%22%3A%221%22%7D%5D%7D"
+    ],
+    "airport": {
+      "code": "RDU",
+      "name": "Raleigh-Durham International Airport",
+      "drive_minutes": 20
+    },
+    "china_flights": {
+      "nonstop_airport": "IAD",
+      "drive_minutes_to_it": 270,
+      "routes": [
+        "IAD–PEK (Air China, about 2 per week)"
+      ],
+      "sources": [
+        "https://www.flydulles.com/newnonstops2026",
+        "https://www.trip.com/flights/washington-to-beijing/airfares-was-bjs/"
+      ]
+    },
+    "internship_hub": {
+      "metro": "Washington DC",
+      "drive_minutes": 270
+    },
+    "hub_note_zh": "雷利—达勒姆—教堂山的“研究三角”本地有科技与生物医药雇主；华盛顿DC约4.5小时车程。车程为估算，毕业去向的雇主名单本次未取得。",
+    "hub_note_en": "The Research Triangle has tech and biotech employers; Washington DC is about 4.5 hours away. Drive times are estimates; no employer list retrieved."
+  },
+  "campus": {
+    "student_faculty_ratio": 16,
+    "pct_classes_under_20": 0.315,
+    "cds_year": "2025-26",
+    "cds_source": "https://report.isa.ncsu.edu/ir/cds/pdfs/CDS_2025-26.v1.pdf",
+    "housing_guarantee_years": 1,
+    "first_year_live_on_required": true,
+    "housing_zh": "新生须住校前两个学期（有例外和申诉程序），并选Flex 500或Flex 800餐饮；CDS显示97%新生住校，36%全体本科生住校。2026-27住房申请2月23日开放，建议5月31日前申请。",
+    "housing_en": "First-years must live on campus for two semesters (exceptions exist) and pick Flex 500 or 800 dining; 97% of first-years do. Applications open Feb 23.",
+    "housing_sources": [
+      "https://housing.dasa.ncsu.edu/residential-communities/costs/",
+      "https://housing.dasa.ncsu.edu/resident-resources/faqs/",
+      "https://dining.ncsu.edu/meal-plans/options-for-first-year-students-fy27/",
+      "https://report.isa.ncsu.edu/ir/cds/pdfs/CDS_2025-26.v1.pdf"
+    ],
+    "intl_pct": 0.03,
+    "china_undergrads": null,
+    "intl_sources": [
+      "https://report.isa.ncsu.edu/ir/cds/pdfs/CDS_2025-26.v1.pdf",
+      "https://nces.ed.gov/collegenavigator/?id=199193"
+    ],
+    "mental_health_zh": "咨询中心对缴费在读学生免费，另含2次免费精神科预约；工作日有分诊/虚拟walk-in时段，夜间有值班咨询师电话919-515-2423。",
+    "mental_health_en": "Counseling is free to fee-paying students plus two free psychiatry visits; weekday triage and virtual walk-in; after-hours on-call line 919-515-2423.",
+    "mental_health_sources": [
+      "https://counseling.dasa.ncsu.edu/about-us/hours-and-location/",
+      "https://counseling.dasa.ncsu.edu/get-started/what-to-expect/"
+    ],
+    "intl_support_zh": "国际学生与学者服务办公室提供入学前信息；本科国际生约占3%，中国大陆人数未公布。",
+    "intl_support_en": "International Services provides pre-arrival information; about 3% of undergrads are international and the mainland-China count is not published.",
+    "vibe_zh": "大型公立理工见长的大学，务实、校园活动多；资源丰富，但要靠自己找导师和科研机会（定性判断）。",
+    "vibe_en": "A large, practical STEM-oriented public university with many activities; you must find mentors and research on your own (judgment)."
+  },
+  "living": {
+    "car_needed": "helpful",
+    "transit_zh": "Wolfline校内巴士免费、任何人可乘，连接主校区、Centennial和生物医学校区；Wolfpack Pick Up可提前2小时预约，但不保证当天有车。",
+    "transit_en": "Wolfline buses are free to everyone and link the three campuses; Wolfpack Pick Up can be booked two hours ahead but same-day rides are not guaranteed.",
+    "night_safe_ride": true,
+    "asian_grocery_zh": "本次未核实最近的亚洲超市。",
+    "asian_grocery_en": "Nearest Asian grocery was not verified.",
+    "health_insurance_usd": 2703,
+    "health_zh": "国际生预算中保险约2,703美元（2027年秋季估算，春季为2,568）；学校健康中心设在Cates Avenue。",
+    "health_en": "The international budget lists health insurance of about $2,703 (fall 2027 estimate; $2,568 for spring); the campus health center is on Cates Avenue.",
+    "living_sources": [
+      "https://admissions.ncsu.edu/apply/international/first-year/",
+      "https://counseling.dasa.ncsu.edu/about-us/hours-and-location/"
+    ]
+  },
+  "cost": {
+    "coa_total_usd": 54779,
+    "coa_year": "2026-27",
+    "summer_housing_zh": "官方国际生预算称留美过暑假约需6,070美元生活费；暑期校内住宿本次未核实。",
+    "summer_housing_en": "The international budget says about $6,070 for living costs if you stay over summer; on-campus summer housing was not verified.",
+    "cost_zh": "2026-27外州：住宿8,738+餐饮6,684=15,422美元。每学期双人间3,970、单人间4,600；Flex 500餐饮2,930、Flex 800为3,176（另加7.25%税）。",
+    "cost_en": "2026-27 out-of-state: housing $8,738 + food $6,684 = $15,422. Per term: double $3,970, single $4,600; Flex 500 $2,930, Flex 800 $3,176 (plus 7.25% tax).",
+    "cost_sources": [
+      "https://studentservices.ncsu.edu/finances/estimated-cost-of-attendance/undergraduate-student-estimated-cost-of-attendance/",
+      "https://housing.dasa.ncsu.edu/residential-communities/costs/",
+      "https://dining.ncsu.edu/meal-plans/options-for-first-year-students-fy27/",
+      "https://admissions.ncsu.edu/apply/international/first-year/"
+    ]
+  },
+  "academics": {
+    "majors": {
+      "cs": {
+        "offered": true,
+        "name": "Computer Science",
+        "stem_opt": true,
+        "entry": "direct-admit",
+        "zh": "2024-25年386人毕业，STEM。校内转入需竞争性CODA且不保证，建议申请时直接报CS。",
+        "en": "386 degrees in 2024-25, STEM. Moving in later needs a competitive, non-guaranteed CODA; apply to CS directly."
+      },
+      "stats_ds": {
+        "offered": true,
+        "name": "Statistics (BS)",
+        "stem_opt": true,
+        "entry": null,
+        "zh": "统计学（一般）61人毕业，STEM；College Navigator没有数据科学本科，仅有2项本科证书。入专业规则未核实。",
+        "en": "Statistics, General had 61 degrees (STEM); College Navigator lists no data science bachelor's, only two certificates. Entry rules not verified."
+      },
+      "cogsci": {
+        "offered": false,
+        "name": null,
+        "stem_opt": null,
+        "entry": null,
+        "zh": "College Navigator没有认知科学本科专业。",
+        "en": "College Navigator lists no cognitive science bachelor's."
+      },
+      "psych": {
+        "offered": true,
+        "name": "Psychology (BA/BS)",
+        "stem_opt": false,
+        "entry": null,
+        "zh": "2024-25年304人毕业；Psychology, General不在STEM清单，OPT 1年，以I-20 CIP为准。",
+        "en": "304 degrees in 2024-25; Psychology, General is not on the STEM list (1-year OPT). Your I-20 CIP is what counts."
+      },
+      "comm": {
+        "offered": true,
+        "name": "Communication (BA, CHASS)",
+        "stem_opt": false,
+        "entry": null,
+        "zh": "College Navigator按演讲传播与修辞统计（传播类共207人），不在STEM清单；CHASS转入需CODA。",
+        "en": "Reported as Speech Communication and Rhetoric (communication total 207), not on the STEM list; moving in needs a CHASS CODA."
+      },
+      "econ": {
+        "offered": true,
+        "name": "Economics (BA/BS)",
+        "stem_opt": false,
+        "entry": null,
+        "zh": "College Navigator按“商业/管理经济学”统计（76人），CIP 52.0601不在STEM清单；以I-20 CIP为准。",
+        "en": "Reported as Business/Managerial Economics (76 degrees), whose CIP 52.0601 is not on the STEM list; your I-20 CIP decides."
+      }
+    },
+    "undeclared_ok": true,
+    "declare_by_zh": "Exploratory Studies学生的具体截止时间本次未核实",
+    "declare_by_en": "Exploratory Studies deadline was not verified",
+    "switch_zh": "须通过竞争性CODA申请：至少修满12个NC State学分且累计GPA 2.0为底线，并需在目标专业课程学满一年；不保证获批。",
+    "switch_en": "Via a competitive CODA: baseline 12 graded NC State credits and a 2.0 GPA, plus a year of target-major coursework; approval is not guaranteed.",
+    "large_intro_classes_zh": "CDS：3,377个本科课堂中217个超过100人，约32%少于20人。",
+    "large_intro_classes_en": "CDS: of 3,377 undergrad sections, 217 have 100+ students and about 32% are under 20.",
+    "academics_sources": [
+      "https://nces.ed.gov/collegenavigator/?id=199193#programs",
+      "https://www.ice.gov/doclib/sevis/pdf/stemList2024.pdf",
+      "https://catalog.ncsu.edu/undergraduate/university-college/university-advising-exploratory-studies/",
+      "https://admissions.ncsu.edu/high-school-counselor-updates-2026-2027/",
+      "https://report.isa.ncsu.edu/ir/cds/pdfs/CDS_2025-26.v1.pdf"
+    ]
+  },
+  "outcomes": {
+    "has_coop": false,
+    "internship_zh": "官方未给出本科专属数据；全校毕业生（含硕博）报告薪资中位数约71,250美元。本科雇主名单本次未取得，也未核实co-op项目。",
+    "internship_en": "No bachelor's-only data; the university-wide Future Plans Survey shows a ~$71,250 median salary. Employers and any co-op not verified.",
+    "top_employers": [],
+    "median_salary_usd": null,
+    "accelerated_masters": null,
+    "grad_school_zh": "未核实本硕连读项目。",
+    "grad_school_en": "Accelerated master's options were not verified.",
+    "outcomes_sources": [
+      "https://uda.ncsu.edu/december-2025-future-plans-survey-results-now-available/",
+      "https://apps.oirp.ncsu.edu/pgem/index.cfm?action=main.summary"
+    ]
+  },
+  "money": {
+    "merit_for_intl": "limited",
+    "merit_zh": "官网：国际生无助学金，仅有“少量”竞争性奖学金，录取后才通过PACKASSIST申请；金额、比例、是否续四年均未公布。Park奖学金仅限美国公民/居民。",
+    "merit_en": "No aid for internationals; a few competitive scholarships via PACKASSIST after admission; amounts, odds and renewal unpublished; Park is US-only.",
+    "need_aid_for_intl": "none",
+    "ed_zh": "NC State没有ED。EA（11月1日）已过；RD截止2027年1月15日（材料2月1日）。国际生需交银行存款证明（半年内），费用100美元不接受减免。",
+    "ed_en": "No ED. EA (Nov 1) passed; RD is Jan 15, 2027 (materials Feb 1). Upload a bank statement from the last six months; the $100 fee has no waiver.",
+    "money_sources": [
+      "https://admissions.ncsu.edu/apply/international/first-year/",
+      "https://admissions.ncsu.edu/apply/deadlines",
+      "https://admissions.ncsu.edu/afford/"
+    ]
+  }
+}

@@ -1,0 +1,229 @@
+{
+  "id": "rice",
+  "updated": "2026-12-11",
+  "pros": [
+    {
+      "area": "campus",
+      "zh": "师生比约5.6:1，近62%的课堂不足20人，安静的学生也容易被教授看见；所有本科生分属住宿学院，社群感强。",
+      "en": "Student-faculty ratio about 5.6:1 and ~62% of sections under 20; every undergrad belongs to a residential college, which helps quieter students get noticed."
+    },
+    {
+      "area": "academics",
+      "zh": "可以不定专业入学，最晚到大二春季学期申报；统计、认知科学、计算机均为STEM专业（3年OPT）。",
+      "en": "You can enter undecided and declare up to spring of sophomore year; statistics, cognitive sciences and CS are STEM-designated (3-year OPT)."
+    },
+    {
+      "area": "money",
+      "zh": "约20%的录取新生获得自动评审的优秀奖学金（无需另申请），录取时通知；全部住宿学院含餐厅，住宿加餐饮官方约20,530美元。",
+      "en": "About 20% of admits get merit scholarships by automatic review (no separate application), notified at admission; room and board is a published $20,530."
+    },
+    {
+      "area": "academics",
+      "zh": "对TOEFL 110+、无SAT的申请人友好：SAT/ACT可选且不影响审核；TOEFL最低要求100（2026年1月前考试）。",
+      "en": "Test-optional (no penalty for no SAT/ACT); TOEFL minimum is 100 for pre-Jan-2026 tests, so 110+ clears it comfortably."
+    }
+  ],
+  "cons": [
+    {
+      "area": "money",
+      "zh": "国际生申请助学金是“需求考虑”（need-aware），且入学时没申请以后不能再补；奖学金金额官方未公布。",
+      "en": "Rice is need-aware for internationals, aid cannot be requested after admission, and merit scholarship amounts are not published."
+    },
+    {
+      "area": "location",
+      "zh": "休斯敦目前没有直飞中国大陆的航班，回国需转机；夏季炎热潮湿。",
+      "en": "No nonstop flights from Houston to mainland China were found, so trips home need a connection; summers are hot and humid."
+    },
+    {
+      "area": "academics",
+      "zh": "没有本科传播学（communication）专业，也没有数据科学本科专业，只有数据科学辅修；心理学为BA、CIP不属STEM。",
+      "en": "No undergraduate communication major and no data science bachelor's (only a minor); psychology is a BA with a non-STEM CIP."
+    },
+    {
+      "area": "cost",
+      "zh": "学费71,140美元，加杂费、住宿餐饮后直接费用约92,654美元，不含书本、保险和个人开支。",
+      "en": "Tuition $71,140; tuition, fees, room and board come to about $92,654 before books, insurance and personal costs."
+    }
+  ],
+  "location": {
+    "safety_zh": "本次未能找到Rice 2026年Clery年度安全报告原文，因此不引用具体犯罪数字；校园有自己的警察和安全部门，2026年新闻称安全与保卫机构已合并。夜间出校请用校内护送服务（未逐项核实）。",
+    "safety_en": "I could not retrieve Rice's 2026 Clery report, so no crime counts are cited. Rice has its own campus police; night escort details not verified.",
+    "safety_sources": [
+      "https://news.rice.edu/news/2026/strengthening-service-rice-consolidates-safety-security-entities"
+    ],
+    "jan_avg_low_f": 46,
+    "jul_avg_high_f": 93,
+    "climate_sources": [
+      "https://data.rcc-acis.org/StnData?params=%7B%22sid%22%3A%22USW00012918%22%2C%22sdate%22%3A%222010-01%22%2C%22edate%22%3A%222010-12%22%2C%22elems%22%3A%5B%7B%22name%22%3A%22maxt%22%2C%22interval%22%3A%22mly%22%2C%22duration%22%3A%22mly%22%2C%22reduce%22%3A%22mean%22%2C%22normal%22%3A%221%22%7D%2C%7B%22name%22%3A%22mint%22%2C%22interval%22%3A%22mly%22%2C%22duration%22%3A%22mly%22%2C%22reduce%22%3A%22mean%22%2C%22normal%22%3A%221%22%7D%5D%7D"
+    ],
+    "airport": {
+      "code": "HOU",
+      "name": "William P. Hobby Airport",
+      "drive_minutes": 20
+    },
+    "china_flights": {
+      "nonstop_airport": null,
+      "drive_minutes_to_it": null,
+      "routes": [],
+      "sources": [
+        "https://www.passrider.com/houston-international-nonstop-flights/",
+        "https://www.kayak.com/flight-routes/Houston-HO1/China-CN0"
+      ]
+    },
+    "internship_hub": {
+      "metro": "Austin",
+      "drive_minutes": 170
+    },
+    "hub_note_zh": "休斯敦本身是能源、医疗（德州医学中心）、航天和金融的大型雇主城市；车程约2.5–3小时到奥斯汀。车程为估算。",
+    "hub_note_en": "Houston itself is a big employer metro (energy, Texas Medical Center, aerospace, finance); Austin is roughly 2.5-3 hours' drive. Drive time is an estimate."
+  },
+  "campus": {
+    "student_faculty_ratio": 6,
+    "pct_classes_under_20": 0.616,
+    "cds_year": "2025-26",
+    "cds_source": "https://ideas.rice.edu/wp-content/uploads/2026/09/CDS_2025-26_WEBSITE_Updated_9-28-2026.pdf",
+    "housing_guarantee_years": 1,
+    "first_year_live_on_required": false,
+    "housing_zh": "官方保证新生住校；对住校无强制要求（CDS显示新生99%住校），上高年级的住房需抽签，约59%本科生住校。住校者须买膳食方案A。",
+    "housing_en": "First-year housing is guaranteed and not mandatory (99% live on campus); upper-years use a draw (~59% on campus). Residents must buy meal plan A.",
+    "housing_sources": [
+      "https://ideas.rice.edu/wp-content/uploads/2026/09/CDS_2025-26_WEBSITE_Updated_9-28-2026.pdf",
+      "https://ga.rice.edu/undergraduate-students/student-services-organizations/life/"
+    ],
+    "intl_pct": 0.134,
+    "china_undergrads": null,
+    "intl_sources": [
+      "https://ideas.rice.edu/wp-content/uploads/2026/09/CDS_2025-26_WEBSITE_Updated_9-28-2026.pdf"
+    ],
+    "mental_health_zh": "Wellbeing and Counseling Center的咨询已包含在学费杂费内，工作时间可直接来访；官方列有24小时联系电话。是否当天可约本次未核实。",
+    "mental_health_en": "Counseling is covered by student fees, with walk-ins in business hours and a listed 24/7 phone line. Same-day appointment availability was not verified.",
+    "mental_health_sources": [
+      "https://ga.rice.edu/undergraduate-students/student-services-organizations/health-counseling-wellbeing/",
+      "https://news.rice.edu/news/2023/mental-health-key-priority-rice-university"
+    ],
+    "intl_support_zh": "国际学生与学者办公室（OISS）提供入学前资料、入境办理、顾问咨询。本科中国大陆学生人数未公布。",
+    "intl_support_en": "OISS provides pre-arrival information, check-in and advising. The number of mainland-China undergrads is not published.",
+    "vibe_zh": "约5,000本科生的小型研究型大学，师生比很低，住宿学院制让新生很快有归属；适合需要被看见和被指导的学生。",
+    "vibe_en": "A small research university (~4,800 undergrads) with a very low student-faculty ratio and residential colleges; good for students who want mentoring."
+  },
+  "living": {
+    "car_needed": "helpful",
+    "transit_zh": "休斯敦以汽车为主；Rice附近有METRORail，可去博物馆区和市中心。具体夜间班车本次未核实。",
+    "transit_en": "Houston is car-oriented; METRORail runs near campus to the museum district and downtown. Night shuttle details were not verified.",
+    "night_safe_ride": null,
+    "asian_grocery_zh": "本次未核实最近的亚洲超市；休斯敦有大型华人社区，但具体店名和距离未经核实。",
+    "asian_grocery_en": "Nearest Asian grocery was not verified; Houston has large Chinese communities but store names and distances were not checked.",
+    "health_insurance_usd": 3425,
+    "health_zh": "F-1/J-1学生须参加Rice国际学生保险（或获批的替代保险）；约3,425美元/年来自Rice公布的预算项目（第三方转载，需核对OISS官网）。校内有学生健康中心。",
+    "health_en": "F-1/J-1 students need the Rice plan or an approved alternative. $3,425/yr is from Rice's budget as reproduced by a third party; confirm on OISS.",
+    "living_sources": [
+      "https://www.questbridge.org/partners/college-partners/rice-university/financial-aid",
+      "https://ga.rice.edu/undergraduate-students/student-services-organizations/health-counseling-wellbeing/"
+    ]
+  },
+  "cost": {
+    "coa_total_usd": 100734,
+    "coa_year": "2026-27",
+    "summer_housing_zh": "暑期住宿是否开放给国际生及价格本次未核实。",
+    "summer_housing_en": "Summer housing availability and price for international students were not verified.",
+    "cost_zh": "2026-27官方：住宿13,930+餐饮方案A 6,600=20,530美元，另有杂费984美元。住校者必须买方案A；校外餐饮选项1,700–3,750美元（来自一页预览版目录，未在正式页确认）。",
+    "cost_en": "2026-27: room $13,930 + meal plan A $6,600 = $20,530, plus $984 fees; residents must buy plan A. Off-campus meal options $1,700-3,750 (preview page).",
+    "cost_sources": [
+      "https://www.questbridge.org/partners/college-partners/rice-university/financial-aid",
+      "https://news.rice.edu/news/2026/rice-sets-2026-27-undergraduate-tuition-while-reaffirming-commitment-full-need-loan-free",
+      "https://ideas.rice.edu/wp-content/uploads/2026/09/CDS_2025-26_WEBSITE_Updated_9-28-2026.pdf",
+      "https://www.axios.com/local/houston/2026/08/03/rice-university-expands-free-tuition-program"
+    ]
+  },
+  "academics": {
+    "majors": {
+      "cs": {
+        "offered": true,
+        "name": "Computer Science (BA/BS)",
+        "stem_opt": true,
+        "entry": "open",
+        "zh": "计算机科学是Rice最大专业之一（2024-25年197人毕业），属STEM；本次未核实是否有限流规定。",
+        "en": "One of Rice's largest majors (197 degrees in 2024-25), STEM-designated; whether any entry cap applies was not verified."
+      },
+      "stats_ds": {
+        "offered": true,
+        "name": "Statistics (BA/BS); Data Science minor only",
+        "stem_opt": true,
+        "entry": "open",
+        "zh": "统计学有BA和新设BS，统计属STEM；数据科学只有辅修，没有本科专业。",
+        "en": "Statistics has a BA and a new BS and is STEM; data science is available only as a minor, not a major."
+      },
+      "cogsci": {
+        "offered": true,
+        "name": "Cognitive Sciences (BA)",
+        "stem_opt": true,
+        "entry": "open",
+        "zh": "仅BA，需选一个专长方向，至少15门课；认知科学（一般）在STEM清单上。",
+        "en": "BA only, with one of five specializations and at least 15 courses; the Cognitive Science (General) CIP is on the STEM list."
+      },
+      "psych": {
+        "offered": true,
+        "name": "Psychology (BA)",
+        "stem_opt": false,
+        "entry": "open",
+        "zh": "BA；College Navigator列为Psychology, General，该CIP不在STEM清单，OPT 1年；以I-20上的CIP为准。",
+        "en": "BA; College Navigator lists Psychology, General, which is not on the STEM list (1-year OPT). Your I-20 CIP is what counts."
+      },
+      "comm": {
+        "offered": false,
+        "name": null,
+        "stem_opt": null,
+        "entry": null,
+        "zh": "College Navigator没有传播学（communication）本科专业，需靠其他社科专业或辅修。",
+        "en": "College Navigator shows no communication bachelor's program."
+      },
+      "econ": {
+        "offered": true,
+        "name": "Economics (BA); Quantitative Economics",
+        "stem_opt": false,
+        "entry": "open",
+        "zh": "经济学（一般）非STEM；另有计量与量化经济学专业（Econometrics and Quantitative Economics），其CIP在STEM清单上。",
+        "en": "Economics, General is not STEM, but Rice also has Econometrics and Quantitative Economics, whose CIP is on the STEM list."
+      }
+    },
+    "undeclared_ok": true,
+    "declare_by_zh": "大二春季学期结束前",
+    "declare_by_en": "By spring of sophomore year",
+    "switch_zh": "通过ESTHER填写申报表即可，具体换专业难度和工程学院限制本次未核实。",
+    "switch_en": "Declare by form in ESTHER; difficulty of switching, and any engineering restrictions, were not verified.",
+    "large_intro_classes_zh": "CDS：1,132个本科课堂中仅25个超过100人，281个为2–9人，约62%少于20人。",
+    "large_intro_classes_en": "CDS: of 1,132 undergrad sections only 25 have 100+ students; 281 have 2-9 and about 62% are under 20.",
+    "academics_sources": [
+      "https://nces.ed.gov/collegenavigator/?id=227757#programs",
+      "https://www.ice.gov/doclib/sevis/pdf/stemList2024.pdf",
+      "https://ga.rice.edu/programs-study/departments-programs/social-sciences/cognitive-sciences/cognitive-sciences-ba/",
+      "https://ga.rice.edu/programs-study/departments-programs/engineering/statistics/statistics-bs/",
+      "https://ga.rice.edu/programs-study/departments-programs/engineering/data-science/",
+      "https://ideas.rice.edu/wp-content/uploads/2026/09/CDS_2025-26_WEBSITE_Updated_9-28-2026.pdf"
+    ]
+  },
+  "outcomes": {
+    "has_coop": false,
+    "internship_zh": "本次未能核实Rice职业中心的实习数据或雇主名单；休斯敦的能源、医疗、航天雇主是本地实习来源。",
+    "internship_en": "Career-center internship data and employer lists were not verified here; Houston energy, medical and aerospace employers are the local internship base.",
+    "top_employers": [],
+    "median_salary_usd": null,
+    "accelerated_masters": null,
+    "grad_school_zh": "未核实本硕连读项目与毕业去向数据。",
+    "grad_school_en": "Accelerated master's options and first-destination data were not verified.",
+    "outcomes_sources": []
+  },
+  "money": {
+    "merit_for_intl": "yes",
+    "merit_zh": "录取委员会自动评审，无需另申请，约20%录取生获奖，录取时通知；每年续期需全日制且GPA 2.8或3.0。金额官方未公布，信中才见。",
+    "merit_en": "Auto-reviewed, no separate application; ~20% of admits get one, notified at admission. Renewal needs full-time and 2.8/3.0 GPA; amounts unpublished.",
+    "need_aid_for_intl": "need-aware",
+    "ed_zh": "ED I 11月1日已过；ED II（具约束力）与RD均为2027年1月4日，临近。需提交CSS Profile：ED II 1月4日、RD 2月1日。TOEFL 100起；SAT/ACT可选。",
+    "ed_en": "ED I (Nov 1) has passed. ED II (binding) and RD are both Jan 4, 2027, very close. CSS Profile: Jan 4 (ED II), Feb 1 (RD). TOEFL min 100; SAT/ACT optional.",
+    "money_sources": [
+      "https://admission.rice.edu/apply/first-year-international-applicants",
+      "https://financialaid.rice.edu/apply-aid/international-students",
+      "https://financialaid.rice.edu/merit-scholarships"
+    ]
+  }
+}

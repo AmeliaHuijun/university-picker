@@ -1,0 +1,231 @@
+{
+  "id": "pitt",
+  "updated": "2026-12-11",
+  "pros": [
+    {
+      "area": "money",
+      "zh": "国际新生2月1日前完成申请即自动评审奖学金，每年最高10,000美元，通常八个学期；需附个人陈述，无需另填奖学金申请，4月1日前通知。",
+      "en": "Intl applicants finishing by Feb 1 are auto-reviewed for up to $10,000/yr, generally eight terms; personal statement needed; notified by April 1."
+    },
+    {
+      "area": "academics",
+      "zh": "统计、数据科学（SCI与文理学院合办）、计算机、心理学（STEM CIP）、计量经济学（173人，STEM）都有；所有人（护理与公卫除外）以未定向入学。",
+      "en": "Statistics, Data Science (joint SCI/Dietrich), CS, psychology (STEM CIP) and econometrics (STEM) offered; all but nursing/public health start undeclared."
+    },
+    {
+      "area": "academics",
+      "zh": "2027年秋季SAT/ACT可选；滚动录取，无ED/RD截止，TOEFL要求100分（各项20）以上，110分达标。",
+      "en": "SAT/ACT optional for fall 2027; rolling admission with no ED/RD dates; TOEFL requirement is 100+ (20 per section), so 110 qualifies."
+    },
+    {
+      "area": "living",
+      "zh": "校内住宿每学期3,450至5,840美元，Weekly 14餐饮每学期3,110美元；最便宜组合一年约13,100美元。",
+      "en": "On-campus rooms run $3,450-5,840 per term and Weekly 14 dining is $3,110/term; the cheapest combo is about $13,100/yr."
+    }
+  ],
+  "cons": [
+    {
+      "area": "cost",
+      "zh": "2026-27外州学费43,328美元加杂费2,152美元和国际生服务费1,000美元，官方估算总额约6.7万美元，另加保险约3,200美元。",
+      "en": "2026-27 out-of-state tuition $43,328 plus $2,152 fees and a $1,000 international fee; official components total about $67,000, plus insurance of about $3,200."
+    },
+    {
+      "area": "money",
+      "zh": "国际生没有助学金；奖学金最高10,000美元/年，约占费用15%，其余要自费，且第三方站点所列金额不一致。",
+      "en": "Internationals get no financial aid; scholarships are up to $10,000/yr, roughly 15% of the cost, and third-party listings vary."
+    },
+    {
+      "area": "campus",
+      "zh": "本科生约2.6万人，仅约36%的课堂少于20人；入学即进Dietrich或SCI，转计算机需24学分和GPA 2.75以上。",
+      "en": "About 26,000 undergrads and only ~36% of sections under 20; moving into computing needs 24 credits and a 2.75+ GPA."
+    },
+    {
+      "area": "location",
+      "zh": "匹兹堡无中国直飞，最近的是底特律（约3.3小时车程），冬季寒冷，1月平均低温约21°F。",
+      "en": "Pittsburgh has no China nonstop; the nearest is Detroit (about 3.3 hours' drive) and winters are cold, January average low about 21°F."
+    }
+  ],
+  "location": {
+    "safety_zh": "本次未取得Pitt 2026年Clery年度报告的统计，也未核实夜间班车和护送服务，建议查看Pitt安全部门页面。",
+    "safety_en": "Pitt's 2026 annual Clery report counts and its night shuttle or escort services were not retrieved or verified; check the Pitt public safety pages.",
+    "safety_sources": [],
+    "jan_avg_low_f": 21,
+    "jul_avg_high_f": 83,
+    "climate_sources": [
+      "https://data.rcc-acis.org/StnData?params=%7B%22sid%22%3A%22USW00094823%22%2C%22sdate%22%3A%222010-01%22%2C%22edate%22%3A%222010-12%22%2C%22elems%22%3A%5B%7B%22name%22%3A%22maxt%22%2C%22interval%22%3A%22mly%22%2C%22duration%22%3A%22mly%22%2C%22reduce%22%3A%22mean%22%2C%22normal%22%3A%221%22%7D%2C%7B%22name%22%3A%22mint%22%2C%22interval%22%3A%22mly%22%2C%22duration%22%3A%22mly%22%2C%22reduce%22%3A%22mean%22%2C%22normal%22%3A%221%22%7D%5D%7D"
+    ],
+    "airport": {
+      "code": "PIT",
+      "name": "Pittsburgh International Airport",
+      "drive_minutes": 30
+    },
+    "china_flights": {
+      "nonstop_airport": "DTW",
+      "drive_minutes_to_it": 200,
+      "routes": [
+        "DTW–PVG (Delta)"
+      ],
+      "sources": [
+        "https://news.delta.com/delta-to-optimize-china-us-services-to-deliver-more-premium-and-convenient-travel-experience-SC.md",
+        "https://travelmantoday.com/china-us-flights-2026/"
+      ]
+    },
+    "internship_hub": {
+      "metro": "Washington DC",
+      "drive_minutes": 240
+    },
+    "hub_note_zh": "匹兹堡本地有科技（含机器人/AI）、医疗和金融雇主；华盛顿DC约4小时车程。车程为估算，毕业去向的雇主名单本次未取得。",
+    "hub_note_en": "Pittsburgh has robotics/AI, healthcare and finance employers; Washington DC is about 4 hours away. Drive times are estimates; employer list not retrieved."
+  },
+  "campus": {
+    "student_faculty_ratio": 14,
+    "pct_classes_under_20": 0.363,
+    "cds_year": "2025-26",
+    "cds_source": "https://www.ir.pitt.edu/sites/default/files/2026-08/2025-2026%20Pittsburgh%20Common%20Data%20Set.pdf",
+    "housing_guarantee_years": null,
+    "first_year_live_on_required": null,
+    "housing_zh": "本次未找到匹兹堡校区的住校要求或住房保证；CDS显示95%新生住校。新生和非公寓住户须购买餐饮会员。",
+    "housing_en": "No residency rule or guarantee found for the Pittsburgh campus; 95% of first-years live on campus. First-years and non-apartment residents need a meal plan.",
+    "housing_sources": [
+      "https://www.ir.pitt.edu/sites/default/files/2026-08/2025-2026%20Pittsburgh%20Common%20Data%20Set.pdf",
+      "https://www.pc.pitt.edu/dining-services/faq",
+      "https://www.pc.pitt.edu/sites/default/files/assets/housing/Housing%20Rate%20Schedule%202026-2027%20updated%206.8.26.pdf"
+    ],
+    "intl_pct": 0.038,
+    "china_undergrads": null,
+    "intl_sources": [
+      "https://www.ir.pitt.edu/sites/default/files/2026-08/2025-2026%20Pittsburgh%20Common%20Data%20Set.pdf"
+    ],
+    "mental_health_zh": "校园咨询中心对已缴健康费的在读学生免费，工作日9:00–16:00可直接来访，无需预约（电话412-648-7930）；另有每周“Ask a Therapist”15分钟免费咨询。",
+    "mental_health_en": "Counseling is free for enrolled students who paid the wellness fee, with weekday 9-4 drop-in (412-648-7930) and free 15-minute Ask a Therapist sessions.",
+    "mental_health_sources": [
+      "https://www.studentaffairs.pitt.edu/counseling/services",
+      "https://www.studentaffairs.pitt.edu/counseling/outreach/ask-therapist"
+    ],
+    "intl_support_zh": "国际服务办公室（OIS）负责签证和保险；国际生需交每学期500美元国际服务费。CDS：本科非居民约808人，中国大陆人数未公布。",
+    "intl_support_en": "International Services handles visas and insurance; internationals pay a $500 per-term fee. CDS: ~808 nonresident undergrads; China count not published.",
+    "vibe_zh": "城市型大型研究型大学，学生来自各地、课外资源多；规模大，需要主动参加研讨、荣誉学院或科研才容易被导师关注（定性判断）。",
+    "vibe_en": "A large urban research university with many resources; you will need seminars, the Honors College or research to be noticed by faculty (qualitative judgment)."
+  },
+  "living": {
+    "car_needed": "helpful",
+    "transit_zh": "本次未核实Pitt学生乘PRT公交是否免费及夜间班车；校园位于市区，周边多数地方可乘公交到达。",
+    "transit_en": "Whether Pitt IDs ride PRT free and night shuttle details were not verified; the campus is in the city and many places are reachable by bus.",
+    "night_safe_ride": null,
+    "asian_grocery_zh": "本次未核实最近的亚洲超市。",
+    "asian_grocery_en": "Nearest Asian grocery was not verified.",
+    "health_insurance_usd": 3237,
+    "health_zh": "全日制国际生必须有医疗保险；3,237美元来自2025-26官方文件，2026-27很可能上涨。",
+    "health_en": "Health insurance is mandatory for full-time internationals; $3,237 comes from the 2025-26 official handout, and 2026-27 will likely be higher.",
+    "living_sources": [
+      "https://www.ois.pitt.edu/sites/default/files/historical_docs/Undergraduate-Financial-Document-Handout.pdf"
+    ]
+  },
+  "cost": {
+    "coa_total_usd": 67054,
+    "coa_year": "2026-27",
+    "summer_housing_zh": "暑期住宿对国际生是否开放及价格本次未核实。",
+    "summer_housing_en": "Summer housing availability and price for international students were not verified.",
+    "cost_zh": "2026-27官方估算：住宿10,374+餐饮6,118=16,492美元（不含保险）。房价每学期3,450–5,840；餐饮Full-Access 500为3,515、Weekly 14为3,110。",
+    "cost_en": "2026-27 estimate: housing $10,374 + food $6,118 = $16,492 (no insurance). Rooms $3,450-5,840/term; dining Full-Access 500 $3,515, Weekly 14 $3,110.",
+    "cost_sources": [
+      "https://www.tuition.pitt.edu/undergraduate/tuition/pittsburgh/school-public-and-international-affairs",
+      "https://www.tuition.pitt.edu/undergraduate/pittsburgh",
+      "https://www.pc.pitt.edu/sites/default/files/assets/housing/Housing%20Rate%20Schedule%202026-2027%20updated%206.8.26.pdf",
+      "https://www.pc.pitt.edu/dining-services/faq",
+      "https://www.ois.pitt.edu/sites/default/files/historical_docs/Undergraduate-Financial-Document-Handout.pdf"
+    ]
+  },
+  "academics": {
+    "majors": {
+      "cs": {
+        "offered": true,
+        "name": "Computer Science (School of Computing and Information)",
+        "stem_opt": true,
+        "entry": "gpa-gate",
+        "zh": "2024-25年256人毕业，STEM。校内转入SCI需至少24学分、GPA 2.75以上并修完一年级课程（C以上）。",
+        "en": "256 degrees in 2024-25, STEM. Internal transfer into SCI needs 24+ credits, a 2.75+ GPA and the first-year curriculum with C or better."
+      },
+      "stats_ds": {
+        "offered": true,
+        "name": "Data Science (BS, joint SCI/Dietrich); Statistics (BS)",
+        "stem_opt": true,
+        "entry": null,
+        "zh": "数据科学BS需61学分（22人毕业），统计BS约50学分（17人毕业），CIP均在STEM清单；入专业规则本次未核实。",
+        "en": "Data Science BS needs 61 credits (22 degrees) and Statistics BS about 50 (17 degrees); both CIPs are STEM. Entry rules not verified."
+      },
+      "cogsci": {
+        "offered": false,
+        "name": null,
+        "stem_opt": null,
+        "entry": null,
+        "zh": "College Navigator没有认知科学本科专业，学校页面也未找到；可考虑心理学或神经科学（未核实）。",
+        "en": "College Navigator lists no cognitive science bachelor's and none was found; psychology or neuroscience may be alternatives (not verified)."
+      },
+      "psych": {
+        "offered": true,
+        "name": "Psychology (BA/BS)",
+        "stem_opt": true,
+        "entry": null,
+        "zh": "按“研究与实验心理学，其他”（42.2799）统计，545人，该CIP在STEM清单上；以I-20上的CIP为准。",
+        "en": "Reported as Research and Experimental Psychology, Other (42.2799; 545 degrees), which is on the STEM list; your I-20 CIP is what counts."
+      },
+      "comm": {
+        "offered": true,
+        "name": "Communication / Media Studies",
+        "stem_opt": false,
+        "entry": null,
+        "zh": "College Navigator仅列“大众传播/媒体研究”66人，CIP不在STEM清单，OPT 1年。入专业规则未核实。",
+        "en": "College Navigator lists only Mass Communication/Media Studies (66 degrees), not on the STEM list (1-year OPT). Entry rules not verified."
+      },
+      "econ": {
+        "offered": true,
+        "name": "Economics (Econometrics and Quantitative Economics)",
+        "stem_opt": true,
+        "entry": null,
+        "zh": "计量与量化经济学173人毕业（CIP在STEM清单），经济学一般仅1人；你的I-20 CIP决定OPT年限。",
+        "en": "Econometrics and Quantitative Economics had 173 degrees (STEM CIP) versus 1 for Economics, General; your I-20 CIP decides OPT length."
+      }
+    },
+    "undeclared_ok": true,
+    "declare_by_zh": "传统上在大二结束前（部分专业另有规定）",
+    "declare_by_en": "Traditionally by the end of sophomore year (some programs have their own rules)",
+    "switch_zh": "多数人未定向入学；Dietrich内换专业较灵活，转入SCI需24学分和GPA 2.75以上，生物等专业有自己的先修要求。",
+    "switch_en": "Most start undeclared; moving within Dietrich is flexible, SCI needs 24 credits and a 2.75+ GPA, and programs like biology set their own prerequisites.",
+    "large_intro_classes_zh": "CDS：2,898个本科课堂中169个超过100人，约36%少于20人。",
+    "large_intro_classes_en": "CDS: of 2,898 undergrad sections, 169 have 100+ students and about 36% are under 20.",
+    "academics_sources": [
+      "https://nces.ed.gov/collegenavigator/?id=215293",
+      "https://www.ice.gov/doclib/sevis/pdf/stemList2024.pdf",
+      "https://www.sci.pitt.edu/admissions/undergraduate-admissions",
+      "https://admissions.pitt.edu/blog/undecided-majors/",
+      "https://www.mathematics.pitt.edu/bachelor-science-data-science",
+      "https://www.ir.pitt.edu/sites/default/files/2026-08/2025-2026%20Pittsburgh%20Common%20Data%20Set.pdf"
+    ]
+  },
+  "outcomes": {
+    "has_coop": false,
+    "internship_zh": "本次未取得Pitt毕业去向报告、雇主名单或薪资。",
+    "internship_en": "Pitt's first-destination report, employer list and salaries were not retrieved.",
+    "top_employers": [],
+    "median_salary_usd": null,
+    "accelerated_masters": null,
+    "grad_school_zh": "未核实本硕连读项目。",
+    "grad_school_en": "Accelerated master's options were not verified.",
+    "outcomes_sources": []
+  },
+  "money": {
+    "merit_for_intl": "yes",
+    "merit_zh": "国际生2月1日前完成申请并附个人陈述即自动评审（无需另申请），每年最高10,000美元，通常八个学期，4月1日前通知；滚动评审，越早越好。是否有其他国际奖学金未核实。",
+    "merit_en": "Auto-reviewed if complete by Feb 1 with a personal statement (no separate application): up to $10,000/yr, generally 8 terms, notified by April 1; rolling.",
+    "need_aid_for_intl": "none",
+    "ed_zh": "Pitt没有ED/RD：滚动录取，秋季申请最晚4月1日，通常6–8周出结果。奖学金截止日2月1日（页面未标年份，应为2027年）是实际紧迫日期。SAT/ACT可选；TOEFL 100起。",
+    "ed_en": "No ED/RD: rolling, fall applications due April 1. The real deadline is the scholarship date Feb 1 (year not shown, presumably 2027). Tests optional; TOEFL 100+.",
+    "money_sources": [
+      "https://admissions.pitt.edu/?p=674",
+      "https://admissions.pitt.edu/international/international-first-year-students/",
+      "https://admissions.pitt.edu/international/toefl-ielts-duolingo/",
+      "https://admissions.pitt.edu/test-optional/"
+    ]
+  }
+}

@@ -1,0 +1,233 @@
+{
+  "id": "virginia-tech",
+  "updated": "2026-12-11",
+  "pros": [
+    {
+      "area": "cost",
+      "zh": "官方外州本科2026-27总预算约64,756美元（新生含电脑费66,906美元），住宿加餐饮约17,220美元，在大型研究型大学里偏低。",
+      "en": "Official 2026-27 out-of-state budget is about $64,756 ($66,906 for freshmen); housing plus food about $17,220, lower than most private research universities."
+    },
+    {
+      "area": "outcomes",
+      "zh": "计算机、数据科学等专业规模大（2024-25年计算机527人、数据科学138人毕业）；官方报告计算机专业薪资中位数约9万美元。",
+      "en": "Large CS and data programs (527 and 138 degrees in 2024-25); the career office reports a ~$90,000 median salary for CS."
+    },
+    {
+      "area": "academics",
+      "zh": "可以以“University Studies”未定向身份入学，通常到60学分（约大二结束）再选专业；SAT/ACT对国际生可选。",
+      "en": "You can enter undecided through University Studies and choose a major by 60 credits (end of sophomore year); SAT/ACT are optional for internationals."
+    },
+    {
+      "area": "academics",
+      "zh": "TOEFL要求只需80分且各项不低于16，110分以上远超门槛；也可凭英语教学学校经历豁免。",
+      "en": "TOEFL minimum is 80 with no section under 16, so 110+ is far above it."
+    }
+  ],
+  "cons": [
+    {
+      "area": "academics",
+      "zh": "计算机和数据科学（CMDA）都是受限专业；从其他专业转入CS需GPA 3.5才有保证，且每年只开三次申请，未定向入学想学CS风险大。",
+      "en": "CS and data science (CMDA) are restricted; moving into CS needs a 3.5 GPA for guaranteed entry, in three windows a year, so undeclared-then-CS is risky."
+    },
+    {
+      "area": "money",
+      "zh": "官网只说国际生可申请学院和系的奖学金，未公布金额和国际生资格，国际生拿到大额奖学金的把握不明；按全额自费准备更稳妥。",
+      "en": "VT only says internationals may apply for college and department scholarships; amounts and odds are unpublished, so plan on paying full cost."
+    },
+    {
+      "area": "academics",
+      "zh": "没有认知科学本科专业；规模大（约3.1万本科生），仅约28%的课堂少于20人，安静的学生需主动找教授。",
+      "en": "No cognitive science bachelor's; with ~31,000 undergrads only ~28% of sections have under 20 students, so quieter students must seek out faculty."
+    },
+    {
+      "area": "location",
+      "zh": "布莱克斯堡是偏远大学城，离DC约4小时；1月平均低温约22°F，回国要先到杜勒斯机场（每周仅2班直飞北京）。",
+      "en": "Blacksburg is a remote college town about 4 hours from DC; January lows average ~22°F; the nearest China nonstop is Dulles (about 2 flights a week to Beijing)."
+    }
+  ],
+  "location": {
+    "safety_zh": "布莱克斯堡是小型大学城；VT公布年度安全与消防报告，但本次未取得2026版统计数字，也未核实夜间安全接送服务。",
+    "safety_en": "A small college town; VT publishes an annual security and fire report, but the 2026 statistics and any night safe-ride service were not retrieved or verified.",
+    "safety_sources": [],
+    "jan_avg_low_f": 22,
+    "jul_avg_high_f": 82,
+    "climate_sources": [
+      "https://data.rcc-acis.org/StnData?params=%7B%22sid%22%3A%22USC00440766%22%2C%22sdate%22%3A%222010-01%22%2C%22edate%22%3A%222010-12%22%2C%22elems%22%3A%5B%7B%22name%22%3A%22maxt%22%2C%22interval%22%3A%22mly%22%2C%22duration%22%3A%22mly%22%2C%22reduce%22%3A%22mean%22%2C%22normal%22%3A%221%22%7D%2C%7B%22name%22%3A%22mint%22%2C%22interval%22%3A%22mly%22%2C%22duration%22%3A%22mly%22%2C%22reduce%22%3A%22mean%22%2C%22normal%22%3A%221%22%7D%5D%7D"
+    ],
+    "airport": {
+      "code": "ROA",
+      "name": "Roanoke-Blacksburg Regional Airport",
+      "drive_minutes": 50
+    },
+    "china_flights": {
+      "nonstop_airport": "IAD",
+      "drive_minutes_to_it": 255,
+      "routes": [
+        "IAD–PEK (Air China, about 2 per week)"
+      ],
+      "sources": [
+        "https://www.flydulles.com/newnonstops2026",
+        "https://www.trip.com/flights/washington-to-beijing/airfares-was-bjs/"
+      ]
+    },
+    "internship_hub": {
+      "metro": "Washington DC",
+      "drive_minutes": 270
+    },
+    "hub_note_zh": "离华盛顿DC约4.5小时车程，实习多需暑期搬到外地；本地雇主以大学和科技企业为主。车程为估算。",
+    "hub_note_en": "About 4.5 hours' drive to Washington DC, so most internships mean relocating for the summer. Drive times are estimates."
+  },
+  "campus": {
+    "student_faculty_ratio": 17,
+    "pct_classes_under_20": 0.278,
+    "cds_year": "2025-26",
+    "cds_source": "https://aie.vt.edu/content/dam/aie_vt_edu/common-data-set/25-26/2025-2026-CDS.xlsx",
+    "housing_guarantee_years": 1,
+    "first_year_live_on_required": true,
+    "housing_zh": "新生必须住校一年（与父母同住、已婚、满21岁等可豁免），并选择无限量餐饮方案；合同6月1日前提交，迟交可能失去保证。",
+    "housing_en": "First-years live on campus one year (exemptions: family, married, 21+) with an unlimited dining plan; contracts due June 1, late ones can lose the guarantee.",
+    "housing_sources": [
+      "https://housing.vt.edu/contracts/apply/first_year_students.html",
+      "https://housing.vt.edu/contracts/rates.html"
+    ],
+    "intl_pct": 0.052,
+    "china_undergrads": null,
+    "intl_sources": [
+      "https://aie.vt.edu/content/dam/aie_vt_edu/common-data-set/25-26/2025-2026-CDS.xlsx",
+      "https://nces.ed.gov/collegenavigator/?id=233921"
+    ],
+    "mental_health_zh": "Cook咨询中心先做20–30分钟的Cook Connect初次面谈；TimelyCare每学年提供最多12次免费线上咨询和24小时TalkNow热线。是否有当天预约本次未核实。",
+    "mental_health_en": "Cook Counseling starts with a 20-30 minute Cook Connect session; TimelyCare gives 12 free virtual sessions and a 24/7 line. Same-day access not verified.",
+    "mental_health_sources": [
+      "https://ucc.vt.edu/index.html",
+      "https://ucc.vt.edu/timelycare.html"
+    ],
+    "intl_support_zh": "国际生有语言与文化学院（VTLCI）可作过渡；国际生办公室服务细节、中国学生人数未核实（CDS：1,625名非居民本科生）。",
+    "intl_support_en": "The Language and Culture Institute offers a pathway if short of the English minimum; international office details not verified (1,625 nonresident undergrads).",
+    "vibe_zh": "大型公立大学，校园精神和体育文化浓厚，理工科为主；资源多但自己要主动争取，较难被“看见”（定性判断）。",
+    "vibe_en": "A large public university with strong school spirit and a STEM focus; plenty of resources but you must seek attention actively (qualitative judgment)."
+  },
+  "living": {
+    "car_needed": "helpful",
+    "transit_zh": "布莱克斯堡公交（BT）覆盖校园和镇上，较新的BT页面称乘车免费；夜间接送服务本次未核实。",
+    "transit_en": "Blacksburg Transit serves campus and town; a newer BT page says rides are fare free. Night safe-ride services were not verified.",
+    "night_safe_ride": null,
+    "asian_grocery_zh": "本次未核实最近的亚洲超市。",
+    "asian_grocery_en": "Nearest Asian grocery was not verified.",
+    "health_insurance_usd": null,
+    "health_zh": "国际生须参加学校保险（Aetna）或获批的同等保险；2026-27保费官方页面本次未取得（第三方估计约2,000–2,600美元，不可靠）。",
+    "health_en": "Internationals need the VT plan (Aetna) or a comparable one; the official 2026-27 premium was not retrieved (a third-party estimate is unreliable).",
+    "living_sources": [
+      "https://risk.vt.edu/smi/international.html",
+      "https://risk.vt.edu/smi/plancosts.html",
+      "https://getaround.vt.edu/getting-around-vt/blacksburg-transit.html"
+    ]
+  },
+  "cost": {
+    "coa_total_usd": 66906,
+    "coa_year": "2026-27",
+    "summer_housing_zh": "暑期住宿对国际生是否开放及价格本次未核实。",
+    "summer_housing_en": "Summer housing availability and price for international students were not verified.",
+    "cost_zh": "2026-27外州：住宿10,394+餐饮6,826=17,220美元。最便宜的新生组合：A类无空调多人间3,785/学期+无限量餐饮3,413/学期，约14,396/年；单人空调房7,031/学期。",
+    "cost_en": "2026-27 out-of-state: housing $10,394 + food $6,826 = $17,220. Cheapest first-year combo about $14,396/yr (Category A + Unlimited); AC single $7,031/term.",
+    "cost_sources": [
+      "https://finaid.vt.edu/content/dam/finaid_vt_edu/Cost_of_Attendance/2627/UGNRON_UPDATED_008262026.pdf",
+      "https://housing.vt.edu/contracts/rates.html",
+      "https://news.vt.edu/articles/2026/04/cm-bovtuition-041426.html"
+    ]
+  },
+  "academics": {
+    "majors": {
+      "cs": {
+        "offered": true,
+        "name": "Computer Science (BS)",
+        "stem_opt": true,
+        "entry": "direct-admit",
+        "zh": "2024-25年527人毕业；最好申请时直接选CS。校内转入需达到课程和GPA要求（非工程学生3.5分才保证），每年仅三次窗口。",
+        "en": "527 degrees in 2024-25; apply directly to CS. Moving in later needs course requirements and a 3.5 GPA for non-engineers, three windows a year."
+      },
+      "stats_ds": {
+        "offered": true,
+        "name": "Statistics (BS); Computational Modeling and Data Analytics (CMDA)",
+        "stem_opt": true,
+        "entry": "gpa-gate",
+        "zh": "统计学（31人）与数据科学（138人，CMDA）均为STEM；CMDA自2025年8月起是受限专业，换入需修满12学分且GPA达2.0，不保证录取。",
+        "en": "Statistics (31) and Data Science/CMDA (138) are STEM; CMDA became restricted in Aug 2025 (12 credits, 2.0 GPA to apply, no guarantee)."
+      },
+      "cogsci": {
+        "offered": false,
+        "name": null,
+        "stem_opt": null,
+        "entry": null,
+        "zh": "College Navigator没有认知科学本科专业；相近方向可考虑心理学或数据科学。",
+        "en": "College Navigator lists no cognitive science bachelor's; psychology or data science are the nearest options."
+      },
+      "psych": {
+        "offered": true,
+        "name": "Psychology (BS/BA)",
+        "stem_opt": false,
+        "entry": null,
+        "zh": "2024-25年197人毕业；Psychology, General不在STEM清单，OPT 1年，以I-20 CIP为准。入专业规则未核实。",
+        "en": "197 degrees in 2024-25; Psychology, General is not on the STEM list (1-year OPT). Your I-20 CIP is what counts. Entry rules not verified."
+      },
+      "comm": {
+        "offered": true,
+        "name": "Communication (Liberal Arts)",
+        "stem_opt": false,
+        "entry": null,
+        "zh": "College Navigator按“演讲传播与修辞”统计（293人），不在STEM清单。入专业规则未核实。",
+        "en": "Reported as Speech Communication and Rhetoric (293 degrees), not on the STEM list. Entry rules not verified."
+      },
+      "econ": {
+        "offered": true,
+        "name": "Economics (BA/BS); Applied Economics",
+        "stem_opt": false,
+        "entry": null,
+        "zh": "经济学（92人）和应用经济学（22人）的CIP均不在STEM清单；入专业规则未核实。",
+        "en": "Economics (92) and Applied Economics (22) are not on the STEM list. Entry rules not verified."
+      }
+    },
+    "undeclared_ok": true,
+    "declare_by_zh": "University Studies学生到约60学分（通常大二结束）",
+    "declare_by_en": "By about 60 credit hours (usually end of sophomore year) via University Studies",
+    "switch_zh": "多数专业转入容易，但计算机、CMDA、工程等受限专业不保证，需达到GPA和先修课。",
+    "switch_en": "Most majors are easy to move into, but restricted ones (CS, CMDA, engineering) need GPA and prerequisites with no guarantee.",
+    "large_intro_classes_zh": "CDS：3,369个本科课堂中219个超过100人，仅约28%少于20人。",
+    "large_intro_classes_en": "CDS: of 3,369 undergrad sections, 219 have 100+ students and only about 28% are under 20.",
+    "academics_sources": [
+      "https://nces.ed.gov/collegenavigator/?id=233921#programs",
+      "https://www.ice.gov/doclib/sevis/pdf/stemList2024.pdf",
+      "https://students.cs.vt.edu/undergraduate-programs/current-students/join-computer-science.html",
+      "https://data.science.vt.edu/programs/cmda/current-students/restricted-major.html",
+      "https://news.vt.edu/articles/2022/03/provost-university-studies-course-transitional-students.html",
+      "https://aie.vt.edu/content/dam/aie_vt_edu/common-data-set/25-26/2025-2026-CDS.xlsx"
+    ]
+  },
+  "outcomes": {
+    "has_coop": false,
+    "internship_zh": "官方毕业去向：2024-25届54.4%全职就业、20.1%继续深造、20.9%仍在找工作；学生自报起薪中位数约68,000美元，计算机约90,000美元。",
+    "internship_en": "2024-25 outcomes: 54.4% employed full time, 20.1% in further study, 20.9% still seeking; self-reported median starting salary about $68,000, CS about $90,000.",
+    "top_employers": [],
+    "median_salary_usd": 68000,
+    "accelerated_masters": null,
+    "grad_school_zh": "本次未核实本硕连读项目；雇主名单未取得。",
+    "grad_school_en": "Accelerated master's options were not verified and the employer list was not retrieved.",
+    "outcomes_sources": [
+      "https://career.vt.edu/outcomes/",
+      "https://fds.career.vt.edu/Salary/Details?cohort=2024-2025&college=College+of+Engineering&dispmajor=Y"
+    ]
+  },
+  "money": {
+    "merit_for_intl": "limited",
+    "merit_zh": "官网称国际生（无论能否填FAFSA）可通过招生系统的Scholarship Central申请学院和系奖学金；金额、国际生资格和是否续四年均未公布。申请截止2027年1月22日（最大考虑）。",
+    "merit_en": "Internationals may apply for college and department scholarships via Scholarship Central; amounts, odds and renewal unpublished. Deadline Jan 22, 2027.",
+    "need_aid_for_intl": "limited",
+    "ed_zh": "VT没有ED/ED II。EA（11月15日）已过；RD截止2027年1月15日（材料1月24日，“有名额才录取”）。SAT/ACT可选；TOEFL最低80。",
+    "ed_en": "VT has no ED or ED II. EA (Nov 15) has passed; RD is Jan 15, 2027 (materials Jan 24, space available). Tests optional; TOEFL minimum 80.",
+    "money_sources": [
+      "https://www.vt.edu/admissions/undergraduate/apply/dates-and-deadlines.html",
+      "https://www.vt.edu/admissions/international/requirements.html",
+      "https://finaid.vt.edu/graduate-students/International.html"
+    ]
+  }
+}
