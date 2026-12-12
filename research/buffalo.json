@@ -1,0 +1,235 @@
+{
+  "id": "buffalo",
+  "updated": "2026-12-11",
+  "pros": [
+    {
+      "area": "money",
+      "zh": "所有被录取的国际新生自动参评Flagship奖学金，无需另申请，可续四年；2026年国际简介称最高2万美元/年，具体金额在录取门户查看。",
+      "en": "All admitted international first-years are auto-considered for the Flagship Scholarship, renewable four years; the 2026 one-sheet says up to $20,000/yr."
+    },
+    {
+      "area": "academics",
+      "zh": "官方：SAT/ACT可选，且录取和奖学金评审都不要求；TOEFL最低70分（新版4），110分远超要求。",
+      "en": "Official: test-optional, and scores are not required for admission or scholarship consideration; TOEFL minimum is 70 (or 4 new scale), so 110 is far above it."
+    },
+    {
+      "area": "academics",
+      "zh": "计算机科学（BA/BS）、认知科学、传播、经济、心理、统计均开设；UB称计算机等专业接受新生直接录取，入学后校内转入CS需GPA 2.8。",
+      "en": "CS (BA/BS), cognitive science, communication, economics, psychology, statistics offered; CS admits first-years directly; switching in later needs a 2.8 GPA."
+    },
+    {
+      "area": "money",
+      "zh": "荣誉学院总统奖学金对国际生开放，最高2.2万美元/年、最多四年；2027秋申请截止2027-01-04，无最低分数要求，也无需SAT。",
+      "en": "Honors Presidential Scholarship is open to internationals, up to $22,000/yr for four years; fall 2027 deadline Jan 4, 2027; no minimums, no test needed."
+    }
+  ],
+  "cons": [
+    {
+      "area": "living",
+      "zh": "2026-27官方估算国际生住宿加餐饮18,606美元（双人间+Flex 19餐）；住房不保证，2026年因需求激增有候补名单，新生需早申请。",
+      "en": "Official estimate for housing+dining is $18,606 (double room, Flex 19); housing is not guaranteed and demand exceeded supply in 2026, so a waitlist is possible."
+    },
+    {
+      "area": "cost",
+      "zh": "国际生官方估算总额61,030美元：学费29,070、杂费4,166、保险2,300、住宿餐饮18,606、其他6,888（基于2025-26）；表中学年未标明。",
+      "en": "Official intl estimate $61,030: tuition $29,070, fees $4,166, insurance $2,300, housing/dining $18,606, other $6,888 (2025-26 basis); table year not labeled."
+    },
+    {
+      "area": "campus",
+      "zh": "2026秋本科生约20,970人、首年新生5,484人，规模大且拥挤；本次未取得班级规模和录取率。",
+      "en": "About 20,970 undergraduates and 5,484 first-years in fall 2026, so it is large and crowded; class-size data and admit rate were not retrieved."
+    },
+    {
+      "area": "location",
+      "zh": "水牛城冬季寒冷（1月平均低温约19°F）；美国直飞中国的机场最近是纽约JFK，车程约6小时，本地没有中国直飞。",
+      "en": "Buffalo winters are cold (January average low about 19°F); the nearest US airport with China nonstops is New York JFK, about 6 hours' drive, with none locally."
+    }
+  ],
+  "location": {
+    "safety_zh": "UB警察24小时值班（645-2222）；本次未取得UB年度安全报告统计，也未核实夜间护送服务。",
+    "safety_en": "University Police are staffed 24/7 (645-2222); the annual security report counts and any night escort service were not retrieved or verified.",
+    "safety_sources": [
+      "https://www.buffalo.edu/studentlife/life-on-campus/health/mental-well-being/counseling.html"
+    ],
+    "jan_avg_low_f": 19,
+    "jul_avg_high_f": 80,
+    "climate_sources": [
+      "https://data.rcc-acis.org/StnData?params=%7B%22sid%22%3A%22USW00014733%22%2C%22sdate%22%3A%222010-01%22%2C%22edate%22%3A%222010-12%22%2C%22elems%22%3A%5B%7B%22name%22%3A%22maxt%22%2C%22interval%22%3A%22mly%22%2C%22duration%22%3A%22mly%22%2C%22reduce%22%3A%22mean%22%2C%22normal%22%3A%221%22%7D%2C%7B%22name%22%3A%22mint%22%2C%22interval%22%3A%22mly%22%2C%22duration%22%3A%22mly%22%2C%22reduce%22%3A%22mean%22%2C%22normal%22%3A%221%22%7D%5D%7D"
+    ],
+    "airport": {
+      "code": "BUF",
+      "name": "Buffalo Niagara International Airport",
+      "drive_minutes": 30
+    },
+    "china_flights": {
+      "nonstop_airport": "JFK",
+      "drive_minutes_to_it": 380,
+      "routes": [
+        "JFK–PEK",
+        "JFK–PVG"
+      ],
+      "sources": [
+        "https://flightconnections.com/flights-to-beijing-pek",
+        "https://flightconnections.com/flights-to-shanghai-pvg"
+      ]
+    },
+    "internship_hub": {
+      "metro": "New York",
+      "drive_minutes": 380
+    },
+    "hub_note_zh": "水牛城到纽约约6小时车程（估算），本地以医疗、制造和高校为主；毕业去向雇主名单本次未取得，UB称92%毕业生就业或升学。",
+    "hub_note_en": "New York is about 6 hours' drive (estimate); local employers lean to healthcare and manufacturing. UB reports 92% of recent grads employed or in grad school."
+  },
+  "campus": {
+    "student_faculty_ratio": null,
+    "pct_classes_under_20": null,
+    "cds_year": "2025-26",
+    "cds_source": "https://www.buffalo.edu/content/dam/www/oia/Common-Data-Sets/CDS_2025-26_v2.pdf",
+    "housing_guarantee_years": 0,
+    "first_year_live_on_required": null,
+    "housing_zh": "UB官方FAQ称2026年住房需求超过供给，只能候补，优先给外地新生，“不保证”入住；国际生应尽早申请（秋季住房申请1月21日开放，押金5月7日）。",
+    "housing_en": "UB's FAQ says 2026 housing demand outpaced supply; waitlist offers favor out-of-town first-years, no guarantee. Fall housing opens Jan 21; deposit May 7.",
+    "housing_sources": [
+      "https://www.buffalo.edu/campusliving/apply-for-housing/faq.html",
+      "https://www.buffalo.edu/admissions/apply/international/first-year.html",
+      "https://www.buffalo.edu/admissions/costs/tuition/international-financial-form.html"
+    ],
+    "intl_pct": null,
+    "china_undergrads": null,
+    "intl_sources": [
+      "https://www.buffalo.edu/ubnow/stories/2026/11/fall-enrollment.html"
+    ],
+    "mental_health_zh": "咨询中心对学生免费，致电716-645-2720可预约当日需求评估；下班后按2联系危机咨询师；页面提到每学年约10次咨询的上限。",
+    "mental_health_en": "Counseling is free: same-day needs assessments via 716-645-2720, a crisis counselor after hours (press 2); a ~10-session limit was reported.",
+    "mental_health_sources": [
+      "https://www.buffalo.edu/studentlife/life-on-campus/health/mental-well-being/counseling.html",
+      "https://www.ubspectrum.com/r/e8c7e897dd"
+    ],
+    "intl_support_zh": "国际招生办理I-20，须提交资金证明；UB 2026年国际转学生147人。国际本科生人数和中国学生数本次未取得。",
+    "intl_support_en": "International Admissions handles I-20s and proof of funds; 147 international transfers enrolled in fall 2026. International and China counts not retrieved.",
+    "vibe_zh": "大型公立研究型大学（本科约2.1万人），国际生来自多国；规模大，内向学生需靠荣誉学院、小班或科研获得关注（定性判断）。",
+    "vibe_en": "A large public research university (~21,000 undergrads); quieter students should use Honors, small classes or research to be noticed (qualitative judgment)."
+  },
+  "living": {
+    "car_needed": "helpful",
+    "transit_zh": "免费Stampede校巴连接南北校区，周末到Amherst商店和市中心；校外NFTA地铁/公交对学生是否免费本次未核实。",
+    "transit_en": "Free Stampede buses link campuses and run to Amherst stores and downtown on weekends; whether NFTA transit is free for students was not verified.",
+    "night_safe_ride": null,
+    "asian_grocery_zh": "本次未核实最近的亚洲超市。",
+    "asian_grocery_en": "Nearest Asian grocery was not verified.",
+    "health_insurance_usd": 2300,
+    "health_zh": "国际生须有医保；UB国际费用表列保险2,300美元/年（表中学年未标）。校医院细节未核实。",
+    "health_en": "Insurance is required; UB's international cost table lists $2,300/yr (year not labeled). Campus clinic details were not verified.",
+    "living_sources": [
+      "https://www.buffalo.edu/admissions/costs/tuition/international-financial-form.html",
+      "https://www.buffalo.edu/parking/getting-around-UB/public-transportation.html"
+    ]
+  },
+  "cost": {
+    "coa_total_usd": 61030,
+    "coa_year": "2026-27",
+    "summer_housing_zh": "暑期住宿对国际生开放（有暑期住房申请页），价格本次未核实。",
+    "summer_housing_en": "A summer housing application page exists; availability for internationals and the price were not verified.",
+    "cost_zh": "官方国际生（秋/春入学）估算：学费29,070+杂费4,166+保险2,300+住宿餐饮18,606+其他6,888=61,030美元；表中学年未标，故按2026-27记。",
+    "cost_en": "Official intl (fall/spring) estimate: tuition $29,070 + fees $4,166 + insurance $2,300 + housing/dining $18,606 + other $6,888 = $61,030; year unlabeled.",
+    "cost_sources": [
+      "https://www.buffalo.edu/admissions/costs/tuition/international-financial-form.html"
+    ]
+  },
+  "academics": {
+    "majors": {
+      "cs": {
+        "offered": true,
+        "name": "Computer Science (BA/BS)",
+        "stem_opt": true,
+        "entry": "direct-admit",
+        "zh": "UB称计算机科学等专业接受新生直接录取；校内学生转入CS/CE需累计GPA 2.8以上。STEM状态按常见CIP。",
+        "en": "UB says CS is among majors that admit first-years directly; current students need a 2.8+ GPA to move into CS. STEM status assumes the usual CIP."
+      },
+      "stats_ds": {
+        "offered": true,
+        "name": "Statistics",
+        "stem_opt": true,
+        "entry": null,
+        "zh": "UB列有统计专业（学位类型本次未核实）；没有数据科学本科专业名。统计CIP通常属STEM，以I-20为准。",
+        "en": "UB lists a Statistics major (degree type not verified) and no data science major by that name. Statistics CIPs are usually STEM; check your I-20."
+      },
+      "cogsci": {
+        "offered": true,
+        "name": "Cognitive Science (BS)",
+        "stem_opt": null,
+        "entry": null,
+        "zh": "国际简介列有认知科学BS。入专业规则和STEM-OPT资格本次未核实。",
+        "en": "The international one-sheet lists Cognitive Science BS. Entry rules and STEM-OPT status were not verified."
+      },
+      "psych": {
+        "offered": true,
+        "name": "Psychology (BA/BS)",
+        "stem_opt": null,
+        "entry": null,
+        "zh": "开设BA和BS，BS增加数学和自然科学要求。申报规则和STEM-OPT资格本次未核实，以I-20的CIP为准。",
+        "en": "BA and BS both offered; the BS adds math and natural science requirements. Declaration rules and STEM-OPT status were not verified; your I-20 CIP decides."
+      },
+      "comm": {
+        "offered": true,
+        "name": "Communication (BA)",
+        "stem_opt": false,
+        "entry": null,
+        "zh": "国际简介列有传播BA。入专业规则未核实；传播学通常不在STEM清单（OPT 1年）。",
+        "en": "The one-sheet lists Communication BA. Entry rules not verified; communication is generally not on the STEM list (1-year OPT)."
+      },
+      "econ": {
+        "offered": true,
+        "name": "Economics (BS; BA possible)",
+        "stem_opt": null,
+        "entry": null,
+        "zh": "经济学BS强调数学、统计和数据分析；BA是否开设本次未核实。STEM-OPT取决于CIP，须以I-20为准。",
+        "en": "The Economics BS stresses math, statistics and data analysis; whether a BA exists was not verified. STEM-OPT depends on the CIP; confirm your I-20."
+      }
+    },
+    "undeclared_ok": true,
+    "declare_by_zh": "有“探索性过渡专业”；具体申报期限本次未核实",
+    "declare_by_en": "Exploratory Transitions Majors exist; the exact declaration deadline was not verified",
+    "switch_zh": "校内转入CS等专业需累计GPA 2.8以上；未达标者可能被放入探索性专业，不能选工程和200级以上CS课。",
+    "switch_en": "Switching into CS and similar needs a 2.8+ GPA; students who do not qualify may land in Exploratory majors, barred from engineering and 200-level CS courses.",
+    "large_intro_classes_zh": "班级规模数据（CDS I-3）本次无法读取，未核实。",
+    "large_intro_classes_en": "Class-size data (CDS I-3) could not be read and was not verified.",
+    "academics_sources": [
+      "https://www.buffalo.edu/undergrad-programs.html",
+      "https://www.buffalo.edu/content/dam/www/admissions/pdfs/INT-1-pager-2026.pdf",
+      "https://engineering.buffalo.edu/home/academics/undergrad/admissions/current.html",
+      "https://arts-sciences.buffalo.edu/psychology/undergraduate/bs.html",
+      "https://arts-sciences.buffalo.edu/economics/undergraduate/bs-degree.html"
+    ]
+  },
+  "outcomes": {
+    "has_coop": false,
+    "internship_zh": "UB称近期毕业生92%就业或升学（UB Next调查）；雇主名单和薪资本次未取得。",
+    "internship_en": "UB reports 92% of recent grads employed or in grad school (UB Next survey); employer list and salaries were not retrieved.",
+    "top_employers": [],
+    "median_salary_usd": null,
+    "accelerated_masters": true,
+    "grad_school_zh": "工程学院设有计算机科学与工程的BS/MS连读项目（页面存在）；其他专业未核实。",
+    "grad_school_en": "A BS/MS in Computer Science and Engineering exists in the engineering school (page found); other fields were not verified.",
+    "outcomes_sources": [
+      "https://www.buffalo.edu/admissions/costs/tuition.html",
+      "https://engineering.buffalo.edu/computer-science-engineering/undergraduate/degrees-and-programs/bs-ms-in-computer-science-and-engineering.html"
+    ]
+  },
+  "money": {
+    "merit_for_intl": "yes",
+    "merit_zh": "Flagship：录取后自动参评，无需另申请，可续四年；最高2万美元/年（2026简介，金额页面未列，旧版为1.5万）。总统奖学金须另申请，最高2.2万美元，截止2027-01-04。",
+    "merit_en": "Flagship: auto-considered on admission, renewable 4 years; up to $20,000/yr per 2026 one-sheet (older: $15,000). Presidential: separate form, due Jan 4, 2027.",
+    "need_aid_for_intl": "none",
+    "ed_zh": "无ED。国际生2027秋：EA截止2026-11-01已过；荣誉学院优先12月15日（4天后）；常规截止2027-02-01，之后视名额。SAT/ACT可选；TOEFL最低70。录取率本次未取得。",
+    "ed_en": "No ED. Intl fall 2027: EA (Nov 1, 2026) passed; Honors priority Dec 15 (4 days away); RD due Feb 1, 2027. Test-optional; TOEFL min 70. Admit rate not retrieved.",
+    "money_sources": [
+      "https://www.buffalo.edu/admissions/apply/international/first-year.html",
+      "https://www.buffalo.edu/admissions/apply/international/first-year.standardized-tests.html",
+      "https://www.buffalo.edu/admissions/apply/international/first-year.english-proficiency.html",
+      "https://www.buffalo.edu/admissions/costs/scholarships.html",
+      "https://www.buffalo.edu/honors/funding-aid/prospective-students.html",
+      "https://www.buffalo.edu/content/dam/www/admissions/pdfs/INT-1-pager-2026.pdf"
+    ]
+  }
+}

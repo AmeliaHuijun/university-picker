@@ -1,0 +1,236 @@
+{
+  "id": "asu",
+  "updated": "2026-12-11",
+  "pros": [
+    {
+      "area": "money",
+      "zh": "国际新生按高中GPA自动参评NAMU奖学金：GPA 3.01起10,000美元，4.0为17,500美元/年，最多八学期；SAT/ACT不需要。金额不保证。",
+      "en": "International first-years are auto-considered for NAMU by GPA: $10,000 at 3.01 up to $17,500/yr at 4.0, eight semesters; no SAT/ACT; not guaranteed."
+    },
+    {
+      "area": "academics",
+      "zh": "SAT/ACT非必需；多数专业TOEFL最低61，工学院79，110分远超要求；高中GPA须3.0；录取率约88%（CDS，国际约90%）。",
+      "en": "SAT/ACT not required; TOEFL minimum is 61 for most majors and 79 for engineering, so 110 clears it; 3.0 GPA needed; admit rate about 88% (intl about 90%, CDS)."
+    },
+    {
+      "area": "academics",
+      "zh": "计算机BS（Fulton，直接录取需达SAT 1210/ACT 24/GPA 3.0/前25%之一并修完数理）、数据科学BS、统计、心理、传播、经济均有。",
+      "en": "CS BS (Fulton; needs SAT 1210/ACT 24/3.0 GPA/top 25% plus math and science), Data Science BS, statistics, psychology, communication, economics offered."
+    },
+    {
+      "area": "living",
+      "zh": "首年新生被期望住校并保证有房（ASU FAQ）；校内住宿加餐饮2026-27估算18,819美元；校方有免费夜间安全护送。",
+      "en": "First-years are expected to live on campus with housing guaranteed (ASU FAQ); housing plus meals about $18,819 in 2026-27; a free night safety escort exists."
+    }
+  ],
+  "cons": [
+    {
+      "area": "cost",
+      "zh": "2026-27国际生官方估算总额69,906美元：基本学费39,062、杂费约3,600、住宿餐饮18,819、保险2,765（2025-26费率）、国际生费400等。",
+      "en": "Official 2026-27 intl estimate $69,906: base tuition $39,062, fees about $3,547, housing/meals $18,819, insurance $2,765 (2025-26 rate), intl fee $400, other."
+    },
+    {
+      "area": "living",
+      "zh": "住宿加餐饮18,819美元占费用大头，且校方对首年住校有预期；炎热的凤凰城夏季7月平均高温约107°F。",
+      "en": "Housing plus meals of $18,819 is a large cost share and on-campus living is expected for first-years; Phoenix summers are very hot (July high about 107°F)."
+    },
+    {
+      "area": "campus",
+      "zh": "规模极大（全校本科约6.5万人，包括所有校区）；CDS中仅约35%的课堂少于20人，学生教师比17.7:1，内向学生需主动找荣誉学院或科研。",
+      "en": "Very large (~64,700 undergrads university-wide); only ~35% of sections are under 20 and the ratio is 17.7:1, so quieter students must seek Honors or research."
+    },
+    {
+      "area": "location",
+      "zh": "凤凰城没有中国直飞，最近的是洛杉矶LAX，约6小时车程；2027年秋季首年国际生截止日官方尚未公布。",
+      "en": "Phoenix has no China nonstop; the nearest is LAX, about 6 hours' drive; the official fall 2027 first-year intl deadline is not yet published."
+    }
+  ],
+  "location": {
+    "safety_zh": "校方提供免费夜间安全护送（学生页称每晚19:00-01:30，电话480-965-1515，其他时间可联系ASU警察），Barrett页称警察助理24小时护送，说法不一；Clery统计本次未取得。",
+    "safety_en": "A free night safety escort exists (one page says 7pm-1:30am, 480-965-1515; another says 24 hours, so sources conflict); Clery counts not retrieved.",
+    "safety_sources": [
+      "https://studentlife.asu.edu/node/4271",
+      "https://cfo.asu.edu/safety-escort-reservations",
+      "https://students.barretthonors.asu.edu/student-life/safety"
+    ],
+    "jan_avg_low_f": 46,
+    "jul_avg_high_f": 107,
+    "climate_sources": [
+      "https://data.rcc-acis.org/StnData?params=%7B%22sid%22%3A%22USW00023183%22%2C%22sdate%22%3A%222010-01%22%2C%22edate%22%3A%222010-12%22%2C%22elems%22%3A%5B%7B%22name%22%3A%22maxt%22%2C%22interval%22%3A%22mly%22%2C%22duration%22%3A%22mly%22%2C%22reduce%22%3A%22mean%22%2C%22normal%22%3A%221%22%7D%2C%7B%22name%22%3A%22mint%22%2C%22interval%22%3A%22mly%22%2C%22duration%22%3A%22mly%22%2C%22reduce%22%3A%22mean%22%2C%22normal%22%3A%221%22%7D%5D%7D"
+    ],
+    "airport": {
+      "code": "PHX",
+      "name": "Phoenix Sky Harbor International Airport",
+      "drive_minutes": 15
+    },
+    "china_flights": {
+      "nonstop_airport": "LAX",
+      "drive_minutes_to_it": 380,
+      "routes": [
+        "LAX–PVG (Delta)",
+        "LAX–HKG (Delta)",
+        "LAX–PEK"
+      ],
+      "sources": [
+        "https://travelmantoday.com/china-us-flights-2026/",
+        "https://flightconnections.com/flights-to-beijing-pek"
+      ]
+    },
+    "internship_hub": {
+      "metro": "Los Angeles",
+      "drive_minutes": 380
+    },
+    "hub_note_zh": "坦佩属凤凰城都会区，本地有半导体、航空航天和金融雇主；最近的指定实习中心是洛杉矶，约6小时车程（估算）。雇主名单本次未取得。",
+    "hub_note_en": "Tempe is in the Phoenix metro (semiconductor, aerospace, finance); nearest listed hub is Los Angeles, ~6 hours' drive (estimate). Employer list not retrieved."
+  },
+  "campus": {
+    "student_faculty_ratio": 18,
+    "pct_classes_under_20": 0.345,
+    "cds_year": "2025-26",
+    "cds_source": "https://uoia.asu.edu/sites/g/files/litvpz1436/files/2026-06/CDS%202025-26%20-%20ASU%20Campus%20Immersion.pdf",
+    "housing_guarantee_years": 1,
+    "first_year_live_on_required": true,
+    "housing_zh": "ASU FAQ：期望首年新生住校一整年并保证住房，可个案申请校外居住；该FAQ不是2026-27专页，具体以住房协议为准。住宿加餐饮估算18,819美元。",
+    "housing_en": "ASU FAQ: first-years expected to live on campus all year, housing guaranteed; off-campus is case by case. Not 2026-27 specific; see the license agreement.",
+    "housing_sources": [
+      "https://asu.secure.force.com/kb/articles/FAQ/What-is-the-first-time-freshman-on-campus-living-expectation",
+      "https://housing.asu.edu/faqs",
+      "https://housing.asu.edu/sites/g/files/litvpz251/files/2025-10/2026-2027_license_agreement_0.pdf"
+    ],
+    "intl_pct": 0.08,
+    "china_undergrads": null,
+    "intl_sources": [
+      "https://uoia.asu.edu/sites/g/files/litvpz1436/files/2026-06/CDS%202025-26%20-%20ASU%20Campus%20Immersion.pdf",
+      "https://news.asu.edu/20250813-sun-devil-community-asu-welcomes-14600-international-students-fall"
+    ],
+    "mental_health_zh": "ASU咨询服务提供24/7/365电话和在线聊天及远程个体治疗（警务页说明）；是否免费本次未核实。",
+    "mental_health_en": "ASU Counseling Services lists 24/7/365 phone and chat plus telehealth sessions (per an ASU police resources page); whether sessions are free was not verified.",
+    "mental_health_sources": [
+      "https://cfo.asu.edu/police-tips"
+    ],
+    "intl_support_zh": "全校2025秋约14,600名国际生（含研究生，较上年15,104人下降3%）；CDS显示本科非居民5,145人（约8%）。国际服务细节和中国本科生人数未核实。",
+    "intl_support_en": "About 14,600 internationals university-wide in fall 2025 (all levels, down 3%); CDS shows 5,145 nonresident undergrads (~8%). China count unverified.",
+    "vibe_zh": "超大型公立研究型大学，全校本科约6.5万人（含所有校区）；荣誉学院（Barrett）提供小班和较紧密的社群，内向学生可借此获得关注（定性判断）。",
+    "vibe_en": "A huge public university (~64,700 undergrads across campuses); Barrett Honors offers a smaller community that helps quieter students (qualitative judgment)."
+  },
+  "living": {
+    "car_needed": "helpful",
+    "transit_zh": "本次未核实Valley Metro轻轨是否对学生免费及覆盖范围；校内有免费安全护送；凤凰城都会区较分散，办事有车更方便（保守标注）。",
+    "transit_en": "Valley Metro light rail fares for students were not verified; a free safety escort exists; the metro is spread out, so a car is marked helpful (conservative).",
+    "night_safe_ride": true,
+    "asian_grocery_zh": "本次未核实Tempe附近的亚洲超市。",
+    "asian_grocery_en": "Nearest Asian grocery near Tempe was not verified.",
+    "health_insurance_usd": 2765,
+    "health_zh": "ASU国际生费用表列保险2,765美元，为2025-26费率，2026-27费率待公布；国际生须有保险（页面列入预算）。",
+    "health_en": "ASU's international cost table lists insurance at $2,765, the 2025-26 rate, with 2026-27 rates pending; it is budgeted as a required cost for internationals.",
+    "living_sources": [
+      "https://admission.asu.edu/aid/international",
+      "https://studentlife.asu.edu/node/4271"
+    ]
+  },
+  "cost": {
+    "coa_total_usd": 69906,
+    "coa_year": "2026-27",
+    "summer_housing_zh": "暑期住宿对国际生是否开放及价格本次未核实。",
+    "summer_housing_en": "Summer housing availability and price for international students were not verified.",
+    "cost_zh": "ASU国际生2026-27估算：基本学费39,062+附加约3,547+住宿餐饮18,819+书1,320+旅行1,650+个人2,343+保险2,765+国际生费400=69,906美元。",
+    "cost_en": "ASU 2026-27 intl: tuition $39,062 + ~$3,547 fees + housing/meals $18,819 + books $1,320 + travel $1,650 + personal $2,343 + insurance $2,765 + $400 = $69,906.",
+    "cost_sources": [
+      "https://admission.asu.edu/aid/international",
+      "https://admission.asu.edu/aid/non-resident-first-year",
+      "https://uoia.asu.edu/sites/g/files/litvpz1436/files/2026-06/CDS%202025-26%20-%20ASU%20Campus%20Immersion.pdf"
+    ]
+  },
+  "academics": {
+    "majors": {
+      "cs": {
+        "offered": true,
+        "name": "Computer Science (BS, Fulton Schools; BA in CLAS)",
+        "stem_opt": true,
+        "entry": "direct-admit",
+        "zh": "BS须满足：SAT 1210/ACT 24/ABOR GPA 3.0/前25%之一，且修完高中数理；BA只需ASU基本要求。校内转入Fulton需达转专业标准。STEM状态按常见CIP。",
+        "en": "BS needs SAT 1210, ACT 24, 3.0 ABOR GPA or top 25%, plus all math and science competencies; the BA needs only ASU minimums. STEM status assumes usual CIP."
+      },
+      "stats_ds": {
+        "offered": true,
+        "name": "Data Science (BS, Tempe); Mathematics (Statistics) (BS)",
+        "stem_opt": true,
+        "entry": null,
+        "zh": "数据科学BS（文理学院，Tempe或线上，120学分）和数学（统计）BS均开设；入专业门槛本次未核实。CIP通常属STEM，以I-20为准。",
+        "en": "Data Science BS (CLAS, Tempe or online) and Mathematics (Statistics) BS offered; entry criteria not verified. CIPs usually STEM; check your I-20."
+      },
+      "cogsci": {
+        "offered": false,
+        "name": null,
+        "stem_opt": null,
+        "entry": null,
+        "zh": "本次搜索未发现ASU认知科学本科专业；心理学（BS含心理科学方向）是相近选择。",
+        "en": "No ASU cognitive science bachelor's was found in the searches; Psychology (BS, with a psychological science concentration) is the nearest option."
+      },
+      "psych": {
+        "offered": true,
+        "name": "Psychology (BA/BS, Tempe)",
+        "stem_opt": null,
+        "entry": null,
+        "zh": "BA和BS均在Tempe开设。入专业门槛和STEM-OPT资格本次未核实，以I-20上的CIP为准。",
+        "en": "BA and BS both offered in Tempe. Entry criteria and STEM-OPT status were not verified; your I-20 CIP decides."
+      },
+      "comm": {
+        "offered": true,
+        "name": "Communication (BA/BS, Tempe)",
+        "stem_opt": false,
+        "entry": null,
+        "zh": "BA和BS均在文理学院开设。入专业门槛未核实；传播学通常不在STEM清单（OPT 1年）；新闻学院Cronkite英语要求更高（TOEFL 100）。",
+        "en": "BA and BS offered in CLAS. Entry criteria not verified; communication is generally not STEM (1-year OPT); journalism (Cronkite) needs a higher TOEFL (100)."
+      },
+      "econ": {
+        "offered": true,
+        "name": "Economics (BS, CLAS; BS in W. P. Carey)",
+        "stem_opt": null,
+        "entry": null,
+        "zh": "只列出BS，分属文理学院和凯瑞商学院。入专业门槛和STEM-OPT资格本次未核实，以I-20的CIP为准。",
+        "en": "Only BS options were listed, in CLAS and W. P. Carey. Entry criteria and STEM-OPT status were not verified; your I-20 CIP decides."
+      }
+    },
+    "undeclared_ok": true,
+    "declare_by_zh": "本次未核实ASU的专业申报期限",
+    "declare_by_en": "ASU's declaration deadline was not verified",
+    "switch_zh": "Fulton内部分学院新生可在持续注册且成绩良好时转到任何Fulton专业；来自其他学院的学生须满足转学标准，具体GPA本次未核实。",
+    "switch_en": "Freshmen admitted to certain Fulton schools may switch to any Fulton major in good standing; students from other colleges must meet transfer criteria.",
+    "large_intro_classes_zh": "CDS：6,367个课堂中720个为2-9人、1,476个为10-19人（约35%少于20人），414个超过100人。",
+    "large_intro_classes_en": "CDS: of 6,367 sections, 720 have 2-9 and 1,476 have 10-19 students (about 35% under 20); 414 have 100+.",
+    "academics_sources": [
+      "https://engineering.asu.edu/admission-requirements/",
+      "https://math.asu.edu/degree/undergraduate/data-science-bs",
+      "https://math.asu.edu/node/8827",
+      "https://degrees.asu.edu/bachelors/major/ASU00/LAPGSBS/psychology",
+      "https://uoia.asu.edu/sites/g/files/litvpz1436/files/2026-06/CDS%202025-26%20-%20ASU%20Campus%20Immersion.pdf"
+    ]
+  },
+  "outcomes": {
+    "has_coop": false,
+    "internship_zh": "本次未取得ASU毕业去向报告、雇主名单或薪资。",
+    "internship_en": "ASU's first-destination report, employer list and salaries were not retrieved.",
+    "top_employers": [],
+    "median_salary_usd": null,
+    "accelerated_masters": null,
+    "grad_school_zh": "未核实本硕连读项目。",
+    "grad_school_en": "Accelerated master's options were not verified.",
+    "outcomes_sources": []
+  },
+  "money": {
+    "merit_for_intl": "yes",
+    "merit_zh": "NAMU：录取即自动参评，无需另申请，按国际GPA：4.0为17,500；3.81-3.99为15,500；3.41-3.80为13,500；3.11-3.40为12,000；3.01-3.10为10,000美元，最多八学期。",
+    "merit_en": "NAMU: auto-considered at admission; by intl GPA: 4.0 $17,500; 3.81-3.99 $15,500; 3.41-3.80 $13,500; 3.11-3.40 $12,000; 3.01-3.10 $10,000/yr, 8 semesters.",
+    "need_aid_for_intl": "limited",
+    "ed_zh": "无ED。2027秋首年国际生官方截止日尚未发布（页面仍为2026秋：优先日1月15日）；按往例或为2027-01-15，需向ASU确认。SAT/ACT不需要；TOEFL 61起（工学院79）。",
+    "ed_en": "No ED. Official fall 2027 first-year intl deadline not posted (page shows fall 2026 priority Jan 15); likely Jan 15, 2027, confirm. No SAT/ACT; TOEFL 61.",
+    "money_sources": [
+      "https://tuition.asu.edu/new-american-university/international",
+      "https://admission.asu.edu/apply/international/first-year",
+      "https://admission.asu.edu/aid/non-resident-first-year",
+      "https://engineering.asu.edu/admission-requirements/",
+      "https://uoia.asu.edu/sites/g/files/litvpz1436/files/2026-06/CDS%202025-26%20-%20ASU%20Campus%20Immersion.pdf"
+    ]
+  }
+}

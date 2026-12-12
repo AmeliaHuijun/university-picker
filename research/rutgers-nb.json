@@ -1,0 +1,234 @@
+{
+  "id": "rutgers-nb",
+  "updated": "2026-12-11",
+  "pros": [
+    {
+      "area": "money",
+      "zh": "Rutgers页面称已录取的国际生自动参评国际奖学金，每年5,000至16,000美元，可持续四年（需GPA 3.25）；竞争激烈，金额以录取通知为准。",
+      "en": "Rutgers says admitted internationals are auto-considered for $5,000-$16,000/yr, renewable four years with a 3.25 GPA; highly competitive, confirm in your offer."
+    },
+    {
+      "area": "academics",
+      "zh": "新生申请SAT/ACT可选（新布伦瑞克与Camden），2027年入学仍适用；只需满足英语成绩，TOEFL新版4.5以上（旧版79）。",
+      "en": "SAT/ACT is optional at New Brunswick for 2027 admission; English proof only, TOEFL 4.5+ on the new scale (79 on the old)."
+    },
+    {
+      "area": "academics",
+      "zh": "文理学院按学校而非专业录取，可晚选专业；Rutgers商学院和工学院对高中生直接录取，统计、经济、认知科学、心理均有。",
+      "en": "SAS admits by school, not major, so you can declare later; business and engineering admit directly; stats, econ, cogsci and psychology offered."
+    },
+    {
+      "area": "location",
+      "zh": "NJ Transit新布伦瑞克站有火车到纽约Penn Station和Newark；JFK有直飞北京/上海航班；H Mart（Edison）有校方购物班车。",
+      "en": "NJ Transit trains from New Brunswick reach New York Penn and Newark; JFK has nonstops to Beijing and Shanghai; a campus shuttle serves H Mart in Edison."
+    }
+  ],
+  "cons": [
+    {
+      "area": "cost",
+      "zh": "2026-27官方估算：外州学费36,831+杂费4,008+住宿餐饮21,943，住校总额62,782美元，不含国际生保险和$500/学期国际生费。",
+      "en": "Official 2026-27 estimate: out-of-state tuition $36,831 + fees $4,008 + housing/food $21,943 = $62,782 on campus, before insurance and $500/term intl fee."
+    },
+    {
+      "area": "living",
+      "zh": "住宿加餐饮21,943美元/年是官方估算，偏高；宿舍新生至少须买210餐计划（2025-26约3,396美元/学期），住房保证未核实。",
+      "en": "Official housing+food estimate of $21,943/yr is high; first-years in halls need at least a 210 meal plan (~$3,396/term in 2025-26); guarantee not verified."
+    },
+    {
+      "area": "academics",
+      "zh": "计算机不能直接录取：须在文理学院修完微积分I/II、两门计算机课、离散数学（均C以上）才能申报；传播（SC&I）也要入校后再申请。",
+      "en": "CS is not direct admit: declaring needs C or better in Calc I/II, two CS courses and discrete math; SC&I communication requires applying after enrolling."
+    },
+    {
+      "area": "money",
+      "zh": "常规申请截止2026-12-01已过（今天2026-12-11）；奖学金须12月1日前申请才参评，之后只能滚动、视名额而定。",
+      "en": "Regular Decision closed Dec 1, 2026 (today is Dec 11); merit consideration required applying by Dec 1, so later applications are rolling and space-available."
+    }
+  ],
+  "location": {
+    "safety_zh": "本次未取得RUPD年度安全报告的统计，也未核实夜间班车；校方有校内公交系统（A、B、C、H等线）。",
+    "safety_en": "RUPD annual security report counts were not retrieved and night service was not verified; Rutgers runs a campus bus network (A, B, C, H and other routes).",
+    "safety_sources": [
+      "https://ruoffcampus.rutgers.edu/node/91",
+      "https://commuterlife.rutgers.edu/node/21"
+    ],
+    "jan_avg_low_f": 23,
+    "jul_avg_high_f": 87,
+    "climate_sources": [
+      "https://data.rcc-acis.org/StnData?params=%7B%22sid%22%3A%22USC00286055%22%2C%22sdate%22%3A%222010-01%22%2C%22edate%22%3A%222010-12%22%2C%22elems%22%3A%5B%7B%22name%22%3A%22maxt%22%2C%22interval%22%3A%22mly%22%2C%22duration%22%3A%22mly%22%2C%22reduce%22%3A%22mean%22%2C%22normal%22%3A%221%22%7D%2C%7B%22name%22%3A%22mint%22%2C%22interval%22%3A%22mly%22%2C%22duration%22%3A%22mly%22%2C%22reduce%22%3A%22mean%22%2C%22normal%22%3A%221%22%7D%5D%7D"
+    ],
+    "airport": {
+      "code": "EWR",
+      "name": "Newark Liberty International Airport",
+      "drive_minutes": 35
+    },
+    "china_flights": {
+      "nonstop_airport": "JFK",
+      "drive_minutes_to_it": 75,
+      "routes": [
+        "JFK–PEK",
+        "JFK–PVG"
+      ],
+      "sources": [
+        "https://flightconnections.com/flights-to-beijing-pek",
+        "https://flightconnections.com/flights-to-shanghai-pvg"
+      ]
+    },
+    "internship_hub": {
+      "metro": "New York",
+      "drive_minutes": 60
+    },
+    "hub_note_zh": "新布伦瑞克到纽约约1小时（火车直达Penn Station，车程为估算）；金融、医药和科技雇主集中。毕业去向雇主名单本次未取得。",
+    "hub_note_en": "New Brunswick is about 1 hour from New York (direct trains to Penn Station; drive time estimated) with finance, pharma and tech. Employer list not retrieved."
+  },
+  "campus": {
+    "student_faculty_ratio": null,
+    "pct_classes_under_20": null,
+    "cds_year": null,
+    "cds_source": null,
+    "housing_guarantee_years": null,
+    "first_year_live_on_required": null,
+    "housing_zh": "官方估算住宿餐饮21,943美元/年；宿舍新生至少须买210餐计划。未找到2026-27房价表，也未核实住房保证或新生住校要求。",
+    "housing_en": "Official housing+food estimate is $21,943/yr; first-years in halls need at least a 210 meal plan. No 2026-27 room rates, guarantee or live-on rule found.",
+    "housing_sources": [
+      "https://admissions.rutgers.edu/sites/default/files/2026-08/2026%20Financing%20Your%20Education%20Brochure.pdf",
+      "https://food.rutgers.edu/node/8",
+      "https://ruoncampus.rutgers.edu/node/16"
+    ],
+    "intl_pct": null,
+    "china_undergrads": null,
+    "intl_sources": [
+      "https://www.rutgers.edu/about/facts-figures"
+    ],
+    "mental_health_zh": "CAPS对在读生免费，可当天紧急来访；初次预约通常24-48小时；晚间有24小时危机热线848-932-7884按2；另有免费Uwill远程治疗。",
+    "mental_health_en": "CAPS is free, with same-day urgent walk-in, first appointments within 24-48 hours, a 24-hour crisis line (848-932-7884, press 2) and free Uwill teletherapy.",
+    "mental_health_sources": [
+      "https://health.rutgers.edu/node/300",
+      "https://health.rutgers.edu/medical-and-counseling-services/counseling-services/crisis-intervention",
+      "https://health.rutgers.edu/uwill"
+    ],
+    "intl_support_zh": "全校8,000多名国际学生和学者、135个国家，全校国际生占全日制9.5%（非新布伦瑞克单独数据）；国际生办理I-20须提交资金证明（ISFS）。",
+    "intl_support_en": "Universitywide 8,000+ international students and scholars from 135 countries (9.5% of full-time; not NB-specific); I-20 needs a certification of funds (ISFS).",
+    "vibe_zh": "新布伦瑞克校区约4.7万学生，校区分散、规模很大；安静内向的学生需要主动找咨询、荣誉学院或科研才容易被关注（定性判断）。",
+    "vibe_en": "About 46,900 students on a sprawling campus; quieter students should seek advising, the Honors College or research to be noticed (qualitative judgment)."
+  },
+  "living": {
+    "car_needed": "helpful",
+    "transit_zh": "校内公交（A、B、C、H等）连接各校区；NJ Transit火车到纽约、Newark，全日制学生买月票享25%折扣。夜间班车细节未核实。",
+    "transit_en": "Campus buses (A, B, C, H and more) link campuses; NJ Transit trains reach New York and Newark, 25% off monthly passes for students. Night service not verified.",
+    "night_safe_ride": null,
+    "asian_grocery_zh": "Edison的H Mart（1761 Lincoln Hwy）在校方购物班车线路内；班车时刻本次未核实。",
+    "asian_grocery_en": "H Mart in Edison (1761 Lincoln Hwy) is on a Rutgers grocery shuttle route; schedule and current operation were not verified.",
+    "health_insurance_usd": 3286,
+    "health_zh": "F/J国际生须参加或豁免学校保险：2026秋1,378美元+2027春夏1,908美元=3,286美元；另有每学期健康服务费（2025-26为310美元）。",
+    "health_en": "F/J students must enroll in or waive SHIP: $1,378 fall 2026 + $1,908 spring/summer 2027 = $3,286; a health services fee also applies ($310/term in 2025-26).",
+    "living_sources": [
+      "https://ruoffcampus.rutgers.edu/node/91",
+      "https://commuterlife.rutgers.edu/node/21",
+      "https://finance.rutgers.edu/sites/default/files/2026-07/Final%20Semester%2026-27%20Fillable%20PDF.pdf",
+      "https://global.rutgers.edu/international-scholars-students/health-insurance"
+    ]
+  },
+  "cost": {
+    "coa_total_usd": 62782,
+    "coa_year": "2026-27",
+    "summer_housing_zh": "暑期住宿对国际生是否开放及价格本次未核实。",
+    "summer_housing_en": "Summer housing availability and price for international students were not verified.",
+    "cost_zh": "官方2026-27（文理学院，非NJ居民住校）：学费36,831+杂费4,008+住宿餐饮21,943。F-1另付SEVIS管理费$500及保险；不含书费和生活杂费。",
+    "cost_en": "Official 2026-27 (A&S, non-NJ, on campus): tuition $36,831 + fees $4,008 + housing/food $21,943. F-1 adds a $500 fee and insurance; no books or personal costs.",
+    "cost_sources": [
+      "https://admissions.rutgers.edu/sites/default/files/2026-08/2026%20Financing%20Your%20Education%20Brochure.pdf"
+    ]
+  },
+  "academics": {
+    "majors": {
+      "cs": {
+        "offered": true,
+        "name": "Computer Science (School of Arts and Sciences; also Engineering)",
+        "stem_opt": true,
+        "entry": "gpa-gate",
+        "zh": "SAS学生须在微积分I/II、计算机导论、数据结构、离散数学I均获C以上才可申报，不能直接录取；工学院是另一条路径。STEM状态按常见CIP。",
+        "en": "Arts & Sciences students need C or better in Calc I/II, intro CS, data structures and discrete math to declare; not direct admit. STEM status assumes usual CIP."
+      },
+      "stats_ds": {
+        "offered": true,
+        "name": "Statistics (BA); Data Science - Statistics Track (BA)",
+        "stem_opt": true,
+        "entry": null,
+        "zh": "SAS列有统计主修和数据科学（统计方向）。SAS不按专业录取，各系自定申报要求，本次未核实统计的具体门槛。CIP通常属STEM。",
+        "en": "SAS lists Statistics and Data Science (Statistics Track). SAS admits by school and departments set declaration rules; not verified. CIPs usually STEM."
+      },
+      "cogsci": {
+        "offered": true,
+        "name": "Cognitive Science (BA)",
+        "stem_opt": null,
+        "entry": null,
+        "zh": "SAS列有认知科学主修（BA）。申报门槛和STEM-OPT资格本次未核实，须以I-20上的CIP为准。",
+        "en": "SAS lists Cognitive Science (BA). Declaration requirements and STEM-OPT status were not verified; your I-20 CIP decides."
+      },
+      "psych": {
+        "offered": true,
+        "name": "Psychology (BA)",
+        "stem_opt": null,
+        "entry": null,
+        "zh": "SAS列有心理学主修（BA）。具体申报门槛和STEM-OPT资格本次未核实。",
+        "en": "SAS lists Psychology (BA). Declaration requirements and STEM-OPT status were not verified."
+      },
+      "comm": {
+        "offered": true,
+        "name": "Communication (School of Communication and Information)",
+        "stem_opt": false,
+        "entry": "competitive",
+        "zh": "新生不能直接申请SC&I专业，须先入某学院，再申请；满足College Writing（C以上）也不保证录取。传播学通常不在STEM清单。",
+        "en": "First-years cannot apply to SC&I majors directly; enroll in another school, then apply; meeting prerequisites does not guarantee entry. Typically not STEM."
+      },
+      "econ": {
+        "offered": true,
+        "name": "Economics (BA, School of Arts and Sciences)",
+        "stem_opt": null,
+        "entry": null,
+        "zh": "SAS列有经济学主修（BA）；Rutgers商学院另对高中生直接录取，进入专业须在大二上学期末GPA达到2.5。STEM-OPT本次未核实。",
+        "en": "SAS lists Economics (BA); Rutgers Business School admits high schoolers directly, needing a 2.5 GPA by fall of sophomore year. STEM-OPT not verified."
+      }
+    },
+    "undeclared_ok": true,
+    "declare_by_zh": "最晚在大三前完成申报（目录建议）",
+    "declare_by_en": "By junior year at the latest, per catalog guidance",
+    "switch_zh": "SAS不按专业录取，通过MyMajor在线申报；各系有自己的先修要求（如计算机）。校内转学院另有“School-to-School”流程，具体要求本次未核实。",
+    "switch_en": "SAS does not admit by major; declare via MyMajor, departments set prerequisites (e.g. CS). A school-to-school transfer process exists; rules not verified.",
+    "large_intro_classes_zh": "班级规模数据（CDS）本次未取得，未核实。",
+    "large_intro_classes_en": "Class-size data from the CDS was not retrieved and was not verified.",
+    "academics_sources": [
+      "https://www.cs.rutgers.edu/undergraduate/admission-major",
+      "https://sasundergrad.rutgers.edu/majors-and-core-curriculum/major/list-of-majors-and-minors",
+      "https://sci.rutgers.edu/admissions-and-costs/undergraduate-admissions",
+      "https://business.rutgers.edu/undergraduate-new-brunswick/high-school-students"
+    ]
+  },
+  "outcomes": {
+    "has_coop": false,
+    "internship_zh": "本次未取得Rutgers毕业去向报告、雇主名单或薪资。",
+    "internship_en": "Rutgers' first-destination report, employer list and salaries were not retrieved.",
+    "top_employers": [],
+    "median_salary_usd": null,
+    "accelerated_masters": null,
+    "grad_school_zh": "未核实本硕连读项目。",
+    "grad_school_en": "Accelerated master's options were not verified.",
+    "outcomes_sources": []
+  },
+  "money": {
+    "merit_for_intl": "yes",
+    "merit_zh": "官方页面：国际生录取后自动参评，无需另申请，每年5,000至16,000美元，四年有效，需保持GPA 3.25；须12月1日前申请才参评（2026年已过）。金额以录取为准。",
+    "merit_en": "Rutgers page: admitted internationals are auto-considered, $5,000-$16,000/yr for four years at 3.25 GPA; apply by Dec 1 (passed). Confirm in your offer.",
+    "need_aid_for_intl": "none",
+    "ed_zh": "无ED。秋季2027：EA截止2026-11-01已过；RD截止2026-12-01已过（今天12-11），此后为滚动、视名额。SAT/ACT可选；TOEFL新版4.5（旧版79）。录取率本次未核实。",
+    "ed_en": "No ED. Fall 2027: EA (Nov 1, 2026) and RD (Dec 1, 2026) passed; later apps rolling, space-available. Tests optional; TOEFL 4.5 new. Admit rate not verified.",
+    "money_sources": [
+      "https://admissions.rutgers.edu/new-brunswick-scholarships",
+      "https://admissions.rutgers.edu/apply/dates-deadlines/new-brunswick",
+      "https://admissions.rutgers.edu/apply/international-applicants",
+      "https://admissions.rutgers.edu/sites/default/files/2026-08/2026%20Admissions%20Profile.pdf",
+      "https://admissions.rutgers.edu/testoptional"
+    ]
+  }
+}

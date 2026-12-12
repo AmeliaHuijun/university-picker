@@ -1,0 +1,236 @@
+{
+  "id": "ohio-state",
+  "updated": "2026-12-11",
+  "pros": [
+    {
+      "area": "living",
+      "zh": "2026-27官方估算国际生住宿加餐饮15,630美元/年（最常见方案），在大型公立大学中属中等；新生入住需签两学年合同。",
+      "en": "Official 2026-27 estimate for internationals is $15,630/yr housing plus food (most common plan); first-years on campus sign a two-year contract."
+    },
+    {
+      "area": "academics",
+      "zh": "专业全：计算机工程（工学院）、CIS（文理学院）、统计、数据分析、心理、传播、经济均有；统计和心理等社科专业入学即可直接进入。",
+      "en": "Offers CS & engineering, CIS, statistics, data analytics, psychology, communication and economics; statistics and social science majors are direct enrollment."
+    },
+    {
+      "area": "campus",
+      "zh": "国际学生约6,000人、来自100多个国家；2025秋季哥伦布校区本科国际生3,316人（7.1%），支持体系成熟。",
+      "en": "Nearly 6,000 international students from 100+ countries; Autumn 2025 Columbus had 3,316 international undergrads (7.1%)."
+    },
+    {
+      "area": "outcomes",
+      "zh": "CSE、统计、数据分析的CIP通常在STEM清单上，可申请3年OPT（以I-20上的CIP为准）。",
+      "en": "CSE, statistics and data analytics typically carry STEM CIP codes (3-year OPT eligible); your I-20 CIP is what counts."
+    }
+  ],
+  "cons": [
+    {
+      "area": "money",
+      "zh": "国际新生不能申请校方首年优秀奖学金，官网明确写明“International students are not eligible”；仅可在Scholarship Universe找外部奖学金。",
+      "en": "International students are not eligible for the university's first-year merit scholarships (official page); only outside awards via Scholarship Universe."
+    },
+    {
+      "area": "academics",
+      "zh": "哥伦布校区现要求ACT或SAT成绩，国际生也不例外，不再test-optional；没有SAT/ACT就无法完整申请。",
+      "en": "Columbus now requires ACT or SAT scores, including for internationals; there is no test-optional route, so without a score the application is incomplete."
+    },
+    {
+      "area": "cost",
+      "zh": "2026-27国际生官方各项相加约72,178美元（学费47,374含国际生费3,103，保险4,108）；无需求型助学金。",
+      "en": "Official 2026-27 international items sum to about $72,178 (tuition $47,374 incl. $3,103 intl fee, insurance $4,108); no need-based aid."
+    },
+    {
+      "area": "academics",
+      "zh": "CIS和数据分析为竞争性预科入学，进入专业不保证；2025秋季申请88,545人、录取40,025人，竞争激烈。",
+      "en": "CIS and Data Analytics are competitive pre-majors with no guaranteed entry; Autumn 2025 had 88,545 applicants and 40,025 admits."
+    }
+  ],
+  "location": {
+    "safety_zh": "校方有CABS班车、7pm-3am的Safe Ride及Lyft Ride Smart夜间折扣；2025年报告称部分犯罪数下降。具体Clery统计本次未核实。",
+    "safety_en": "CABS buses, a 7pm-3am Safe Ride and discounted Lyft Ride Smart late-night rides exist; press cites some declines in 2025. Clery counts were not verified.",
+    "safety_sources": [
+      "https://dps.osu.edu/news/2025/08/27/your-safety-our-priority",
+      "https://dps.osu.edu/clery-act",
+      "https://news.osu.edu/ohio-state-news-alert-resources-for-the-2026-27-academic-year/"
+    ],
+    "jan_avg_low_f": 22,
+    "jul_avg_high_f": 85,
+    "climate_sources": [
+      "https://data.rcc-acis.org/StnData?params=%7B%22sid%22%3A%22USW00014821%22%2C%22sdate%22%3A%222010-01%22%2C%22edate%22%3A%222010-12%22%2C%22elems%22%3A%5B%7B%22name%22%3A%22maxt%22%2C%22interval%22%3A%22mly%22%2C%22duration%22%3A%22mly%22%2C%22reduce%22%3A%22mean%22%2C%22normal%22%3A%221%22%7D%2C%7B%22name%22%3A%22mint%22%2C%22interval%22%3A%22mly%22%2C%22duration%22%3A%22mly%22%2C%22reduce%22%3A%22mean%22%2C%22normal%22%3A%221%22%7D%5D%7D"
+    ],
+    "airport": {
+      "code": "CMH",
+      "name": "John Glenn Columbus International Airport",
+      "drive_minutes": 20
+    },
+    "china_flights": {
+      "nonstop_airport": "DTW",
+      "drive_minutes_to_it": 180,
+      "routes": [
+        "DTW–PVG (Delta)"
+      ],
+      "sources": [
+        "https://travelmantoday.com/china-us-flights-2026/",
+        "https://www.globaltimes.cn/page/202606/1363725.shtml"
+      ]
+    },
+    "internship_hub": {
+      "metro": "Chicago",
+      "drive_minutes": 330
+    },
+    "hub_note_zh": "哥伦布本地有金融、保险和零售总部；最近的大型实习中心为芝加哥，车程约5.5小时（估算）。雇主名单本次未取得。",
+    "hub_note_en": "Columbus has finance, insurance and retail employers; the nearest big hub is Chicago at about 5.5 hours' drive (estimate). Employer list not retrieved."
+  },
+  "campus": {
+    "student_faculty_ratio": null,
+    "pct_classes_under_20": null,
+    "cds_year": "2025-26",
+    "cds_source": "https://irp.osu.edu/sites/default/files/documents/2026/03/CDS-2025-2026-OSU-Columbus-Campus.pdf",
+    "housing_guarantee_years": null,
+    "first_year_live_on_required": true,
+    "housing_zh": "多数哥伦布新生须住校两年；住宿餐饮最常见方案2026-27为15,738美元（国内表）或15,630美元（国际表）；多数住户须保留餐饮计划。",
+    "housing_en": "Most Columbus first-years must live on campus two years; common housing+dining is $15,738 (domestic) or $15,630 (intl table); meal plan generally required.",
+    "housing_sources": [
+      "https://undergrad.osu.edu/costs",
+      "https://housing.osu.edu/incoming-students/fees-contracts-policies/2026-27-undergraduate-terms-and-conditions",
+      "https://news.osu.edu/ohio-state-to-continue-tuition-guarantee-with-proposed-2026-2027-tuition-and-fees/"
+    ],
+    "intl_pct": 0.071,
+    "china_undergrads": null,
+    "intl_sources": [
+      "https://sem.osu.edu/media/uz1gjp0k/enrollment-report.pdf",
+      "https://www.wosu.org/news/2025-09-26/fall-enrollment-at-ohio-state-increases-number-of-international-freshmen-drops-by-a-third"
+    ],
+    "mental_health_zh": "咨询中心(CCS)提供免费Let's Talk简短咨询（工作日、可当天）、免费团体咨询及UWill远程治疗；24小时紧急热线614-292-5766。",
+    "mental_health_en": "CCS offers free Let's Talk consults (weekdays, same-day slots), free groups and UWill teletherapy; after-hours line 614-292-5766.",
+    "mental_health_sources": [
+      "https://ccs.osu.edu/services/on-demand-services",
+      "https://ccs.osu.edu/mental-health-support-options/",
+      "https://ccs.osu.edu/services/international-students"
+    ],
+    "intl_support_zh": "官方说明国际学生近6,000人；学生可用Scholarship Universe找外部奖学金。国际办公室、英语写作支持等本次未逐项核实。",
+    "intl_support_en": "About 6,000 internationals per admissions site; Scholarship Universe lists outside awards. International office and writing support not verified.",
+    "vibe_zh": "超大型公立研究型大学（哥伦布本科约4.7万人），学生活动和资源很多；内向学生需主动联系导师、荣誉项目或科研才易获关注（定性判断）。",
+    "vibe_en": "A very large public university (about 46,600 Columbus undergrads); introverts must seek advisors, honors or research to get noticed (qualitative judgment)."
+  },
+  "living": {
+    "car_needed": "helpful",
+    "transit_zh": "校园公交CABS免费，并有On-Demand夜间接送；COTA公交票价和覆盖本次未核实，故按“有车更方便”保守标注。",
+    "transit_en": "CABS campus buses and CABS On-Demand (including overnight) are free; COTA city transit fares and coverage were not verified, so car is marked helpful.",
+    "night_safe_ride": true,
+    "asian_grocery_zh": "本次未核实最近的亚洲超市。",
+    "asian_grocery_en": "Nearest Asian grocery was not verified.",
+    "health_insurance_usd": 4108,
+    "health_zh": "国际生及随行家属必须购买学校学生医保；4,108美元为2026-27官方费用估算。校内诊所细节未核实。",
+    "health_en": "International students must buy the university student health plan; $4,108 is the official 2026-27 estimate. Campus clinic details were not verified.",
+    "living_sources": [
+      "https://undergrad.osu.edu/costs",
+      "https://dps.osu.edu/news/2025/08/27/your-safety-our-priority"
+    ]
+  },
+  "cost": {
+    "coa_total_usd": 72178,
+    "coa_year": "2026-27",
+    "summer_housing_zh": "暑期住宿对国际生是否开放及价格本次未核实（校方有2026暑期住宿信息页）。",
+    "summer_housing_en": "Summer housing availability and price for international students were not verified (a 2026 summer housing page exists).",
+    "cost_zh": "官方估算：学费47,374（含国际生费3,103）+住宿餐饮15,630+书籍1,020+保险4,108+杂费4,046。总额为本次相加，页面未给出合计。",
+    "cost_en": "Official: tuition $47,374 (incl. $3,103 intl fee) + housing/food $15,630 + books $1,020 + insurance $4,108 + misc $4,046. Total is our sum.",
+    "cost_sources": [
+      "https://undergrad.osu.edu/costs",
+      "https://news.osu.edu/ohio-state-to-continue-tuition-guarantee-with-proposed-2026-2027-tuition-and-fees/"
+    ]
+  },
+  "academics": {
+    "majors": {
+      "cs": {
+        "offered": true,
+        "name": "Computer Science & Engineering (BS, Engineering); Computer & Information Science (BS/BA, Arts & Sciences)",
+        "stem_opt": true,
+        "entry": "competitive",
+        "zh": "新生先入预科；CIS官方称“竞争性”，进专业不保证。CSE转入需OSU GPA 2.0以上并修微积分/CSE 2221（C以上）。STEM状态按常见CIP，非逐项核实。",
+        "en": "First-years enter as pre-majors; CIS is competitive, entry not guaranteed. CSE needs 2.0+ OSU GPA, calculus, CSE 2221 (C+). STEM status assumes usual CIPs."
+      },
+      "stats_ds": {
+        "offered": true,
+        "name": "Statistics (BS); Data Analytics (BS, with CSE)",
+        "stem_opt": true,
+        "entry": "open",
+        "zh": "统计BS文理学院直接入学；数据分析BS与CSE合办，为竞争性预科（官方说明）。CIP一般属STEM，以I-20为准。",
+        "en": "Statistics BS is direct enrollment in Arts & Sciences; Data Analytics BS (with CSE) is a competitive pre-major. CIPs are normally STEM; check your I-20."
+      },
+      "cogsci": {
+        "offered": false,
+        "name": null,
+        "stem_opt": null,
+        "entry": null,
+        "zh": "只找到认知科学辅修（15学分，由认知与脑科学中心管理），未发现本科主修；可考虑心理学。",
+        "en": "Only a cognitive science minor (15 credits, Center for Cognitive and Brain Sciences) was found, no major; psychology is a related option."
+      },
+      "psych": {
+        "offered": true,
+        "name": "Psychology (BA/BS)",
+        "stem_opt": null,
+        "entry": "open",
+        "zh": "社科行为科学类专业直接入学（官方入学标准页）。STEM-OPT取决于I-20上的CIP，本次未核实。",
+        "en": "Social and behavioral science majors are enrolled directly per the enrollment criteria page. STEM-OPT depends on the I-20 CIP, which was not verified."
+      },
+      "comm": {
+        "offered": true,
+        "name": "Communication (BA)",
+        "stem_opt": false,
+        "entry": "open",
+        "zh": "社科行为科学类专业直接入学。传播学通常不在STEM清单（OPT 1年），具体以I-20 CIP为准。",
+        "en": "Enrolled directly under social and behavioral sciences. Communication is generally not on the STEM list (1-year OPT); confirm your I-20 CIP."
+      },
+      "econ": {
+        "offered": true,
+        "name": "Economics (BA/BS)",
+        "stem_opt": null,
+        "entry": "open",
+        "zh": "直接入学。经济学是否STEM取决于CIP（计量类才可能是），本次未核实OSU的BS经济学CIP，须向学校确认。",
+        "en": "Enrolled directly. STEM status depends on CIP (econometrics-type codes may qualify); OSU's BS economics CIP was not verified, so confirm with the school."
+      }
+    },
+    "undeclared_ok": true,
+    "declare_by_zh": "各专业规定不同；入学时可选探索（Exploration）项目",
+    "declare_by_en": "Varies by major; students can start in the Exploration program",
+    "switch_zh": "进入CSE/CIS需在预科内达到课程和GPA要求；校外或非预科学生不能转入CSE/CIS。其他专业转入规则未核实。",
+    "switch_en": "Entering CSE/CIS needs pre-major course and GPA criteria; students outside the pre-majors cannot move in. Rules for other majors were not verified.",
+    "large_intro_classes_zh": "班级规模数据（CDS I-3）本次无法读取，未核实。",
+    "large_intro_classes_en": "Class-size data (CDS I-3) could not be read from the PDF and was not verified.",
+    "academics_sources": [
+      "https://undergrad.osu.edu/apply/international-enrollment-criteria",
+      "https://advising.engineering.osu.edu/node/20",
+      "https://stat.osu.edu/undergraduates/undergraduate-major",
+      "https://cog.osu.edu/academics/cognitive-science-undergraduate-minor",
+      "https://exploration.osu.edu/student-resources/declaring-a-major-or-premajor/"
+    ]
+  },
+  "outcomes": {
+    "has_coop": false,
+    "internship_zh": "本次未取得OSU最新毕业去向报告（只找到2018-19届）、雇主名单或薪资。",
+    "internship_en": "OSU's latest first-destination report was not found (only the 2018-19 class); employers and salaries not retrieved.",
+    "top_employers": [],
+    "median_salary_usd": null,
+    "accelerated_masters": null,
+    "grad_school_zh": "未核实本硕连读项目。",
+    "grad_school_en": "Accelerated master's options were not verified.",
+    "outcomes_sources": [
+      "https://irp.osu.edu/sites/default/files/documents/2026/03/graduation-survey-2018-2019-first-destination-university-report-accessible.pdf"
+    ]
+  },
+  "money": {
+    "merit_for_intl": "none",
+    "merit_zh": "官方：哥伦布首年优秀奖学金“国际学生不符合资格”。国际生可在Scholarship Universe找外部奖学金（优先日2月1日）；第三方网站所称金额未能证实。",
+    "merit_en": "Internationals are not eligible for first-year merit scholarships. Outside awards via Scholarship Universe (priority Feb 1); others unconfirmed.",
+    "need_aid_for_intl": "none",
+    "ed_zh": "无ED。秋季2027：提前行动(EA)11/1/2026已过；常规申请截止2027-01-15，3月5日出结果。须提交SAT/ACT；TOEFL新版4.0+（旧版79+）。录取率约45%（2025秋）。",
+    "ed_en": "No ED. Fall 2027: EA (Nov 1, 2026) passed; RD due Jan 15, 2027, decisions Mar 5. SAT/ACT required; TOEFL 4.0+ new scale. Admit rate ~45% (Autumn 2025).",
+    "money_sources": [
+      "https://undergrad.osu.edu/apply/international-freshmen/apply-step-by-step",
+      "https://undergrad.osu.edu/cost-and-aid/merit-based-Scholarships",
+      "https://undergrad.osu.edu/apply/international-freshmen/after-you-apply",
+      "https://sem.osu.edu/media/uz1gjp0k/enrollment-report.pdf"
+    ]
+  }
+}

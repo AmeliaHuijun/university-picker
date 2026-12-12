@@ -1,0 +1,240 @@
+{
+  "id": "binghamton",
+  "updated": "2026-12-11",
+  "pros": [
+    {
+      "area": "academics",
+      "zh": "SAT/ACT可选，国际生也适用（官方原话）；只需英语成绩，TOEFL新版录取者中间50%为4.0-5.0；国际生常规截止2027-03-15，尚未到期。",
+      "en": "SAT/ACT optional, stated for internationals; English proof still needed (TOEFL mid-50% 4.0-5.0 new scale). Intl RD deadline Mar 15, 2027 is still open."
+    },
+    {
+      "area": "academics",
+      "zh": "计算机科学（BS）可在申请时直接报考；经济（BA/BS）、心理（BA）、数学科学（含统计方向）均开设。",
+      "en": "Computer Science (BS) can be chosen directly at application; economics (BA/BS), psychology (BA) and mathematical sciences (with statistics) are offered."
+    },
+    {
+      "area": "money",
+      "zh": "所有申请自动参评奖学金，无需另申请：成就奖学金每年10,000美元或最高约3万美元（仅少数人，最多四年）；国际生资格官网未明说。",
+      "en": "All applications auto-reviewed: Achievement awards of $10,000/yr or up to ~$30,000/yr for a select few, four years; international eligibility is not stated."
+    },
+    {
+      "area": "living",
+      "zh": "新生须住校并保证有房；OCCT校巴凭校卡免费，Safe Ride护送夜间11点至3点；咨询免费，24小时危机热线607-777-2772按2。",
+      "en": "First-years must live on campus, housing guaranteed; OCCT buses free with ID, Safe Ride escort 11pm-3am; counseling free, crisis line 607-777-2772 (press 2)."
+    }
+  ],
+  "cons": [
+    {
+      "area": "living",
+      "zh": "2026-27官方国际生预算中住宿加餐饮为20,179美元（中位数房价加餐饮计划C），生活成本是主要开销，且按此计划预算。",
+      "en": "The official 2026-27 international budget puts housing plus meals at $20,179 (median room and Meal Plan C), a major part of the total."
+    },
+    {
+      "area": "cost",
+      "zh": "2026-27国际生官方预算总额56,504美元：学费29,840、杂费6,485（不含SEVIS费）、住宿餐饮20,179；医保另有约2,371美元，是否已含杂费未核实。",
+      "en": "Official 2026-27 intl budget $56,504: tuition $29,840, fees $6,485 (excl. SEVIS), housing/meals $20,179; insurance ~$2,371, unclear if in fees."
+    },
+    {
+      "area": "academics",
+      "zh": "没有数据科学、认知科学或传播本科专业（最近的是数学科学、综合神经科学BS、电影BA）；入学后转入计算机要求GPA 3.5以上且极为竞争。",
+      "en": "No data science, cognitive science or communication major (closest: math sciences, Integrative Neuroscience, Cinema); switching into CS needs 3.5+ GPA."
+    },
+    {
+      "area": "location",
+      "zh": "冬季很冷（1月平均低温约16°F），最近有直飞中国航班的机场是纽约JFK，约3.5小时车程；附近亚洲超市选择有限。",
+      "en": "Winters are cold (January average low about 16°F); the nearest China nonstop is JFK, about 3.5 hours' drive; nearby Asian grocery options are limited."
+    }
+  ],
+  "location": {
+    "safety_zh": "校方有警察局、Safe Ride夜间护送（11pm-3am，非出租车）和安全报告；本次未取得具体Clery犯罪统计，仅见2025年10月电动滑板车被盗等警示。",
+    "safety_en": "UPD, a Safe Ride night escort (11pm-3am, not a taxi) and an annual security report exist; Clery counts not retrieved, only advisories (e.g. stolen e-scooters).",
+    "safety_sources": [
+      "https://www.binghamton.edu/student-handbook/asfr.html",
+      "https://www.binghamton.edu/services/transportation-and-parking/safety/",
+      "https://www.binghamton.edu/police/crime-information.html"
+    ],
+    "jan_avg_low_f": 16,
+    "jul_avg_high_f": 78,
+    "climate_sources": [
+      "https://data.rcc-acis.org/StnData?params=%7B%22sid%22%3A%22USW00004725%22%2C%22sdate%22%3A%222010-01%22%2C%22edate%22%3A%222010-12%22%2C%22elems%22%3A%5B%7B%22name%22%3A%22maxt%22%2C%22interval%22%3A%22mly%22%2C%22duration%22%3A%22mly%22%2C%22reduce%22%3A%22mean%22%2C%22normal%22%3A%221%22%7D%2C%7B%22name%22%3A%22mint%22%2C%22interval%22%3A%22mly%22%2C%22duration%22%3A%22mly%22%2C%22reduce%22%3A%22mean%22%2C%22normal%22%3A%221%22%7D%5D%7D"
+    ],
+    "airport": {
+      "code": "BGM",
+      "name": "Greater Binghamton Airport",
+      "drive_minutes": 20
+    },
+    "china_flights": {
+      "nonstop_airport": "JFK",
+      "drive_minutes_to_it": 210,
+      "routes": [
+        "JFK–PEK",
+        "JFK–PVG"
+      ],
+      "sources": [
+        "https://flightconnections.com/flights-to-beijing-pek",
+        "https://flightconnections.com/flights-to-shanghai-pvg"
+      ]
+    },
+    "internship_hub": {
+      "metro": "New York",
+      "drive_minutes": 195
+    },
+    "hub_note_zh": "宾汉姆顿到纽约约3小时车程（估算），本地就业机会有限，实习多靠暑期去纽约；毕业去向雇主名单本次未取得。",
+    "hub_note_en": "New York is about 3 hours' drive (estimate); local employers are limited, so internships often mean summering in NYC. Employer list not retrieved."
+  },
+  "campus": {
+    "student_faculty_ratio": 16,
+    "pct_classes_under_20": 0.563,
+    "cds_year": "2025-26",
+    "cds_source": "https://www.binghamton.edu/offices/oir/institutional-data/cds2025.pdf",
+    "housing_guarantee_years": null,
+    "first_year_live_on_required": true,
+    "housing_zh": "新生须住校并保证住房（本地45英里内等可豁免）；住户默认餐饮计划C。2026-27官方预算住宿加餐饮20,179美元；具体房价表未找到。",
+    "housing_en": "First-years must live on campus, housing guaranteed (45-mile locals exempt); default Meal Plan C. Official budget: $20,179 housing+meals; no rate sheet found.",
+    "housing_sources": [
+      "https://www.binghamton.edu/residential-life/student-housing/new-student-housing.html",
+      "https://www.binghamton.edu/international/student-scholar-services/new-students/housing.html",
+      "https://www.binghamton.edu/admissions/undergraduate/cost/"
+    ],
+    "intl_pct": 0.04,
+    "china_undergrads": null,
+    "intl_sources": [
+      "https://www.binghamton.edu/offices/oir/institutional-data/cds2025.pdf",
+      "https://binghamton.edu/international/student-scholar-services/resources/demographics/index.html",
+      "https://www.binghamton.edu/admissions/undergraduate/academics/profile.html"
+    ],
+    "mental_health_zh": "咨询中心对在读生免费；工作日13-16点可预约当日紧急咨询；夜间和周末危机热线607-777-2772按2；另有24小时热线和988（页面间有出入，建议致电确认）。",
+    "mental_health_en": "Counseling is free; same-day urgent slots weekdays 1-4pm; after-hours line 607-777-2772 (press 2) plus 988. One FAQ disagrees; call to confirm.",
+    "mental_health_sources": [
+      "https://www.binghamton.edu/counseling/emergencies.html",
+      "https://www.binghamton.edu/counseling/appointments/",
+      "https://www.binghamton.edu/counseling/faq.html"
+    ],
+    "intl_support_zh": "国际学生与学者服务办公室(ISSS)签发I-20并管理保险；2025秋国际生2,300多人，2024秋其中本科生585人。中国本科生人数未公布。",
+    "intl_support_en": "The international office (ISSS) issues I-20s and handles insurance; 2,300+ internationals in fall 2025, 585 undergrads in fall 2024. China count not published.",
+    "vibe_zh": "中型公立研究型大学，本科约1.46万人，位于纽约州小城；约56%的课堂少于20人，内向学生较容易被关注（定性判断）。",
+    "vibe_en": "A mid-sized public university (~14,600 undergrads) in a small city; ~56% of sections are under 20, so quieter students can get noticed (qualitative judgment)."
+  },
+  "living": {
+    "car_needed": "helpful",
+    "transit_zh": "OCCT校巴凭校卡免费，校内另有校园班车；校外较偏，购物和去纽约不便。Safe Ride护送夜间11pm-3am（需电话预约，非出租车）。",
+    "transit_en": "OCCT buses are free with your ID, plus a campus shuttle; off-campus errands and NYC trips are harder. Safe Ride escorts run 11pm-3am by phone request.",
+    "night_safe_ride": true,
+    "asian_grocery_zh": "Vestal的Kim's Oriental Grocery（3740 Vestal Pkwy E）曾营业30多年，但有列表显示已关闭；可用Weee!网上订购，实体店选择有限。",
+    "asian_grocery_en": "Kim's Oriental Grocery (3740 Vestal Pkwy E) is a long-time local store but one listing shows it closed; Weee! delivers online. Few physical options were found.",
+    "health_insurance_usd": 2371,
+    "health_zh": "SUNY国际生保险默认自动参保，2026-27全年2,371.21美元（秋季993.48+春夏1,377.73）；可申请豁免（10月15日/2月15日截止）。",
+    "health_en": "Internationals are auto-enrolled in the SUNY plan: $2,371.21 for 2026-27 (fall $993.48 + spring/summer $1,377.73); waivers possible by Oct 15 / Feb 15.",
+    "living_sources": [
+      "https://www.binghamton.edu/services/transportation-and-parking/buses-and-shuttles/occt/",
+      "https://www.binghamton.edu/services/transportation-and-parking/safety/",
+      "https://www.binghamton.edu/international/student-scholar-services/health-insurance/rates-2018.html",
+      "https://www.sayweee.com/en/grocery-near-me/asian-supermarket-in-usa/new-york/city-vestal"
+    ]
+  },
+  "cost": {
+    "coa_total_usd": 56504,
+    "coa_year": "2026-27",
+    "summer_housing_zh": "暑期或假期住宿对国际生是否开放及价格本次未核实。",
+    "summer_housing_en": "Summer or break housing availability and price for international students were not verified.",
+    "cost_zh": "官方2026-27国际生预算：学费29,840+杂费6,485+住宿餐饮20,179=56,504美元（7月数据，可能调整）。住宿餐饮按中位数房价加计划C，实际可更低或更高。",
+    "cost_en": "Official 2026-27 intl budget: tuition $29,840 + fees $6,485 + housing/meals $20,179 = $56,504 (July 2026, may change). Housing assumes median room and Plan C.",
+    "cost_sources": [
+      "https://www.binghamton.edu/admissions/undergraduate/cost/",
+      "https://www.binghamton.edu/financial-aid/cost.html"
+    ]
+  },
+  "academics": {
+    "majors": {
+      "cs": {
+        "offered": true,
+        "name": "Computer Science (BS, Watson College)",
+        "stem_opt": true,
+        "entry": "direct-admit",
+        "zh": "官网称与多数专业不同，须在申请时直接报考CS专业；入学后转入（IUT）要求累计GPA 3.5以上，每年3月15日截止，“极为竞争”。STEM状态按常见CIP。",
+        "en": "Unlike most majors you apply to CS directly; later switching (IUT) needs a 3.5+ GPA by March 15 and is extremely competitive. STEM status assumes usual CIP."
+      },
+      "stats_ds": {
+        "offered": true,
+        "name": "Mathematical Sciences (BA/BS, statistics area)",
+        "stem_opt": true,
+        "entry": null,
+        "zh": "没有统计或数据科学本科专业，仅有数学科学（含统计方向）和“数字与数据研究”辅修。数学类CIP通常属STEM，以I-20为准。",
+        "en": "No stand-alone statistics or data science major; Mathematical Sciences (statistics area) and a Digital & Data Studies minor exist. Math CIPs usually STEM."
+      },
+      "cogsci": {
+        "offered": false,
+        "name": null,
+        "stem_opt": null,
+        "entry": null,
+        "zh": "没有认知科学本科专业；最接近的是综合神经科学（BS）和心理学（BA）。",
+        "en": "No cognitive science major; the closest are Integrative Neuroscience (BS) and Psychology (BA)."
+      },
+      "psych": {
+        "offered": true,
+        "name": "Psychology (BA, Harpur College)",
+        "stem_opt": null,
+        "entry": null,
+        "zh": "只授BA。申报门槛和STEM-OPT资格本次未核实，以I-20上的CIP为准。",
+        "en": "Offered as a BA only. Declaration requirements and STEM-OPT status were not verified; your I-20 CIP decides."
+      },
+      "comm": {
+        "offered": false,
+        "name": null,
+        "stem_opt": null,
+        "entry": null,
+        "zh": "没有传播或媒体本科专业；最接近的是电影（BA）。写作研究等仅为辅修。",
+        "en": "No communication or media major; the closest is Cinema (BA), with Writing Studies and similar offered only as minors."
+      },
+      "econ": {
+        "offered": true,
+        "name": "Economics (BA/BS, Harpur College)",
+        "stem_opt": null,
+        "entry": null,
+        "zh": "开设BA和BS，方向有经济分析、金融经济、经济政策。BS的CIP是否属STEM本次未核实，须确认I-20。",
+        "en": "BA and BS offered, with economic analysis, financial economics and policy areas. Whether the BS CIP is STEM was not verified; confirm your I-20."
+      }
+    },
+    "undeclared_ok": true,
+    "declare_by_zh": "Harpur学院有探索性/未定向学生通道；具体申报时间本次未核实",
+    "declare_by_en": "Harpur has an exploratory/undecided track; exact declaration timing was not verified",
+    "switch_zh": "在Harpur学院内换专业相对灵活（细则未核实）；转入Watson的CS极难（GPA 3.5以上），工程类建议GPA 3.0以上。",
+    "switch_en": "Switching within Harpur looks flexible (rules not verified); entering Watson CS is very hard (3.5+ GPA) and engineering suggests 3.0+.",
+    "large_intro_classes_zh": "CDS：2,055个班级中约562个为2-9人、596个为10-19人（约56%少于20人）；133个超过100人。",
+    "large_intro_classes_en": "CDS: of 2,055 sections, 562 have 2-9 and 596 have 10-19 students (about 56% under 20); 133 have 100+.",
+    "academics_sources": [
+      "https://www.binghamton.edu/admissions/academics/programs.html",
+      "https://www.binghamton.edu/harpur/degrees/index.html",
+      "https://www.binghamton.edu/admissions/undergraduate/apply/current/iut-watson.html",
+      "https://www.binghamton.edu/computer-science/undergraduate-programs/cs-major.html",
+      "https://www.binghamton.edu/harpur/advising/student-population/exploratory.html",
+      "https://www.binghamton.edu/offices/oir/institutional-data/cds2025.pdf"
+    ]
+  },
+  "outcomes": {
+    "has_coop": false,
+    "internship_zh": "本次未取得Binghamton毕业去向报告、雇主名单或薪资。",
+    "internship_en": "Binghamton's first-destination report, employer list and salaries were not retrieved.",
+    "top_employers": [],
+    "median_salary_usd": null,
+    "accelerated_masters": true,
+    "grad_school_zh": "Watson学院设有4+1本硕连读项目（有最低GPA和学分要求）；其他学院本次未核实。",
+    "grad_school_en": "Watson College has a 4+1 accelerated master's program (with GPA and credit minimums); other colleges were not verified.",
+    "outcomes_sources": [
+      "https://binghamton.edu/watson/undergraduate/4-plus-1_faq.html"
+    ]
+  },
+  "money": {
+    "merit_for_intl": "limited",
+    "merit_zh": "官方：所有申请自动参评，无需另申请；成就奖学金每年10,000美元或最高约30,000美元（少数人，最多四年）。官网未写明国际生是否符合，需向招办确认。",
+    "merit_en": "All applications auto-reviewed, no separate form; Achievement awards $10,000/yr or up to ~$30,000/yr for a few. Intl eligibility unstated; ask admissions.",
+    "need_aid_for_intl": "limited",
+    "ed_zh": "无ED。国际生2027秋：EA截止2026-11-01已过，决定1月15日；常规截止2027-03-15（4月1日前出结果），未到期。CDS显示国际申请2,810人、录取1,744人（约62%），总体约37%。",
+    "ed_en": "No ED. Intl fall 2027: EA (Nov 1, 2026) passed; RD due Mar 15, 2027, still open. CDS: 1,744 of 2,810 intl applicants admitted (~62%); overall ~37%.",
+    "money_sources": [
+      "https://www.binghamton.edu/admissions/undergraduate/apply/international/first-year.html",
+      "https://www.binghamton.edu/admissions/undergraduate/cost/scholarships.html",
+      "https://www.binghamton.edu/offices/oir/institutional-data/cds2025.pdf"
+    ]
+  }
+}
