@@ -55,6 +55,7 @@
     } catch (e) { return {}; }
   }
   var saved = load();
+  var LIST_SORTS = ["custom", "usnews", "rank", "cost", "deadline", "accept"];
   var state = {
     lang: saved.lang === "en" ? "en" : "zh",
     stars: Array.isArray(saved.stars) ? saved.stars.filter(function (id) { return BY_ID[id]; }) : [],
@@ -66,7 +67,8 @@
     drawerId: null,
     shared: null,
     filters: defaultFilters(""),
-    sort: "rank"
+    sort: "rank",
+    listSort: LIST_SORTS.indexOf(saved.listSort) >= 0 ? saved.listSort : "custom"
   };
   function defaultFilters(q) {
     return {
@@ -80,7 +82,7 @@
     try {
       window.localStorage.setItem(STORE_KEY, JSON.stringify({
         lang: state.lang, stars: state.stars, notes: state.notes, compare: state.compare,
-        name: state.name, nameAsked: state.nameAsked
+        name: state.name, nameAsked: state.nameAsked, listSort: state.listSort
       }));
     } catch (e) { /* storage unavailable (private mode): keep working in memory */ }
   }
@@ -449,7 +451,10 @@
       if (!passesDetailFilters(s, f)) return false;
       return true;
     });
-    var key = SORT_KEYS[state.sort] || function () { return 0; };
+    return sortBy(list, state.sort);
+  }
+  function sortBy(list, sortKey) {
+    var key = SORT_KEYS[sortKey] || function () { return 0; };
     return list.slice().sort(function (a, b) {
       var x = key(a), y = key(b);
       if (x == null && y == null) return 0;
@@ -535,7 +540,12 @@
     }
     h += '<div class="name-field"><label for="student-name">' + esc(t("name_label")) + '</label><input id="student-name" type="text" maxlength="40" autocomplete="nickname" value="' + esc(state.name) + '" placeholder="' + esc(t("name_ph")) + '"></div>';
     h += countsHtml(ids);
-    h += '<ol class="ranked" id="ranked">' + ids.map(function (id, i) {
+    var sorted = state.listSort !== "custom" && SORT_KEYS[state.listSort];
+    if (sorted) ids = sortBy(ids.map(function (id) { return BY_ID[id]; }), state.listSort).map(function (s) { return s.id; });
+    h += '<div class="list-sort"><label for="list-sort">' + esc(t("sort_label")) + '</label><select id="list-sort" class="select">' +
+      LIST_SORTS.map(function (k) { return '<option value="' + k + '"' + (state.listSort === k ? " selected" : "") + ">" + esc(t(k === "custom" ? "list_sort_custom" : "sort_" + k)) + "</option>"; }).join("") +
+      "</select>" + (sorted ? '<span class="f-hint">' + esc(t("list_sort_hint")) + "</span>" : "") + "</div>";
+    h += '<ol class="ranked' + (sorted ? " is-sorted" : "") + '" id="ranked">' + ids.map(function (id, i) {
       var s = BY_ID[id], n = names(s), note = state.notes[id] || "";
       return '<li class="rank-row" data-id="' + esc(id) + '">' +
         '<div class="rank-side"><span class="rank-n">' + (i + 1) + '</span><span class="drag" data-drag aria-hidden="true" title="' + esc(t("drag_handle")) + '"><svg viewBox="0 0 24 24"><circle cx="9" cy="7" r="1.3"/><circle cx="15" cy="7" r="1.3"/><circle cx="9" cy="12" r="1.3"/><circle cx="15" cy="12" r="1.3"/><circle cx="9" cy="17" r="1.3"/><circle cx="15" cy="17" r="1.3"/></svg></span>' +
@@ -1153,6 +1163,11 @@
   $("#drawer-backdrop").addEventListener("click", closeDrawer);
   $("#q").addEventListener("input", function (e) { state.filters.q = e.target.value; renderBrowse(); });
   $("#sort").addEventListener("change", function (e) { state.sort = e.target.value; renderBrowse(); });
+  document.addEventListener("change", function (e) {
+    if (e.target.id !== "list-sort") return;
+    state.listSort = e.target.value; persist(); renderList();
+    var sel = $("#list-sort"); if (sel) sel.focus();
+  });
 
   document.addEventListener("input", function (e) {
     var el = e.target, f = state.filters;

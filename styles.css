@@ -633,3 +633,8 @@ body.drawer-open .toast { bottom: auto; top: 16px; }
 .mini-map figcaption span { display: inline-flex; align-items: center; gap: 6px; }
 .mini-map .mm-key-dot { width: 9px; height: 9px; border-radius: 50%; background: var(--jade, #1C6B58); display: inline-block; }
 @media print { .mini-map { display: none; } }
+.list-sort { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 10px; margin: 14px 0 0; }
+.list-sort label { font-weight: 600; font-size: 14px; }
+.list-sort select { min-height: 40px; padding: 6px 10px; border: 1px solid var(--line); border-radius: 10px; background: #fff; font: inherit; }
+.ranked.is-sorted [data-action="up"], .ranked.is-sorted [data-action="down"], .ranked.is-sorted .drag { display: none; }
+@media print { .list-sort { display: none; } }
