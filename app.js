@@ -464,6 +464,10 @@
   function qsHtml(s, cls) {
     return '<span class="' + (cls || "qs-rank") + '"><span class="qs-l">' + esc(t("qs")) + "</span> " + qsRank(s) + "</span>";
   }
+  function usnHtml(s, cls) {
+    if (!isNum(s.us_news_rank)) return "";
+    return '<span class="' + (cls || "qs-rank") + '"><span class="qs-l">' + esc(t("usn_short")) + "</span> #" + s.us_news_rank + "</span>";
+  }
   function cardHtml(s) {
     var n = names(s), rd = s.deadlines ? s.deadlines.rd : null, days = daysUntil(rd);
     var dueCls = days == null ? "" : days < 0 ? " is-past" : days <= 14 ? " is-soon" : "";
@@ -511,7 +515,7 @@
   }
   function rowMeta(s) {
     var nd = nextDeadline(s);
-    return '<div class="row-meta"><span class="tags">' + badges(s) + '</span><span class="row-cost">' + costHtml(rmbOf(s)) + "</span>" + qsHtml(s, "qs-rank row-qs") +
+    return '<div class="row-meta"><span class="tags">' + badges(s) + '</span><span class="row-cost">' + costHtml(rmbOf(s)) + "</span>" + qsHtml(s, "qs-rank row-qs") + usnHtml(s, "qs-rank row-qs") +
       '<span class="row-dl">' + (nd ? esc(t("round_" + nd.round)) + " " + fmtDate(nd.date) + ' <span class="due">' + esc(daysLabel(nd.days)) + "</span>" : esc(t("dl_all_passed"))) + "</span></div>";
   }
   function printHead(name) {
